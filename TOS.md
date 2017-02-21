@@ -29,19 +29,19 @@ Any claim made after the period of 14 days will not be accepted.
    Back Guarantee: 
    
     
-  - You shall not use a Security Margin too close to the altcoin daily variation (see Common errors to avoid using the GUNBOT)
-  - You shall not use a Margin to buy or Margin to sell higher than the daily variation of the coin's pair you want to trade (see Common errors to avoid using the GUNBOT)
-  - You shall not stop the GUNBOT to run while there is a buy order placed at Poloniex order book with your API keys, unless you manually place a sell order with same amount of the buy order and rate => last buy rate + 0.25% as market fee (see Common errors to avoid using the GUNBOT)
+    - You shall not use a Security Margin too close to the altcoin daily variation (see Common errors to avoid using the GUNBOT)
+    - You shall not use a Margin to buy or Margin to sell higher than the daily variation of the coin's pair you want to trade (see Common errors to avoid using the GUNBOT)
+    - You shall not stop the GUNBOT to run while there is a buy order placed at Poloniex order book with your API keys, unless you manually place a sell order with same amount of the buy order and rate => last buy rate + 0.25% as market fee (see Common errors to avoid using the GUNBOT)
     - You shall not trade a coin with a continuous downtrend during the past 48 hours (see Common errors to avoid using the GUNBOT)
-  - You shall not trade a coin that has increased or decreased its market rate over 50% of its latest month average rate (see Common errors to avoid using the GUNBOT)
-  - You shall not put manual orders with the same API keys your GUNBOT is operating unless it has been provably set because of a manual market adjustment of a GUNBOT automatic order, due to an increased/decreased market conditions over 20% of its latest 24 hours average rate (see Common errors to avoid using the GUNBOT)
-  - You shall not allow other users/bots to login with the same API keys the GUNBOT is operating with
-  - You shall previously communicate your intentions to purchase an extendable 15 days license as a commitment to adhere to the Consumer Code's Money Back Guarantee
-  - You shall provide, upon request, any reasonable proof of trading at loss using the GUNBOT and the default values described in The GUNBOT User's Manual and coder's recommendations, included screenshots, archived pages and bot/system logs.
-  - Any infringement to these Terms of Service and to the Conditions listed in this section 3a, will invalidate the Money Back Guarantee and a final GUNBOT license would been issued at your account and all your funds held in escrow released
-  - You and the escrow service you provided, confirm this agreement by purchasing the GUNBOT license and by proceeding with the 15 days Money Back Guarantee license and holding funds in escrow
-  - If, for any reason, you or your escrow service are unable to provide the above-mentioned proofs of good use of the GUNBOT configurations, the Money Back Guarantee would be invalidated and a final GUNBOT license would been issued at your account and all your funds held in escrow released
-  - If you or your escrow service, fail to release the funds upon termination of a 15 days license or upon an infringement of these Terms of Service, you and your escrow service would be implied in an open scam accusation and if the overdue balance persists, to a Court of Law.
+    - You shall not trade a coin that has increased or decreased its market rate over 50% of its latest month average rate (see Common errors to avoid using the GUNBOT)
+    - You shall not put manual orders with the same API keys your GUNBOT is operating unless it has been provably set because of a manual market adjustment of a GUNBOT automatic order, due to an increased/decreased market conditions over 20% of its latest 24 hours average rate (see Common errors to avoid using the GUNBOT)
+    - You shall not allow other users/bots to login with the same API keys the GUNBOT is operating with
+    - You shall previously communicate your intentions to purchase an extendable 15 days license as a commitment to adhere to the Consumer Code's Money Back Guarantee
+    - You shall provide, upon request, any reasonable proof of trading at loss using the GUNBOT and the default values described in The GUNBOT User's Manual and coder's recommendations, included screenshots, archived pages and bot/system logs.
+    - Any infringement to these Terms of Service and to the Conditions listed in this section 3a, will invalidate the Money Back Guarantee and a final GUNBOT license would been issued at your account and all your funds held in escrow released
+    - You and the escrow service you provided, confirm this agreement by purchasing the GUNBOT license and by proceeding with the 15 days Money Back Guarantee license and holding funds in escrow
+    - If, for any reason, you or your escrow service are unable to provide the above-mentioned proofs of good use of the GUNBOT configurations, the Money Back Guarantee would be invalidated and a final GUNBOT license would been issued at your account and all your funds held in escrow released
+    - If you or your escrow service, fail to release the funds upon termination of a 15 days license or upon an infringement of these Terms of Service, you and your escrow service would be implied in an open scam accusation and if the overdue balance persists, to a Court of Law.
  
 *   **4. Limitations**
 In no event shall Gunthar or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption,) arising out of the use or inability to use the packages of the GUNBOT, even if Gunthar or guntharLab or a Gunthar or guntharLab authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.
