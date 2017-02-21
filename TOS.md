@@ -20,7 +20,6 @@ This license shall automatically terminate if you violate any of these restricti
 *   **3. Disclaimer**
 The GUNBOT software packages are provided “as is”. The original coder makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties, including without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights or lost of money related to cryptocurrencies trading on Poloniex. Further, the original coder does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the GUNBOT, included lost of money related to cryptocurrencies trading on Poloniex due to the different settings and configurations of the GUNBOT the end-user is allowed to change. However, there is an implicit "Money back guarantee": accordance with the Consumer Code , the customer has a period of 14 days of receipt of the GUNBOT to return it to Gunthar or guntharLab against the refund. This law is applicable and subject to conditions for all products shipped to the customer or downloaded from a server by Gunthar or guntharLab. Right to refund with the contractual conditions stipulated and the maximum time allowed for implementation of the entire process: maximum 14 days to the inquiry, from the date of receipt of the GUNBOT, ordered and maximum 30 days to return the GUNBOT within our walls. By our walls we define the official communication of the end-user of compliance to art.2 Use of license of this Terms of Service, comma 5: "Upon terminating your use of the GUNBOT or upon the termination of this license, you must destroy any downloaded software in your possession whether in electronic or printed format."
 
-Any claim made after the period of 14 days will not be accepted. 
 
 * ***3a. Conditions for the Money Back Guarantee***
 
@@ -28,7 +27,7 @@ Any claim made after the period of 14 days will not be accepted.
    could lead to trading at loss, there are some criteria for the Money
    Back Guarantee: 
    
-    
+    - Any claim made after the period of 14 days will not be accepted. 
     - You shall not use a Security Margin too close to the altcoin daily variation (see Common errors to avoid using the GUNBOT)
     - You shall not use a Margin to buy or Margin to sell higher than the daily variation of the coin's pair you want to trade (see Common errors to avoid using the GUNBOT)
     - You shall not stop the GUNBOT to run while there is a buy order placed at Poloniex order book with your API keys, unless you manually place a sell order with same amount of the buy order and rate => last buy rate + 0.25% as market fee (see Common errors to avoid using the GUNBOT)
