@@ -1,7 +1,7 @@
 Proof of Profits
 ---------------------------------------
 
-_ Ehhhhhhhhhh...this week has not been a good week for altcoins, uh, but I will try. I will also post on this topic what the 2 vouched licenses got as a profit and any user's proof willingly to post their proof of profit. During this bad week look how polo board is red:_
+This week has not been a good week for altcoins, uh, but I will try. I will also post on this topic what the 2 vouched licenses got as a profit and any user's proof willingly to post their proof of profit. During this bad week look how polo board is red:_
 
 ![enter image description here](https://ibin.co/352SARNxrqAB.png)
 
