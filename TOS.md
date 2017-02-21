@@ -22,7 +22,7 @@ The GUNBOT software packages are provided “as is”. The original coder makes 
 
 Any claim made after the period of 14 days will not be accepted. 
 
-***3a. Conditions for the Money Back Guarantee***
+* ***3a. Conditions for the Money Back Guarantee***
 
    Due to the different configurations of the GUNBOT you may apply that
    could lead to trading at loss, there are some criteria for the Money
