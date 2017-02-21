@@ -45,13 +45,13 @@ Any claim made after the period of 14 days will not be accepted.
  
 *   **4. Limitations**
 In no event shall Gunthar or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption,) arising out of the use or inability to use the packages of the GUNBOT, even if Gunthar or guntharLab or a Gunthar or guntharLab authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.
- - **5. Revisions and Errata**
+*   **5. Revisions and Errata**
 The materials appearing on the GUNBOT's packages and software could include technical, typographical, or photographic errors. Gunthar or guntharLab do not warrant that any of the materials on its software are accurate, complete, or current. Gunthar or guntharLab may make changes to the materials contained on its software at any time without notice. Gunthar or guntharLab do not, however, make any commitment to update the materials.
- - **6. Links**
+*   **6. Links**
 Gunthar has not reviewed all of the sites linked to its software and is not responsible for the contents of any such linked site like Poloniex. The inclusion of any link does not imply endorsement by Gunthar or guntharLab of the site. Use of any such linked website is at the user’s own risk. Poloniex is trademarks of Poloniex, Inc. Gunthar or guntharLab and the GUNBOT are not affiliated with or sponsored by Poloniex.
- - **7. Site Terms of Use Modifications**
+*   **7. Site Terms of Use Modifications**
 Gunthar or guntharLab may revise these terms of use for its software at any time without notice. By using this software you are agreeing to be bound by the then-current version of these Terms and Conditions of Use.
- - **8. Governing Law**
+*   **8. Governing Law**
 Any claim relating to Gunthar or guntharLab shall be governed by the laws of the Republic of Italy without regard to its conflict of law provisions.
 
 **PRIVACY POLICY**
