@@ -28,8 +28,8 @@ Any claim made after the period of 14 days will not be accepted.
    could lead to trading at loss, there are some criteria for the Money
    Back Guarantee: 
    
-
-  - You shall not use a Security Margin too close to the altcoin daily variation (see Common errors to avoid using the GUNBOT)
+    
+      - You shall not use a Security Margin too close to the altcoin daily variation (see Common errors to avoid using the GUNBOT)
   - You shall not use a Margin to buy or Margin to sell higher than the daily variation of the coin's pair you want to trade (see Common errors to avoid using the GUNBOT)
   - You shall not stop the GUNBOT to run while there is a buy order placed at Poloniex order book with your API keys, unless you manually place a sell order with same amount of the buy order and rate => last buy rate + 0.25% as market fee (see Common errors to avoid using the GUNBOT)
   - You shall not trade a coin with a continuous downtrend during the past 48 hours (see Common errors to avoid using the GUNBOT)
