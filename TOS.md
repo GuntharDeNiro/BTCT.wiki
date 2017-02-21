@@ -32,7 +32,7 @@ Any claim made after the period of 14 days will not be accepted.
   - You shall not use a Security Margin too close to the altcoin daily variation (see Common errors to avoid using the GUNBOT)
   - You shall not use a Margin to buy or Margin to sell higher than the daily variation of the coin's pair you want to trade (see Common errors to avoid using the GUNBOT)
   - You shall not stop the GUNBOT to run while there is a buy order placed at Poloniex order book with your API keys, unless you manually place a sell order with same amount of the buy order and rate => last buy rate + 0.25% as market fee (see Common errors to avoid using the GUNBOT)
-  - You shall not trade a coin with a continuous downtrend during the past 48 hours (see Common errors to avoid using the GUNBOT)
+    - You shall not trade a coin with a continuous downtrend during the past 48 hours (see Common errors to avoid using the GUNBOT)
   - You shall not trade a coin that has increased or decreased its market rate over 50% of its latest month average rate (see Common errors to avoid using the GUNBOT)
   - You shall not put manual orders with the same API keys your GUNBOT is operating unless it has been provably set because of a manual market adjustment of a GUNBOT automatic order, due to an increased/decreased market conditions over 20% of its latest 24 hours average rate (see Common errors to avoid using the GUNBOT)
   - You shall not allow other users/bots to login with the same API keys the GUNBOT is operating with
