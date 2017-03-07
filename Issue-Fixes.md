@@ -1,7 +1,8 @@
 #  **Current Issues:**
  - **1. Computer Disconnection**
   - If you are disconnected and GUNBOT Is running (had bought but couldn't sell due to disconnection), all you need to do is to write down the price GUNBOT was about to sell or take the price GUNBOT bought the pair at and multiply it by your gain percent then manually make the sell order in the exchange. Example: if your gain percent was 2% and your GUNBOT bought ETH at 0.015 and was disconnected you would then manuall sell it at 0.015 x 1.02 = 0.0153.
- - 2. Poloniex Error Status on GUNBOT
+
+ - **2. Poloniex Error Status on GUNBOT**
    - '305': 'Use Proxy',
    - '307': 'Temporary Redirect',
    - '400': 'Bad Request',
@@ -39,3 +40,6 @@
    - '506': 'Variant Also Negotiates',
    - '507': 'Insufficient Storage',
    - '509': 'Bandwidth Limit Exceeded',
+ 
+- **3. Sell Price Under Buy Price**
+   - GUNBOT makes multiple trades until the set maximum balance to use is reached, if GUNBOT buys a pair that is lower than the buy price it will set the sell price relative to the latest trade. If you see this, you shouldn't worry it is just GUNBOT working.
