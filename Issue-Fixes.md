@@ -41,5 +41,6 @@
    - '507': 'Insufficient Storage',
    - '509': 'Bandwidth Limit Exceeded',
    - '522': 'Connection Time Out',
+
 - **3. Sell Price Under Buy Price**
    - GUNBOT makes multiple trades until the set maximum balance to use is reached, if GUNBOT buys a pair that is lower than the buy price it will set the sell price relative to the latest trade. If you see this, you shouldn't worry it is just GUNBOT working.
