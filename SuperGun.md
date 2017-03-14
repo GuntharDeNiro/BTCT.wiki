@@ -6,10 +6,12 @@ When there is a downtrend, the bot watches the price going down. When the price 
     
 The profit you get with this strategy depends on the spread between lowest and highest price in the pump/dump. The %GAIN you set in configs, becomes a "Minimum GAIN" we want. The bot won't SELL at lower GAIN. 
     Here is what I just got on NXC while I was writing this post: %GAIN is set at 1%, the bot got me over 3% in one single trade.
+
 ![](http://imgur.com/fVT9FXj.png)
 
 Let's talk about the GUI now. As announced I started the refactor. I will push changes just-on-time which will not cause your bot to be restarted: you will be able to update the GUI while leaving your bot running Wink
 I like this kind of development called RAD (rapid application development) because makes me feel very responsive to user's demands.
 
 So in this first commit, besides the bot instances being docked with your dashboard, we got two interesting new features: the best currencies to trade analysis available BEFORE to start the bot and updating every hour on your dashboard, and some working and useful new buttons on the consoles. To start the currencies analysis, just press the "STATISTICS" button and then the $ symbol on your console (picture below explaining this step and describes all buttons)
+
 ![](http://imgur.com/hP1TYfx.png)
