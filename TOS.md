@@ -6,14 +6,14 @@ By purchasing the GUNBOT, you are agreeing to be bound by these Terms and Condit
  - **2. Use License**
 Permission is granted to temporarily download one copy of the software for each purchased license of GUNBOT for personal, non-commercial transitory use only. This is the grant of a license, not a transfer of title, and under this license, you may not:
 
-  -   modify or copy the GUNBOT; 
-  - use the GUNBOT for any commercial purpose,
+   -   modify or copy the GUNBOT; 
+   - use the GUNBOT for any commercial purpose,
    or for any public display (commercial or non-commercial);
-  - attempt to decompile or reverse engineer any software contained in the GUNBOT 
+   - attempt to decompile or reverse engineer any software contained in the GUNBOT 
    package;  
-  - remove any copyright or other proprietary notations from
+   - remove any copyright or other proprietary notations from
    the GUNBOT 
-  -  transfer the GUNBOT to another person without permission from
+   -  transfer the GUNBOT to another person without permission from
    the original coder (hereby defined as guntharLab or Gunthar).
 
 This license shall automatically terminate if you violate any of these restrictions and may be terminated by guntharLab or Gunthar at any time. Upon terminating your use of the GUNBOT or upon the termination of this license, you must destroy any downloaded software in your possession whether in electronic or printed format.
