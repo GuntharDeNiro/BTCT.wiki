@@ -23,8 +23,10 @@ Other fixes:
 
 >BEWARE: the bot is backward compatible ONLY with 2.0.2b save.json files. Any previous versions OR if you want to be 100% sure of a smooth transition: place sell orders manually of all your holdings.
 
+Usage 
+---------------------------------------
 
-The aim is to get higher profits. How is that done? By defining different levels or steps of gain.
+>The aim is to get higher profits. How is that done? By defining different levels or steps of gain.
 
 Practical situation:
 
@@ -33,8 +35,9 @@ Levels exist both for buying as for selling orders.
 When buying, the Bot first will try to reach the stablished % at Lvl 1: 1.5% for instance. If Lvl 2 is set in 2%, the bot will try to reach this price, and will proceed with the order if favorable. But let's say price keeps going down and your Buy Lvl 3 is set at 5%. Bot will still try to reach this target. However, if it's not possible, it'll will try to buy in a price range between lvl 3 and lvl 2.
 But suddenly there a spike in prices and bot couldn't place an order in time. In this situation, it'll try to buy until lvl 1 is reached. As usual, if price keeps above buy price, it'll wait.
 
+
 The same for selling orders.
 
 What defines how many steps the bot will try to reach prior to place an order? This is configured in "Buy Level" and "Sell Level", which can also b found in control panel. Choose from 1 to 3, define your gain %, save settings, start GunBot and have a great trade!
 
-*- Criptonauta*
+>*- Criptonauta*
