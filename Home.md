@@ -2,8 +2,11 @@
 
 ![](https://gunthy.org/Themes/default/images/smflogo.png)
 
-*An introduction to Gunbot.*
+*Latest stable versio v5.0.4*
+*This wiki is 3.3.2 lovers compliant*
 
-This wiki is under preparation with existing pages from previous wiki that beeing imported + new content.
+This wiki is under preparation with existing pages from previous wiki that being imported + new content.
 
-**DISCLAIMER:** I suggest everyone read this wiki, even if you don't want to buy the GUNBOT: the algorithm this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with GUNBOT is the ability to trade and make profit 24/7, even when you sleep.
+**DISCLAIMER:** I suggest everyone to read this wiki, even if you don't want to buy the GUNBOT: the algorithm this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with GUNBOT is the ability to trade and make profit 24/7, even when you sleep.
+
+Disclaimer origin : First BitcoinTalk thread : https://bitcointalk.org/index.php?topic=1715214.0
