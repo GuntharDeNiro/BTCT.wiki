@@ -1,4 +1,4 @@
-This place will serve as the main list of all verified Gunbot resellers. This will help both new and existing Gunbot customers with their endeavors. This wiki page does not serve as a place where you can apply to become a reseller. In order to do that, you should contact [Gunthar](https://gunthy.org/index.php?action=pm;sa=send;u=1). In order to buy Gunbot you can contact [Gunthar](https://gunthy.org/index.php?action=pm;sa=send;u=1) with the referral code of your choosing or contact a reseller directly. Which resellers allow purchasing directly from them can be seen in the table. 
+This place will serve as the main list of all verified Gunbot resellers. This will help both new and existing Gunbot customers with their endeavors. This wiki page does not serve as a place where you can apply to become a reseller. In order to do that, you should contact [Gunthar](https://gunthy.org/index.php?action=pm;sa=send;u=1) or go to the dedicated [wiki page](https://github.com/GuntharDeNiro/BTCT/wiki/Become-a-Reseller). In order to buy Gunbot you can contact [Gunthar](https://gunthy.org/index.php?action=pm;sa=send;u=1) with the referral code of your choosing or contact a reseller directly. Which resellers allow purchasing directly from them can be seen in the table. 
 The discount for all codes is 10%.
 
 ## Authorized resellers
@@ -7,6 +7,8 @@ The discount for all codes is 10%.
 |-----------------|---------------|-------------------|-----------------------|----------------|-----------|-------|
 | [Aitor](https://gunthy.org/index.php?action=profile;u=1494) | Aitor | [@AitorRuiz](https://telegram.me/AitorRuiz) | Yes |N/A | Español, English, Portuguese | Various support/assistance |
 | [dobcrypto](https://gunthy.org/index.php?action=profile;u=5) | dobygun | [@dobcrypto](https://telegram.me/dobcrypto) | No | [Section](https://gunthy.org/index.php/board,21.0.html) | Russian, English | Can help with running the bot version 4.x. |
-| [Cat](https://gunthy.org/index.php?action=profile;u=60) | GrumpyKitty |  [@LadyDKitty](https://telegram.me/LadyDKitty) | Yes | N/A | English | N/A
+| [Cat](https://gunthy.org/index.php?action=profile;u=60) | GrumpyKitty |  [@LadyDKitty](https://telegram.me/LadyDKitty) | Yes | N/A | English | N/A |
+| [CaptainCorporate](https://gunthy.org/index.php?action=profile;u=61) | CaptainCorporate | [@CaptainCorporate](https://telegram.me/CaptainCorporate) | Yes | N/A | English, Turkish | N/A |
+| [criptonauta](https://gunthy.org/index.php?action=profile;u=16) | Criptonauta_Gun | [@Cryptonauta](https://telegram.me/Criptonauta) | Yes | N/A | Portuguese, English, Spanish | N/A |
 
 _in progress ..._
