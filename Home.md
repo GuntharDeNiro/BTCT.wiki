@@ -1,5 +1,7 @@
 ## Welcome to the GUNBOT Wiki! 
 
+![](https://gunthy.org/Themes/default/images/smflogo.png)
+
 *An introduction to Gunbot.*
 
 This wiki is under preparation with existing pages from previous wiki that beeing imported + new content.
