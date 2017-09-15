@@ -26,3 +26,8 @@ Follow the process they ask you to follow. Process will involve the creation of 
 <kbd>Attention: </kbd> **Beware of Scamers ! GB team will not be responsible if you don't care to follow what's indicated above!**
 
 You'll find escrow service offers of trusted peoples on this [forum](https://gunthy.org/index.php/board,8.0.html).
+
+# What's going on once the buyout process is done ?
+
+- Follow the installation guide and run your bot
+- You will be invited to 2 telegram groups
