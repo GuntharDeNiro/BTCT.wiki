@@ -9,4 +9,4 @@ This wiki is under preparation with existing pages from previous wiki that being
 
 **DISCLAIMER:** I suggest everyone to read this wiki, even if you don't want to buy the GUNBOT: the algorithm this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with GUNBOT is the ability to trade and make profit 24/7, even when you sleep.
 
-Disclaimer origin : First BitcoinTalk thread : https://bitcointalk.org/index.php?topic=1715214.0
+Disclaimer origin : [First BitcoinTalk thread](https://bitcointalk.org/index.php?topic=1715214.0).
