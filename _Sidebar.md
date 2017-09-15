@@ -8,5 +8,5 @@
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 * **Third Party Tools**
-  - [[Community Recommended Resources|Resources]]
+  - [[WEB UI|Web UI]]
 * [[Extensions|ExtensionIndex]]
