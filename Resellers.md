@@ -20,5 +20,9 @@ The discount for all codes is 10%.
 | [nelsonmurciia](https://gunthy.org/index.php?action=profile;u=2046) | N/A | [@VCMen](https://telegram.me/VCMen) | Yes | [Website](http://gunbot.trading/) | Español | Venta y Soporte en Español |
 | [RchGrav](https://gunthy.org/index.php?action=profile;u=1262) | RchGrav | [@RchGrav](https://telegram.me/RchGrav) | [Website](http://gunbot.trade/) | English, Portuguese | Various support/assistance and hosting |
 | [renatodvc](https://gunthy.org/index.php?action=profile;u=219) | RENATODVC | [@renatodvc](https://telegram.me/renatodvc) | Yes | N/A | English, Portuguese | N/A |
+| [sids1jain](https://gunthy.org/index.php?action=profile;u=1723) | CryptoSid | [@Sids1jain](https://telegram.me/Sids1jain) | Yes | [Website](http://thegunbot.com/) | English | Various support/assistance |
+| [SomeRandy](https://gunthy.org/index.php?action=profile;u=944) | Anurag | [@AnuragPutti](https://telegram.me/AnuragPutti) | Yes | N/A | English, Hindi | N/A |
+| [soyab0007](https://gunthy.org/index.php?action=profile;u=33) | SOYAB | [@Soyab007](https://telegram.me/@Soyab007) | Yes | [Website](https://www.tradingbotpro.com/) | English, Hindi | Various support/assistance |
+| [Swordfish85](https://gunthy.org/index.php?action=profile;u=21) | Swordfish | [@Sword_Fish](https://telegram.me/Sword_Fish) | [Thread](https://gunthy.org/index.php/topic,1212.0.html) | Yes | English, German | Various support/assistance |
 
 _in progress ..._
