@@ -1,4 +1,4 @@
-## How to Buy ?
+# How to Buy ?
 
 You have `three` options to get a Licence of Gunbot : 
 
@@ -6,19 +6,19 @@ You have `three` options to get a Licence of Gunbot :
 2. Chose one of the [Resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
 3. Use the forum [marketplace](https://gunthy.org/index.php/board,4.0.html) to get licence from other users.
 
-## What's the cost ?
+# What's the cost ?
 
 The normal price of Gunbot is `0.1BTC` but you can get your licence from Gunthar at `0.09BTC` or from all the resellers (which have referral code) that give you the same price. This price include only `one` trading platform. Offers can vary according some resellers.
 
-## How it works ?
+# How it works ?
 
-# For the first two options (Gunthar / Resellers)
+## For the first two options (Gunthar / Resellers)
 
 Follow the process they ask you to follow. Process will involve the creation of an `API Key` from the chosen trading platform (Poloniex / Bittrex / Kraken / Cryptopia) that will be linked to your Gunbot licence.
 
 <kbd>Warning: </kbd> Please take care of being comfirmed on some trading platforms can take some time ... or a lot longer time (eg. Poloniex). Consider registering yourself completely at first before ordering Gunbot.
 
-# For the third one (from GB official forums marketplace)
+## For the third one (from GB official forums marketplace)
 
 - It is now mandatory to use an escrow service until now !
 - Licence validity have to be confirmed by Gunthar (prior by Gunthar himself with a reply on the concerned thread, or directly by the escrow service guy).
