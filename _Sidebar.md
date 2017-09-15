@@ -9,6 +9,7 @@
 * **How to Get Gunbot**
   - [[Summary|Summary]]
   - [[Resellers|Resellers]]
+  - [[Become a Reseller| Become a Reseller]]
 * **Trading Strategies**
   - [[Introduction|Introduction]]
   - [[Bollinger Band|Bollinger Band]]
