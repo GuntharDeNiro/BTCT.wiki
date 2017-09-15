@@ -9,6 +9,12 @@
 * **How to Get Gunbot**
   - [[Summary|Summary]]
   - [[Resellers|Resellers]]
+* **Trading Strategies**
+  - [[Introduction|Introduction]]
+  - [[Bollinger Band|Bollinger Band]]
+  - [[Gain|Gain]]
+  - [[Ping Pong|Ping Pong]]
+  - [[StepGain|Step Gain]]
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 * **Third Party Tools**
