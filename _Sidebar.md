@@ -1,4 +1,4 @@
-**Navigation**
+**[[Home|Home]]**
 
 * **Get Started**
   - [[Overview|Home]]
