@@ -10,5 +10,8 @@ The discount for all codes is 10%.
 | [Cat](https://gunthy.org/index.php?action=profile;u=60) | GrumpyKitty |  [@LadyDKitty](https://telegram.me/LadyDKitty) | Yes | N/A | English | N/A |
 | [CaptainCorporate](https://gunthy.org/index.php?action=profile;u=61) | CaptainCorporate | [@CaptainCorporate](https://telegram.me/CaptainCorporate) | Yes | N/A | English, Turkish | N/A |
 | [criptonauta](https://gunthy.org/index.php?action=profile;u=16) | Criptonauta_Gun | [@Cryptonauta](https://telegram.me/Criptonauta) | Yes | N/A | Portuguese, English, Spanish | N/A |
+| [Crypto_Keeper](https://gunthy.org/index.php?action=profile;u=32) | ck2018 | [@crypto_keeper](https://telegram.me/crypto_keeper) | No | N/A | English | N/A |
+| [cw](https://gunthy.org/index.php?action=profile;u=171) | N/A | [@Cryptowally](https://telegram.me/Cryptowally) | Yes | N/A | English | [Gunbot University](https://gunbotuniversity.com/) |
+| [dragonsfire1981](https://gunthy.org/index.php?action=profile;u=1366) | Macca | [@stevemcmahon](https://telegram.me/stevemcmahon) | No | N/A | English | Various support/assistance |
 
 _in progress ..._
