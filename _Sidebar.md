@@ -6,6 +6,7 @@
   - [[Windows Installation|Windows Installation]]
   - [[Mac OSX Installation|Max OSX Installation]]
   - [[Linux Installation|Linux Installation]]
+  - [[Config File Explained|Config File Explained]]
 * **How to Get Gunbot**
   - [[Summary|Summary]]
   - [[Resellers|Resellers]]
