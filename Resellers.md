@@ -16,5 +16,9 @@ The discount for all codes is 10%.
 | [fuathan](https://gunthy.org/index.php?action=profile;u=2581) | fuathan | [@fuathanOfficialGunbotReseller](https://telegram.me/fuathanOfficialGunBotSeller) | No | N/A | English, Turkish | Various support/assistance |
 | [GuyTheGuy](https://gunthy.org/index.php?action=profile;u=1515) | GuyTheGuy | [@GuyTheGuy](https://telegram.me/GuyTheGuy) | Yes | [Thread](https://gunthy.org/index.php/topic,726.0.html) | English, Spanish | Various support/assistance |
 | [liviu](https://gunthy.org/index.php?action=profile;u=70) | N/A | [@leeview](https://telegram.me/leeview) | Yes | [Thread](https://gunthy.org/index.php/topic,656.0.html) | English | [TheCryptoBot](https://thecryptobot.com/) |
+| [NarKotix](https://gunthy.org/index.php?action=profile;u=1068) | NARKO10 | [@NarKotix](https://telegram.me/NarKotix) | Yes | [Thread](https://gunthy.org/index.php/topic,532.0.html) | English | N/A |
+| [nelsonmurciia](https://gunthy.org/index.php?action=profile;u=2046) | N/A | [@VCMen](https://telegram.me/VCMen) | Yes | [Website](http://gunbot.trading/) | Español | Venta y Soporte en Español |
+| [RchGrav](https://gunthy.org/index.php?action=profile;u=1262) | RchGrav | [@RchGrav](https://telegram.me/RchGrav) | [Website](http://gunbot.trade/) | English, Portuguese | Various support/assistance and hosting |
+| [renatodvc](https://gunthy.org/index.php?action=profile;u=219) | RENATODVC | [@renatodvc](https://telegram.me/renatodvc) | Yes | N/A | English, Portuguese | N/A |
 
 _in progress ..._
