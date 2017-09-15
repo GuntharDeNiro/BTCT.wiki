@@ -1,1 +1,1 @@
-* Gunbot is a complicated tool to learn, so the community has assembled some links to resources that we have found helpful below. *
+_Gunbot is a complicated tool to learn, so the community has assembled some links to resources that we have found helpful below._
