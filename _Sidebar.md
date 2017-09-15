@@ -1,4 +1,4 @@
-**Navigation**
+**[[Index|GUNBOT Wiki]]**
 
 * **Get Started**
   - [[Overview|Home]]
