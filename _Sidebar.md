@@ -20,6 +20,6 @@
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 * **Third Party Tools**
-  - [[WEB UI|Web UI]]
   - [[Trading-View|Trading-View]]
+  - [[Web-UI|Web-UI]]
 * [[Extensions|ExtensionIndex]]
