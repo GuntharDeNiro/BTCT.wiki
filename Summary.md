@@ -18,7 +18,7 @@ Follow the process they ask you to follow. Process will involve the creation of 
 
 <kbd>Warning: </kbd> Please take care of being comfirmed on some trading platforms can take some time ... or a lot longer time (eg. Poloniex). Consider registering yourself completely at first before ordering Gunbot.
 
-## For the third one (from GB official forums marketplace)
+## For the third one (from GB forums marketplace)
 
 - It is now mandatory to use an escrow service until now !
 - Licence validity have to be confirmed by Gunthar (prior by Gunthar himself with a reply on the concerned thread, or directly by the escrow service guy).
