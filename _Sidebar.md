@@ -1,7 +1,7 @@
 **[[Home|Home]]**
 
 * **Get Started**
-  - [[Overview|Home]]
+  - [[Overview|Overview]]
 * **How to Get Gunbot**
   - [[Summary|Summary]]
   - [[Resellers|Resellers]]
