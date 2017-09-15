@@ -16,7 +16,7 @@ The normal price of Gunbot is `0.1BTC` but you can get your licence from Gunthar
 
 Follow the process they ask you to follow. Process will involve the creation of an `API Key` from the chosen trading platform (Poloniex / Bittrex / Kraken / Cryptopia) that will be linked to your Gunbot licence.
 
-<kbd>Warning: </kbd> Please take care of being comfirmed on some trading platforms can take some time ... or a lot longer time (eg. Poloniex). Consider registering yourself completely at first before ordering Gunbot.
+<kbd>Warning: </kbd> Please take care of being confirmed on the required trading platform(s); it can take some time ... or a lot longer time (eg. Poloniex). Consider registering yourself completely at first before ordering Gunbot.
 
 ## For the third one (from GB forums marketplace)
 
