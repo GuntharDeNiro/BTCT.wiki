@@ -27,7 +27,7 @@ Follow the process they ask you to follow. Process will involve the creation of 
 
 You'll find escrow service offers of trusted peoples on this [forum](https://gunthy.org/index.php/board,8.0.html).
 
-Please here for more details : 
+Please read for more details : 
 - https://gunthy.org/index.php/topic,1211.msg5792.html#msg5792
 - https://gunthy.org/index.php/topic,865.0.html
 
