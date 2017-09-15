@@ -1,4 +1,4 @@
-**Home Page**
+**Navigation**
 
 * **Get Started**
   - [[Overview|Home]]
