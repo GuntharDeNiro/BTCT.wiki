@@ -29,5 +29,5 @@ You'll find escrow service offers of trusted peoples on this [forum](https://gun
 
 # What after I have my licence ?
 
-- Follow the installation guide and run your bot
+- Follow the [installation guide](https://github.com/GuntharDeNiro/BTCT/wiki/Overview) and run your bot
 - You will be invited to 2 telegram groups
