@@ -22,4 +22,3 @@
 * **Third Party Tools**
   - [[Trading-View|Trading-View]]
   - [[Web-UI|Web-UI]]
-* [[Extensions|ExtensionIndex]]
