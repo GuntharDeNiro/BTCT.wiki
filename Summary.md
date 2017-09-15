@@ -27,7 +27,7 @@ Follow the process they ask you to follow. Process will involve the creation of 
 
 You'll find escrow service offers of trusted peoples on this [forum](https://gunthy.org/index.php/board,8.0.html).
 
-# What's going on once the buyout process is done ?
+# What after I have my licence ?
 
 - Follow the installation guide and run your bot
 - You will be invited to 2 telegram groups
