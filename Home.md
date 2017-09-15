@@ -1,1 +1,0 @@
-Welcome to the GUNBOT wiki, please use the panel on the right to find the section you are looking for!
