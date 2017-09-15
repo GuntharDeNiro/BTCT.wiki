@@ -24,5 +24,7 @@ The discount for all codes is 10%.
 | [SomeRandy](https://gunthy.org/index.php?action=profile;u=944) | Anurag | [@AnuragPutti](https://telegram.me/AnuragPutti) | Yes | N/A | English, Hindi | N/A |
 | [soyab0007](https://gunthy.org/index.php?action=profile;u=33) | SOYAB | [@Soyab007](https://telegram.me/@Soyab007) | Yes | [Website](https://www.tradingbotpro.com/) | English, Hindi | Various support/assistance |
 | [Swordfish85](https://gunthy.org/index.php?action=profile;u=21) | Swordfish | [@Sword_Fish](https://telegram.me/Sword_Fish) | [Thread](https://gunthy.org/index.php/topic,1212.0.html) | Yes | English, German | Various support/assistance |
+| [Thuong Tin](https://gunthy.org/index.php?action=profile;u=2564) | GoldenBuffaloes | [@stvteam](https://telegram.me/stvteam) | Yes | [Website](http://gunbot.trauvangdn.vn/) | Vietnamese, English | N/A |
+| [X-online](https://gunthy.org/index.php?action=profile;u=1757) | 10percent | [@poytb](https://telegram.me/poytb) | Yes | N/A | English, Thai | Various support/assistance |
 
-_in progress ..._
+That list can evolve frequently.
