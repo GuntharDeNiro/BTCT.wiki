@@ -28,6 +28,18 @@ _Here is the detailed process to install Gunbot on Windows environment._
 
 ![](https://i.imgur.com/vj8NRge.png)
 
+# Install PM2 node package
+
+PM2 is an important package to run node.js programs in background.
+
+Install it by typing in your windows console : 
+
+```
+npm install -g pm2
+```
+
+![](https://i.imgur.com/WdmIJIz.png)
+
 # Configure Gunbot
 
 - The next part is about to [configure your API key](https://github.com/GuntharDeNiro/BTCT/wiki/How-to-set-your-API) and configure your trading platform / pairs / all params [in the `config.js` file](https://github.com/GuntharDeNiro/BTCT/wiki/Config-File-Explained).
