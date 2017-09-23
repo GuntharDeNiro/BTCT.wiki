@@ -28,9 +28,12 @@
 
 [Nate's Gunbot Config Updater](https://github.com/zcpnate/Gunbot-Polo-Updater/) Also features Dump Protect and BTCPanic
 
+[TandyUK's Gunbot Launcher](https://github.com/tandyuk/gblauncher)
+
  
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
+
 [Exquitas Trading View Tutorial](https://gunthy.org/index.php/topic,1401.0.html)
 
 [How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.0.html)
