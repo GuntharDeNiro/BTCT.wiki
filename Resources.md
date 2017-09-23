@@ -1,0 +1,58 @@
+## Configs
+[Krypto's All Pairs Gunbot Config and Advice](https://gist.github.com/KryptoGB/7b98d073d01cf0bd9d8ad39bd6930059)  Run, All The Pairs!  Good advice for newbies. Stepgain
+
+[Dante's Stepgain](https://pastebin.com/st8g0TWg)
+
+[Diesel's Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/What%3F-Diesels-Config-for-Stepgain)  The original stepgain config that started them all
+
+## Tools
+[Berti's Gunfigurator-NODE](https://github.com/atomize/Gunfigurator-NODE) A self-hosted version of Gunfigurator that allows for real-time editing of the Gunbot 5.x.x configuration file from a web browser
+
+[Dyvosit's Bittrex Dust Killer](https://gist.github.com/dyvosvit/991b885ec92647ad108b332f6377db69?signup=true)
+
+[RchGrav's Config Tool](http://gunbot.trade/eca.tar.gz) Work In Progress
+
+[RchGrav's Booyahka](http://gunbot.trade/booyahka) Configurable panic dump script
+
+[Dyvosit's Gunbot updates via Telegram ](https://github.com/dyvosvit/telegb) Watch your trades on Poloniex or Bittrex.
+
+[TandyUK's Profit Calculator](https://github.com/tandyuk/gunbotscripts/blob/master/profitcalc.php)
+
+[pm2 process manager for Node.js](https://www.npmjs.com/package/pm2)
+
+[BeerK0in's gunbot monitor](https://github.com/BeerK0in/gunbot-monitor)
+
+[Skjalls Gunbot GUI](https://gunthygui.com/) Paid, 7 day free trial
+
+[br41nbug's Free Tracking Spreadsheet for Bittrex](https://gunthy.org/index.php/topic,1248.msg5979.html#msg5979)
+
+[Nate's Gunbot Config Updater](https://github.com/zcpnate/Gunbot-Polo-Updater/) Also features Dump Protect and BTCPanic
+
+ 
+## Exploring Gunbot
+[Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
+[Exquitas Trading View Tutorial](https://gunthy.org/index.php/topic,1401.0.html)
+
+[How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.0.html)
+
+## Tips and advice
+> DON'T USE YOUR RENT MONEY TO FEED THE BOT! -Diesel
+
+> Time Will Tell and Sell  -Tim S
+
+> I STRONGLY recommend that everyone have a seperate trading account that you use for testing purposes.  When you want to try different settings or a new version of Gunbot comes out, having a small seperate pool of money to test with can be invaluable before making changes to your main Gunbot accounts.  -Krypto
+
+> When figuring out how much to set your "BTC_TRADING_LIMIT" to a good rule of thumb is Base Pair Amount / (2x Number of Pairs)  This way when the bear markets come (and they will!) You won't eat up all your available base currency and will have options for bagging and/or averaging.
+
+> Turn Double_Up false until you know what that setting does and when/how to use it properly.
+
+
+
+
+## Useful Links
+[CryptoPanic news aggregator](https://cryptopanic.com/)
+
+[The Golden Moving Average Crossover](https://www.benzinga.com/trading-ideas/technicals/15/08/5764478/study-determines-the-best-moving-average-crossover-trading-st)
+
+[Dante's Gunbot Livestream](https://www.youtube.com/channel/UCmoNMpm8oFfIIhiqZFxTI5w/live)  Watch Gunbot in action 24/7
+
