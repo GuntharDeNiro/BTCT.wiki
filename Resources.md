@@ -36,7 +36,7 @@
 
 [Exquitas Trading View Tutorial](https://gunthy.org/index.php/topic,1401.0.html)
 
-[How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.0.html)
+[Culture's How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.msg6945.html#msg6945)
 
 ## Tips and advice
 > DON'T USE YOUR RENT MONEY TO FEED THE BOT! -Diesel
