@@ -32,6 +32,9 @@
 
 [TandyUK's Gunbot Launcher](https://github.com/tandyuk/gblauncher)
 
+[mehtadone's CrytptoGramBot](https://github.com/mehtadone/CryptoGramBot) Telegram notifications from Polo Bittrex, Coinigy. Also features exports for spreadsheets.
+
+[Moxis's Cryptolator](https://moxis.github.io/Cryptolator/)  Telegram notifications from Polo and Bittrex
  
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
