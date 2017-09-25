@@ -6,6 +6,8 @@
 [Diesel's Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/What%3F-Diesels-Config-for-Stepgain)  The original stepgain config that started them all
 
 [Rich Z's Microprofits](https://github.com/GuntharDeNiro/BTCT/wiki/Rich-Z's-Microprofits) Stepgain
+
+[Vosechu's 3.3.2 config](https://gist.github.com/vosechu/91705eb5ced52512c61cca47e4367bc3)  Gain/Stepgain for 3.3.2
  
 ## Tools
 [Berti's Gunfigurator-NODE](https://github.com/atomize/Gunfigurator-NODE) A self-hosted version of Gunfigurator that allows for real-time editing of the Gunbot 5.x.x configuration file from a web browser
