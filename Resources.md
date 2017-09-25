@@ -37,6 +37,8 @@
 [mehtadone's CrytptoGramBot](https://github.com/mehtadone/CryptoGramBot) Telegram notifications from Polo Bittrex, Coinigy. Also features exports for spreadsheets.
 
 [Moxis's Cryptolator](https://moxis.github.io/Cryptolator/)  Telegram notifications from Polo and Bittrex
+
+[Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Change config based on market conditions
  
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
@@ -44,6 +46,8 @@
 [Exquitas Trading View Tutorial](https://gunthy.org/index.php/topic,1401.0.html)
 
 [Culture's How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.msg6945.html#msg6945)
+
+Jessmil's Panic
 
 ## Tips and advice
 > DON'T USE YOUR RENT MONEY TO FEED THE BOT! -Diesel
