@@ -38,7 +38,7 @@
 
 [Moxis's Cryptolator](https://moxis.github.io/Cryptolator/)  Telegram notifications from Polo and Bittrex
 
-[Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Change config based on market conditions
+[Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Change config based on market conditions, Work In Progress
  
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
@@ -46,8 +46,6 @@
 [Exquitas Trading View Tutorial](https://gunthy.org/index.php/topic,1401.0.html)
 
 [Culture's How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.msg6945.html#msg6945)
-
-Jessmil's Panic
 
 ## Tips and advice
 > DON'T USE YOUR RENT MONEY TO FEED THE BOT! -Diesel
@@ -70,3 +68,4 @@ Jessmil's Panic
 
 [Dante's Gunbot Livestream](https://www.youtube.com/channel/UCmoNMpm8oFfIIhiqZFxTI5w/live)  Watch Gunbot in action 24/7
 
+[TheGobOne's Gunbot Youtube Channel](https://www.youtube.com/channel/UCcbaSggxm8mApW2RG7psLrw/videos) Youtube channel devoted to Gunbot, ICO's, Tools etc...
