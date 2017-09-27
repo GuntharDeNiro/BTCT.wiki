@@ -41,6 +41,8 @@
 [Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Paid, Change config based on market conditions, Work In Progress
 
 [Nidkil's Gunbot Config Updater](https://github.com/nidkil/gunbot_config_updater)  Update config automatically from a Url
+
+[Gunbot Proxy](https://github.com/taniman/gunbotproxycommunity) Free Proxy for Gunbot on Poloniex 
  
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
