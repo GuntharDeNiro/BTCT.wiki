@@ -1,11 +1,11 @@
 ## Configs
-[Krypto's All Pairs Gunbot Config and Advice](https://gist.github.com/KryptoGB/7b98d073d01cf0bd9d8ad39bd6930059)  Run, All The Pairs!  Good advice for newbies. Stepgain
+[Krypto's All Pairs Gunbot Config and Advice](https://gist.github.com/KryptoGB/7b98d073d01cf0bd9d8ad39bd6930059)  Run, All The Pairs!  Good advice for newbies. Stepgain 5.0.4
 
-[Dante's Stepgain](https://pastebin.com/st8g0TWg)
+[Diesel's Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/What%3F-Diesels-Config-for-Stepgain)  The original Stepgain config that started them all 5.0.4
 
-[Diesel's Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/What%3F-Diesels-Config-for-Stepgain)  The original stepgain config that started them all
+[Rich Z's Microprofits](https://github.com/GuntharDeNiro/BTCT/wiki/Rich-Z's-Microprofits) Stepgain 5.0.4
 
-[Rich Z's Microprofits](https://github.com/GuntharDeNiro/BTCT/wiki/Rich-Z's-Microprofits) Stepgain
+[Dante's Gain/Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/Dante's-Gain-Stepgain) 5.0.4
 
 [Vosechu's 3.3.2 config](https://gist.github.com/vosechu/91705eb5ced52512c61cca47e4367bc3)  Gain/Stepgain for 3.3.2
  
@@ -38,7 +38,9 @@
 
 [Moxis's Cryptolator](https://moxis.github.io/Cryptolator/)  Telegram notifications from Polo and Bittrex
 
-[Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Change config based on market conditions, Work In Progress
+[Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Paid, Change config based on market conditions, Work In Progress
+
+[Nidkil's Gunbot Config Updater](https://github.com/nidkil/gunbot_config_updater)  Update config automatically from a Url
  
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
@@ -57,9 +59,6 @@
 > When figuring out how much to set your "BTC_TRADING_LIMIT" to a good rule of thumb is Base Pair Amount / (2x Number of Pairs)  This way when the bear markets come (and they will!) You won't eat up all your available base currency and will have options for bagging and/or averaging.
 
 > Turn Double_Up false until you know what that setting does and when/how to use it properly.
-
-
-
 
 ## Useful Links
 [CryptoPanic news aggregator](https://cryptopanic.com/)
