@@ -5,7 +5,7 @@
 
 [Rich Z's Microprofits](https://github.com/GuntharDeNiro/BTCT/wiki/Rich-Z's-Microprofits) Stepgain 5.0.4
 
-[Dante's Gain/Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/Dante's-Gain-Stepgain) 5.0.4
+[Dante's Stepgain/Gain](https://github.com/GuntharDeNiro/BTCT/wiki/Dante's-Stepgain-Gain) 5.0.4
 
 [Vosechu's 3.3.2 config](https://gist.github.com/vosechu/91705eb5ced52512c61cca47e4367bc3)  Gain/Stepgain for 3.3.2
  
