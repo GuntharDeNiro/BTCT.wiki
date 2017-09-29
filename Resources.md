@@ -74,3 +74,5 @@
 [Crypto Advisor's Youtube Channel](https://www.youtube.com/user/S1mpleAdrien/videos) Gunbot and other crypto videos
 
 [We Need To Talk's Youtube Channel](https://www.youtube.com/channel/UCnHWfRsg8JTlTCeJ6Gd50Tw/videos) Gunbot and other crypto videos.
+
+[dobcrypto's Youtube Channel](http://www.youtube.com/dobcryptocurrency) Gunbot and other crypto videos.
