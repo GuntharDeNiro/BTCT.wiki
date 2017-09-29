@@ -1,19 +1,15 @@
 In a lot of groups are advices not to run the new UI on a public server, below is a small how to, to protect your UI with a password behind the proxy. 
 
-
 First of we to install nginx depends on your operation system, in this case we use debian/ubuntu.
-
 
 `sudo apt install nginx`
 
 then you navigate to /etc/nginx/site-enable/ with
 
-
 `cd /etc/nginx/sites-enabled`
 
 `vi default`
 remove everything inside and replace it with
-
 
 server {
     listen 80;
@@ -59,7 +55,6 @@ Create the Password File Using Apache Utilities
 While OpenSSL can encrypt passwords for Nginx authentication, many users find it easier to use a purpose-built utility. The htpasswd utility, found in the apache2-utils package, serves this function well.
 
 Install the apache2-utils package on your server by typing:
-
 
 `sudo apt-get install apache2-utils`
 Now, you have access to the htpasswd command. We can use this to create a password file that Nginx can use to authenticate users. We will create a hidden file for this purpose called .htpasswd within our /etc/nginx configuration directory.
