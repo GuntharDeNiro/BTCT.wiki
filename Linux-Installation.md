@@ -1,4 +1,4 @@
 Coming soon,
 
 
-[WebUI Password Protection](Linux-Installation/WebUI-Protection)
+[WebUI Password Protection](WebUI-Protection)
