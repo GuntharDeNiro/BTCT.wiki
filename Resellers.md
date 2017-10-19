@@ -12,6 +12,7 @@ The discount for all codes is 10%.
 | [criptonauta](https://gunthy.org/index.php?action=profile;u=16) | Criptonauta_Gun | [@Cryptonauta](https://telegram.me/Criptonauta) | Yes | N/A | Portuguese, English, Spanish | N/A |
 | [Crypto_Keeper](https://gunthy.org/index.php?action=profile;u=32) | ck2018 | [@crypto_keeper](https://telegram.me/crypto_keeper) | No | N/A | English | N/A |
 | [cw](https://gunthy.org/index.php?action=profile;u=171) | N/A | [@Cryptowally](https://telegram.me/Cryptowally) | Yes | N/A | English | [Gunbot University](https://gunbotuniversity.com/) |
+| [Dante](https://gunthy.org/index.php?action=profile;u=60) | Dante2333 |  [@Dante2333](https://telegram.me/Dante2333) | Yes | N/A | English, Spanish, Portuguese | N/A |
 | [dragonsfire1981](https://gunthy.org/index.php?action=profile;u=1366) | Macca | [@stevemcmahon](https://telegram.me/stevemcmahon) | No | N/A | English | Various support/assistance |
 | [fuathan](https://gunthy.org/index.php?action=profile;u=2581) | fuathan | [@fuathanOfficialGunbotReseller](https://telegram.me/fuathanOfficialGunBotSeller) | No | N/A | English, Turkish | Various support/assistance |
 | [GuyTheGuy](https://gunthy.org/index.php?action=profile;u=1515) | GuyTheGuy | [@GuyTheGuy](https://telegram.me/GuyTheGuy) | Yes | [Thread](https://gunthy.org/index.php/topic,726.0.html) | English, Spanish | Various support/assistance |
