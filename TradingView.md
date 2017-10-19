@@ -9,3 +9,62 @@ This definition is taken from their website. Basically TradingView allows user t
 Consider that this plugin is an extra-addon to current gunbot implementation and has an extra cost of 0.05 BTC
 
 # How does Gunbot interact with TradingView
+
+Basically as expressed before, Gunbot is watching an email inbox through an imap listener which allows the bot to quickly verify if there's any alerts, it looks something like this when its fetching the emails:
+
+![](https://i.imgur.com/YSnzWol.png)
+
+The respective configuration sections are shown here:
+
+```javascript
+
+        "client": {
+                 "port": 3000,
+                 "hostname": "127.0.0.1"
+        },
+        "ws": {
+                 "port": 5000,
+                 "hostname": "127.0.0.1"
+        },
+	"bot": {
+		"debug": true, // not used in production
+                "BOT_DELAY": 1,
+		"period_storage_ticker": 2000, // number of prices to store to calculate TA indicators
+		"interval_ticker_update": 25000, // interval to fetch prices (default 25 seconds)
+		"timeout_buy": 60000, // internal timeout for buy orders
+		"timeout_sell": 60000, // internal timeout for sell orders
+                "TV_GAIN": 1, // Gain % bot will try to achieve when selling using TradingView plugin, 
+                              // take in consideration that this depends on the main pair you are running, ie: 
+                              // USDT-BTC, then require units in USDT, BTC-ARK would require units to be BTC, 
+                              // ETH-SNT would require units to be in ETH
+                "TV_TRADING_LIMIT_BUY": 0.01, // Amount of main pair unit to use per buy order, tradingview can 
+                                              // buy multiple times
+                "TV_PYRAMID":false, // Setting this value to true enables the use of pyramid contracts through 
+                                    // Tradingview.
+                                    // This might possibly trigger a large amount of trades. Be sure to have 
+                                    // checked your strategy and balances before trying this.
+
+		"WATCH_MODE": false, // if true it will not buy/sell
+		"VERBOSE": true, // if true it will show up more informations on console
+		"TV_GAIN": 0.6, // minimum GAIN for TradingView strategies (useful to not sell at loss)
+		"TV_TRADING_LIMIT": 0.001 // quote currency to use for each buy order with TradingView strategies
+	},
+
+	"ws": {
+		"port": 5001 // port to use to emit websocket API events
+	},
+
+	"imap_listener": {
+		"enabled": false, // if true, tradingview plugin is enabled (need a license)
+		"authorized_froms": ["noreply@tradingview.com"], // set here the sender email you want to enable
+		"user": "YOUR_EMAIL_HERE", // set here your TradingView alerts email
+		"password": "YOUR_PASSWORD_HERE", // Your email password
+		"host": "imap.gmail.com", // IMAP server
+		"port": 993, // port to use with your IMAP server
+		"tls": true, // tls options
+		"tlsOptions": {
+			"rejectUnauthorized": false
+		}
+	}
+
+```
