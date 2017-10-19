@@ -1,1 +1,1 @@
-GunBot
+GunBot TradingView
