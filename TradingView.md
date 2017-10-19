@@ -82,3 +82,33 @@ The respective configuration sections are shown here:
 	}
 
 ```
+# Formats for BUY, SELL, STOPLOSS alerts
+
+The alerts messages have to be in the following format in order for Gunbot to understand them:
+
+For Poloniex
+BUY_POLONIEX_MAINPAIR_TRADINGPAIR
+Examples:
+* BUY_POLONIEX_BTC_ETH would buy ETH using BTC		
+* SELL_POLONIEX_USDT_BTC would sell BTC for USDT
+* STOPLOSS_BITTREX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered.
+		
+For Bittrex
+BUY_BITTREX_MAINPAIR-TRADINGPAIR
+Examples:
+* BUY_BITTREX_ETH-MYST would buy MYST using ETH
+* BUY_BITTREX_BTC-XLM would buy XLM using BTC
+* SELL_BITTREX_BTC-ETH would sell ETH for BTC
+* BUY_BITTREX_USDT-NEO would buy NEO using USDT
+
+For Kraken:
+* BUY_KRAKEN_DASHEUR would buy EURO using DASH
+* SELL_KRAKEN_XLTCXXBT would buy BTC using LTC
+
+More examples and syntax for exchanges available for Gunbot:
+* BUY_POLONIEX_BTC_ETH
+* SELL_POLONIEX_USDT_BTC
+* STOPLOSS_BITTREX_BTC-PIVX 
+* STOPLOSS_POLONIEX_BTC_XLM 
+* SELL_CRYPTOPIA_ETH_BTC
+* BUY_CRYPTOPIA_LTC_BTC
