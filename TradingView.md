@@ -43,11 +43,13 @@ The respective configuration sections are shown here:
                                     // Tradingview.
                                     // This might possibly trigger a large amount of trades. Be sure to have 
                                     // checked your strategy and balances before trying this.
-
+                "TV_PROTECTION": true, // This prevents the bot from selling at a lower value than TV_GAIN 
+                                       // profit
+                "RETRY_TV_ORDER": false, // This parameter can be used to prevent consecutive orders being 
+                                         // placed when orders are not successful.
 		"WATCH_MODE": false, // if true it will not buy/sell
 		"VERBOSE": true, // if true it will show up more informations on console
-		"TV_GAIN": 0.6, // minimum GAIN for TradingView strategies (useful to not sell at loss)
-		"TV_TRADING_LIMIT": 0.001 // quote currency to use for each buy order with TradingView strategies
+		
 	},
 	"imap_listener": {
 		"enabled": false, // if true, tradingview plugin is enabled (need a license)
@@ -59,7 +61,24 @@ The respective configuration sections are shown here:
 		"tls": true, // tls options
 		"tlsOptions": {
 			"rejectUnauthorized": false
-		}
+		},
+         "exchanges": {
+            "bittrex":{
+                  "key": "YOUR_API_KEY_HERE",
+                  "secret": "YOUR_SECRET_KEY_HERE"
+             },
+            "poloniex": {
+                  "key": "YOUR_API_KEY_HERE",
+                  "secret": "YOUR_SECRET_KEY_HERE"
+             },
+            "cryptopia":{ 
+                  "key": "YOUR_API_KEY_HERE",
+                  "secret": "YOUR_SECRET_KEY_HERE"
+             },
+            "kraken":{
+                  "key": "YOUR_API_KEY_HERE",
+                  "secret": "YOUR_SECRET_KEY_HERE"
+             }
 	}
 
 ```
