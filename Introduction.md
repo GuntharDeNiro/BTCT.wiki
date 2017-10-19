@@ -1,6 +1,8 @@
 # What is Gunbot?
 This is an automated bot trader for Bittrex, Poloniex, Cryptopia and Kraken, its cost is 0.1BTC as a one-time fee. Life upgrades and life support are completely free. It also includes an extra-addon (plugin at extra cost) which allows the integration of TradingView (https://www.tradingview.com).
 
+# Strategies
+
 Gunbot contains 4 main strategies which can be combined, so basically you can buy with a strategy and sell with another.
 * BB which stands for Bollinger Bands
 * Gain
