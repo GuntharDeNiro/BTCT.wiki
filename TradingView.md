@@ -102,8 +102,8 @@ Examples:
 * BUY_BITTREX_USDT-NEO would buy NEO using USDT
 
 For Kraken:
-* BUY_KRAKEN_DASHEUR would buy EURO using DASH
-* SELL_KRAKEN_XLTCXXBT would buy BTC using LTC
+* BUY_KRAKEN_DASHEUR would buy DASH using EURO
+* SELL_KRAKEN_XLTCXXBT would buy LTC using BTC
 
 More examples and syntax for exchanges available for Gunbot:
 * BUY_POLONIEX_BTC_ETH
