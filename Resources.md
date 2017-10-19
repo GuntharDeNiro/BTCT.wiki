@@ -5,7 +5,7 @@
 
 [Rich Z's Microprofits](https://github.com/GuntharDeNiro/BTCT/wiki/Rich-Z's-Microprofits) Stepgain 5.0.4
 
-[Dante's Stepgain/Gain](https://github.com/GuntharDeNiro/BTCT/wiki/Dante's-Stepgain-Gain) 5.0.4
+[Dante's Stepgain/Gain](https://pastebin.com/WSZdAP1m) 5.0.5.5 This only works for bittrex 5 minutes (bot parameters have been modified) not used anymore as Dante exclusively uses Tradingview plugin for gunbot
 
 [Vosechu's 3.3.2 config](https://gist.github.com/vosechu/91705eb5ced52512c61cca47e4367bc3)  Gain/Stepgain for 3.3.2
  
