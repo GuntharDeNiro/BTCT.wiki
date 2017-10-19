@@ -49,11 +49,6 @@ The respective configuration sections are shown here:
 		"TV_GAIN": 0.6, // minimum GAIN for TradingView strategies (useful to not sell at loss)
 		"TV_TRADING_LIMIT": 0.001 // quote currency to use for each buy order with TradingView strategies
 	},
-
-	"ws": {
-		"port": 5001 // port to use to emit websocket API events
-	},
-
 	"imap_listener": {
 		"enabled": false, // if true, tradingview plugin is enabled (need a license)
 		"authorized_froms": ["noreply@tradingview.com"], // set here the sender email you want to enable
