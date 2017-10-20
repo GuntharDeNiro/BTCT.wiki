@@ -20,5 +20,5 @@
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 * **Third Party Tools**
-  - [[Trading-View|Trading-View]]
+  - [[TradingView|TradingView]]
   - [[Web-UI|Web-UI]]
