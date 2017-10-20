@@ -1,4 +1,4 @@
-# END USER INSTRUCTIONS
+# Web-UI
 To start the GUI, open a command console in this folder
 * Install node.js and do a npm install on this folder
 * Start it with node like node app.js
