@@ -1,1 +1,1 @@
-GunBot
+GunBot | we aim to build the perfect money machine
