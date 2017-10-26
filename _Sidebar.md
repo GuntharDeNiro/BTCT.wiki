@@ -1,4 +1,4 @@
-![gunthar---logo](https://user-images.githubusercontent.com/2372008/32069438-76597c18-ba89-11e7-8722-b92e52e959d2.png)
+![gunthar---logo](https://user-images.githubusercontent.com/2372008/32069628-fc0f5efe-ba89-11e7-9b73-9fc6ff4cb147.png)
 **[[Home|Home]]**
 
 * **Get Started**
