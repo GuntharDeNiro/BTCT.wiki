@@ -1,4 +1,4 @@
-![gunthy logo](https://camo.githubusercontent.com/d3ab3b7b359e22720f972624e0fbd1d1ea04bf10/68747470733a2f2f67756e7468792e6f72672f5468656d65732f64656661756c742f696d616765732f736d666c6f676f2e706e67)
+![gunthar---logo](https://user-images.githubusercontent.com/2372008/32069438-76597c18-ba89-11e7-8722-b92e52e959d2.png)
 **[[Home|Home]]**
 
 * **Get Started**
