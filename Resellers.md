@@ -12,7 +12,7 @@ This list is regularly updated.
 *   **Referral Code:** Aitor
 *   **Telegram Username:** [@AitorRuiz](https://telegram.me/AitorRuiz)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
+*   **Thread/Website:** [Website](https://gunbot.shop)
 *   **Languages:** Español, English, Portuguese
 *   **Other:** Various support/assistance
 * * *
