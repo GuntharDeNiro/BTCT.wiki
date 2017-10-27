@@ -2,7 +2,7 @@
 
 ![](https://gunthy.org/Themes/default/images/smflogo.png)
 
-*Latest stable version v5.0.4*
+*Latest stable version v3.2.2*
 
 *V5 GUI is not yet out but On The Way !*
 
