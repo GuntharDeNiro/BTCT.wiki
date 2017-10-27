@@ -45,15 +45,7 @@ This list is regularly updated.
 *   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [Website](https://criptotradingbot.com/)
-*   **Languages:** English, French, German, Luxembourgish
-*   **Other:** Free support
-* * *
-*   **Gunthy Username:** [Criptotradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183)
-*   **Referral Code:** Criptotradingbot
-*   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://criptotradingbot.com/)
-*   **Languages:** English, French, German, Luxembourgish
+*   **Languages:** Spanish
 *   **Other:** Free support
 * * *
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
