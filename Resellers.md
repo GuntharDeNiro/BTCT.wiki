@@ -8,37 +8,303 @@ The discount for all codes is 10%.
 This list is regularly updated.
 
 
+*   **Gunthy Username:** [Aitor](https://gunthy.org/forum/index.php?action=profile;u=1494)
+*   **Referral Code:** Aitor
+*   **Telegram Username:** [@AitorRuiz](https://telegram.me/AitorRuiz)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** Español, English, Portuguese
+*   **Other:** Various support/assistance
 
-| Gunthy Username                          | Referral Code    | Telegram Username                        | Direct Purchase (Y/N)                    | Thread/Website                           | Languages                              | Other                                    |
-| ---------------------------------------- | ---------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | -------------------------------------- | ---------------------------------------- |
-| [Aitor](https://gunthy.org/forum/index.php?action=profile;u=1494) | Aitor            | [@AitorRuiz](https://telegram.me/AitorRuiz) | Yes                                      | N/A                                      | Español, English, Portuguese           | Various support/assistance               |
-| [dobcrypto](https://gunthy.org/forum/index.php?action=profile;u=5) | dobygun          | [@dobcrypto](https://telegram.me/dobcrypto) | No                                       | [Section](https://gunthy.org/forum/index.php/board,21.0.html) | Russian, English                       | Can help with running the bot version 4.x. |
-| [Cat](https://gunthy.org/forum/index.php?action=profile;u=60) | GrumpyKitty      | [@LadyDKitty](https://telegram.me/LadyDKitty) | Yes                                      | N/A                                      | English                                | N/A                                      |
-| [CaptainCorporate](https://gunthy.org/forum/index.php?action=profile;u=61) | CaptainCorporate | [@CaptainCorporate](https://telegram.me/CaptainCorporate) | Yes                                      | N/A                                      | English, Turkish                       | N/A                                      |
-| [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16) | Criptonauta_Gun  | [@Cryptonauta](https://telegram.me/Criptonauta) | Yes                                      | N/A                                      | Portuguese, English, Spanish           | N/A                                      |
-| [Crypto_Keeper](https://gunthy.org/forum/index.php?action=profile;u=32) | ck2018           | [@crypto_keeper](https://telegram.me/crypto_keeper) | No                                       | N/A                                      | English                                | N/A                                      |
-| [cw](https://gunthy.org/forum/index.php?action=profile;u=171) | N/A              | [@Cryptowally](https://telegram.me/Cryptowally) | Yes                                      | N/A                                      | English                                | [Gunbot University](https://gunbotuniversity.com/) |
-| [Dante](https://gunthy.org/forum/index.php?action=profile;u=60) | Dante2333        | [@Dante2333](https://telegram.me/Dante2333) | Yes                                      | N/A                                      | English, Spanish, Portuguese           | N/A                                      |
-| [dragonsfire1981](https://gunthy.org/forum/index.php?action=profile;u=1366) | Macca            | [@stevemcmahon](https://telegram.me/stevemcmahon) | No                                       | N/A                                      | English                                | Various support/assistance               |
-| [fuathan](https://gunthy.org/forum/index.php?action=profile;u=2581) | fuathan          | [@fuathanOfficialGunbotReseller](https://telegram.me/fuathanOfficialGunBotSeller) | No                                       | N/A                                      | English, Turkish                       | Various support/assistance               |
-| [GuyTheGuy](https://gunthy.org/forum/index.php?action=profile;u=1515) | GuyTheGuy        | [@GuyTheGuy](https://telegram.me/GuyTheGuy) | Yes                                      | [Thread](https://gunthy.org/forum/index.php/topic,726.0.html) | English, Spanish                       | Various support/assistance               |
-| [liviu](https://gunthy.org/forum/index.php?action=profile;u=70) | N/A              | [@leeview](https://telegram.me/leeview)  | Yes                                      | [Thread](https://gunthy.org/forum/index.php/topic,656.0.html) | English                                | [TheCryptoBot](https://thecryptobot.com/) |
-| [NarKotix](https://gunthy.org/forum/index.php?action=profile;u=1068) | NARKO10          | [@NarKotix](https://telegram.me/NarKotix) | Yes                                      | [Thread](https://gunthy.org/forum/index.php/topic,532.0.html) | English                                | N/A                                      |
-| [nelsonmurciia](https://gunthy.org/forum/index.php?action=profile;u=2046) | N/A              | [@VCMen](https://telegram.me/VCMen)      | Yes                                      | [Website](http://gunbot.trading/)        | Español                                | Venta y Soporte en Español               |
-| [RchGrav](https://gunthy.org/forum/index.php?action=profile;u=1262) | RchGrav          | [@RchGrav](https://telegram.me/RchGrav)  | [Website](http://gunbot.trade/)          | English, Portuguese                      | Various support/assistance and hosting |                                          |
-| [renatodvc](https://gunthy.org/forum/index.php?action=profile;u=219) | RENATODVC        | [@renatodvc](https://telegram.me/renatodvc) | Yes                                      | N/A                                      | English, Portuguese                    | N/A                                      |
-| [sids1jain](https://gunthy.org/forum/index.php?action=profile;u=1723) | CryptoSid        | [@Sids1jain](https://telegram.me/Sids1jain) | Yes                                      | [Website](http://thegunbot.com/)         | English                                | Various support/assistance               |
-| [SomeRandy](https://gunthy.org/forum/index.php?action=profile;u=944) | Anurag           | [@AnuragPutti](https://telegram.me/AnuragPutti) | Yes                                      | N/A                                      | English, Hindi                         | N/A                                      |
-| [soyab0007](https://gunthy.org/forum/index.php?action=profile;u=33) | SOYAB            | [@Soyab007](https://telegram.me/@Soyab007) | Yes                                      | [Website](https://www.tradingbotpro.com/) | English, Hindi                         | Various support/assistance               |
-| [Swordfish85](https://gunthy.org/forum/index.php?action=profile;u=21) | Swordfish        | [@Sword_Fish](https://telegram.me/Sword_Fish) | [Thread](https://gunthy.org/forum/index.php/topic,1212.0.html) | Yes                                      | English, German                        | Various support/assistance               |
-| [Thuong Tin](https://gunthy.org/forum/index.php?action=profile;u=2564) | GoldenBuffaloes  | [@stvteam](https://telegram.me/stvteam)  | Yes                                      | [Website](http://gunbot.trauvangdn.vn/)  | Vietnamese, English                    | N/A                                      |
-| [Criptotradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183) | Criptotradingbot | [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb) | Yes                                      | [Website](https://criptotradingbot.com/) | Spanish                                | Free support                             |
-| [Exquitas](https://gunthy.org/forum/index.php?action=profile;u=1659) | exq19            | [@exquitas](https://telegram.me/exquitas) | Yes                                      | [Website](https://www.gunbot.tv/)         | English, French, German, Luxembourgish | Support Admin/Free Support               |
-| [jontix](https://gunthy.org/forum/index.php?action=profile;u=145) | jonerys          | [@poytb](https://telegram.me/jonerys)    | Yes                                      | N/A                                      | Portuguese, English                    | Various support/assistance               |
-| [kelagland](https://gunthy.org/forum/index.php?action=profile;u=904) | kelagland        | [@kelagland](https://telegram.me/kelagland) | Yes                                      | N/A                                      | English                                | Various support/assistance               |
-| [Krypto](https://gunthy.org/forum/index.php?action=profile;u=2586) | KryptoGB         | [@KryptoGB](https://telegram.me/KryptoGB) | Yes                                      | N/A                                      | English                                | Various support/assistance               |
-| [Nostromo_VL](https://gunthy.org/forum/index.php?action=profile;u=998) | Nospromo         | [@CryptoNostromo](https://telegram.me/CryptoNostromo) | Yes                                      | N/A                                      | French, English                        | Various support/assistance               |
-| [okkies](https://gunthy.org/forum/index.php?action=profile;u=2422) | okkies           | [@poytb](https://telegram.me/poytb)      | Yes                                      | N/A                                      | English, Dutch                         | Various support/assistance               |
-| [sakus](https://gunthy.org/forum/index.php?action=profile;u=2977) | Sakus            | [@TheRealSakus](https://telegram.me/TheRealSakus) | Yes                                      | N/A                                      | German, English                        | Various support/assistance               |
-| [Turbosteel1](https://gunthy.org/forum/index.php?action=profile;u=1693) | Turbo10          | [@Turbosteel](https://telegram.me/Turbosteel) | Yes                                      | N/A                                      | English                                | Various support/assistance               |
+* * *
+
+*   **Gunthy Username:** [dobcrypto](https://gunthy.org/forum/index.php?action=profile;u=5)
+*   **Referral Code:** dobygun
+*   **Telegram Username:** [@dobcrypto](https://telegram.me/dobcrypto)
+*   **Direct Purchase:** No
+*   **Thread/Website:** N/A
+*   **Languages:** Russian, English
+*   **Other:** Can help with running the bot version 4.x.
+
+* * *
+
+*   **Gunthy Username:** [Cat](https://gunthy.org/forum/index.php?action=profile;u=60)
+*   **Referral Code:** GrumpyKitty
+*   **Telegram Username:** [@LadyDKitty](https://telegram.me/LadyDKitty)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [CaptainCorporate](https://gunthy.org/forum/index.php?action=profile;u=61)
+*   **Referral Code:** CaptainCorporate
+*   **Telegram Username:** [@CaptainCorporate](https://telegram.me/CaptainCorporate)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, Turkish
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
+*   **Referral Code:** Criptonauta_Gun
+*   **Telegram Username:** [@Cryptonauta](https://telegram.me/Criptonauta)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** Portuguese, English, Spanish
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [Crypto_Keeper](https://gunthy.org/forum/index.php?action=profile;u=32)
+*   **Referral Code:** ck2018
+*   **Telegram Username:** [@crypto_keeper](https://telegram.me/crypto_keeper)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [cw](https://gunthy.org/forum/index.php?action=profile;u=171)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@Cryptowally](https://telegram.me/Cryptowally)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** [Gunbot University](https://gunbotuniversity.com/)
+
+* * *
+
+*   **Gunthy Username:** [Dante](https://gunthy.org/forum/index.php?action=profile;u=60)
+*   **Referral Code:** Dante2333
+*   **Telegram Username:** [@Dante2333](https://telegram.me/Dante2333)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, Spanish, Portuguese
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [dragonsfire1981](https://gunthy.org/forum/index.php?action=profile;u=1366)
+*   **Referral Code:** Macca
+*   **Telegram Username:** [@stevemcmahon](https://telegram.me/stevemcmahon)
+*   **Direct Purchase:** No
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [fuathan](https://gunthy.org/forum/index.php?action=profile;u=2581)
+*   **Referral Code:** fuathan
+*   **Telegram Username:** [@fuathanOfficialGunbotReseller](https://telegram.me/fuathanOfficialGunBotSeller)
+*   **Direct Purchase:** No
+*   **Thread/Website:** N/A
+*   **Languages:** English, Turkish
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [GuyTheGuy](https://gunthy.org/forum/index.php?action=profile;u=1515)
+*   **Referral Code:** GuyTheGuy
+*   **Telegram Username:** [@GuyTheGuy](https://telegram.me/GuyTheGuy)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,726.0.html)
+*   **Languages:** English, Spanish
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [liviu](https://gunthy.org/forum/index.php?action=profile;u=70)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@leeview](https://telegram.me/leeview)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,656.0.html)
+*   **Languages:** English
+*   **Other:** [TheCryptoBot](https://thecryptobot.com/)
+
+* * *
+
+*   **Gunthy Username:** [NarKotix](https://gunthy.org/forum/index.php?action=profile;u=1068)
+*   **Referral Code:** NARKO10
+*   **Telegram Username:** [@NarKotix](https://telegram.me/NarKotix)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,532.0.html)
+*   **Languages:** English
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [nelsonmurciia](https://gunthy.org/forum/index.php?action=profile;u=2046)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@VCMen](https://telegram.me/VCMen)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](http://gunbot.trading/)
+*   **Languages:** Español
+*   **Other:** Venta y Soporte en Español
+
+* * *
+
+*   **Gunthy Username:** [RchGrav](https://gunthy.org/forum/index.php?action=profile;u=1262)
+*   **Referral Code:** RchGrav
+*   **Telegram Username:** [@RchGrav](https://telegram.me/RchGrav)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](http://gunbot.trade/)
+*   **Languages:** English, Portuguese
+*   **Other:** Various support/assistance and hosting
+
+* * *
+
+*   **Gunthy Username:** [renatodvc](https://gunthy.org/forum/index.php?action=profile;u=219)
+*   **Referral Code:** RENATODVC
+*   **Telegram Username:** [@renatodvc](https://telegram.me/renatodvc)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, Portuguese
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [sids1jain](https://gunthy.org/forum/index.php?action=profile;u=1723)
+*   **Referral Code:** CryptoSid
+*   **Telegram Username:** [@Sids1jain](https://telegram.me/Sids1jain)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](http://thegunbot.com/)
+*   **Languages:** English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [SomeRandy](https://gunthy.org/forum/index.php?action=profile;u=944)
+*   **Referral Code:** Anurag
+*   **Telegram Username:** [@AnuragPutti](https://telegram.me/AnuragPutti)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, Hindi
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [soyab0007](https://gunthy.org/forum/index.php?action=profile;u=33)
+*   **Referral Code:** SOYAB
+*   **Telegram Username:** [@Soyab007](https://telegram.me/@Soyab007)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](https://www.tradingbotpro.com/)
+*   **Languages:** English, Hindi
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [Swordfish85](https://gunthy.org/forum/index.php?action=profile;u=21)
+*   **Referral Code:** Swordfish
+*   **Telegram Username:** [@Sword_Fish](https://telegram.me/Sword_Fish)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,1212.0.html)
+*   **Languages:** English, German
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [Thuong Tin](https://gunthy.org/forum/index.php?action=profile;u=2564)
+*   **Referral Code:** GoldenBuffaloes
+*   **Telegram Username:** [@stvteam](https://telegram.me/stvteam)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](http://gunbot.trauvangdn.vn/)
+*   **Languages:** Vietnamese, English
+*   **Other:** N/A
+
+* * *
+
+*   **Gunthy Username:** [Criptotradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183)
+*   **Referral Code:** Criptotradingbot
+*   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](https://criptotradingbot.com/)
+*   **Languages:** English, French, German, Luxembourgish
+*   **Other:** Free support
+
+* * *
+
+*   **Gunthy Username:** [Exquitas](https://gunthy.org/forum/index.php?action=profile;u=1659)
+*   **Referral Code:** Exquitas
+*   **Telegram Username:** [@exquitas](https://telegram.me/exquitas)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](https://www.gunbot.tv/)
+*   **Languages:** English, French, German, Luxembourgish
+*   **Other:** Support Admin/Free Support
+
+* * *
+
+*   **Gunthy Username:** [jontix](https://gunthy.org/forum/index.php?action=profile;u=145)
+*   **Referral Code:** jonerys
+*   **Telegram Username:** [@poytb](https://telegram.me/jonerys)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** Portuguese, English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [kelagland](https://gunthy.org/forum/index.php?action=profile;u=904)
+*   **Referral Code:** kelagland
+*   **Telegram Username:** [@kelagland](https://telegram.me/kelagland)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [Krypto](https://gunthy.org/forum/index.php?action=profile;u=2586)
+*   **Referral Code:** KryptoGB
+*   **Telegram Username:** [@KryptoGB](https://telegram.me/KryptoGB)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [Nostromo_VL](https://gunthy.org/forum/index.php?action=profile;u=998)
+*   **Referral Code:** Nospromo
+*   **Telegram Username:** [@CryptoNostromo](https://telegram.me/CryptoNostromo)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** French, English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [okkies](https://gunthy.org/forum/index.php?action=profile;u=2422)
+*   **Referral Code:** okkies
+*   **Telegram Username:** [@okkies](https://telegram.me/okkies)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, Dutch
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [sakus](https://gunthy.org/forum/index.php?action=profile;u=2977)
+*   **Referral Code:** Sakus
+*   **Telegram Username:** [@TheRealSakus](https://telegram.me/TheRealSakus)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** German, English
+*   **Other:** Various support/assistance
+
+* * *
+
+*   **Gunthy Username:** [Turbosteel1](https://gunthy.org/forum/index.php?action=profile;u=1693)
+*   **Referral Code:** Turbo10
+*   **Telegram Username:** [@Turbosteel](https://telegram.me/Turbosteel)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** Various support/assistance
+
+* * *
 
