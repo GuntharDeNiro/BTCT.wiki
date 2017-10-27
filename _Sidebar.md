@@ -9,15 +9,15 @@
   - [[Linux Installation|Linux Installation]]
   - [[Config File Explained|Config File Explained]]
 * **How to Get Gunbot**
-  - [[Summary|Summary]]
+  - [[Summary|Purchasing Gunbot]]
   - [[Resellers|Resellers]]
   - [[Become a Reseller| Become a Reseller]]
 * **Trading Strategies**
-  - [[Introduction|Introduction]]
+  - [[Introduction|About Gunbot Strategies]]
   - [[Bollinger Band|Bollinger Band]]
   - [[Gain|Gain]]
   - [[Ping Pong|Ping Pong]]
-  - [[StepGain|Step Gain]]
+  - [[StepGain|StepGain]]
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 * **Third Party Tools**
