@@ -50,7 +50,7 @@ This list is regularly updated.
 * * *
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
 *   **Referral Code:** Criptonauta_Gun
-*   **Telegram Username:** [@Cryptonauta](https://telegram.me/Criptonauta)
+*   **Telegram Username:** [@Criptonauta](https://telegram.me/Criptonauta)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** N/A
 *   **Languages:** Portuguese, English, Spanish
