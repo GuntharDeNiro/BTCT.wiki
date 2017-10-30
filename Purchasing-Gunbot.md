@@ -4,7 +4,7 @@ You have three options to get a Licence of Gunbot :
 
 1. Directly ask [Gunthar](https://gunthy.org/forum/index.php?action=pm;sa=send;u=1) by sending him a PM, then he will guide you through the process
 
-2. Chose one of the [Resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
+2. Contact one of the [Resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
 
 3. Use the forum [marketplace](https://gunthy.org/forum/index.php/board,4.0.html) to get a "used" licence from other users.
 
