@@ -1,1 +1,42 @@
-placeholder
+# Getting started with Gunthy GUI
+
+The new UI introduces a new way of handling strategies and pairs: you can now save presets of your settings for them to run at any time (called 'setups'). Get familiar with the basic concepts.
+
+
+
+1. **Create a password for your Gunthy GUI.** When opening Gunthy GUI for the first time, you have to setup a password first. Make sure you remember it.
+
+   ​
+
+2. **Add your exchange API key & secret.** You only need to do this once. This is essential for Gunbot to be able to trade.
+
+
+![ui-api-keys](https://user-images.githubusercontent.com/2372008/32149961-61313436-bd0c-11e7-99e8-cf6d5fb28f5f.png) 
+
+   ​
+
+3. **Configure your trading strategies**. Edit all your strategy settings on a single page.
+
+
+![ui-api-keys](https://user-images.githubusercontent.com/2372008/32149961-61313436-bd0c-11e7-99e8-cf6d5fb28f5f.png) 
+
+   ​
+
+4. **Create a setup and save it.** This is where you select your trading pairs and set strategies.
+
+
+![ui-setup](https://user-images.githubusercontent.com/2372008/32149954-5f302156-bd0c-11e7-84a2-8011305c6f04.png) 
+   ​
+
+5. **Preview your setup and run Gunbot at the dashboard** Use the preview function to double check on your setup before activating it,  When all looks good, run Gunbot directly from the dashboard.
+
+  *You can save many different setups. If you want to run another setup, you can stop running the current one on the dashboard before starting another setup. You could for example have two setups containing the same pairs but different strategy settings for bearish or bullish markets.* *If you've made any changes to a strategy or setup, restart your setup to apply your changes.*
+
+
+ ![ui-dashboard](https://user-images.githubusercontent.com/2372008/32149963-61875064-bd0c-11e7-927e-8fe5a3b723a9.png)
+
+
+
+
+> If you forget the password for Gunthy GUI, remove the file `db.sqlite` to create a new one. You will lose your settings by doing so.
+
