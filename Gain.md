@@ -1,6 +1,6 @@
 # Gain
 
-[Info on EMA]: https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average
+>[Info on EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average)
 
 Set Gunbot to buy when the price reaches a fixed percentage below the lowest EMA at that moment, and sell when the price is a defined percent higher than the price it bought for.
 
