@@ -1,5 +1,7 @@
 ## Welcome to the Gunbot Wiki! 
 
+![gunthar---logo](https://user-images.githubusercontent.com/2372008/32069628-fc0f5efe-ba89-11e7-9b73-9fc6ff4cb147.png)
+
 > **Latest stable version: Gunbot XT Edition (v5.0.5.6) - Includes a shiny new GUI**
 >
 > This wiki is written for the latest stable release.
