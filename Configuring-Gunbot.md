@@ -12,14 +12,14 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 
 > **Contents:**
 >
-> 1. [Client](#Client-settings)
-> 2. [WebSockets](#WebSockets-settings-ws)
-> 2. [Bot](#Bot-settings)
-> 2. [TradingView](#Tradingview-settings-part-of-bot-section)
-> 2. [IMAP listener](Imap-listener-settings-for-Tradingview-plugin)
-> 2. [Exchanges](#Exchanges)
-> 2. [Pairs](#Pairs)
-> 2. [Strategy settings](#Strategy-settings)
+> 1. [Client](#client-settings)
+> 2. [WebSockets](#webSockets-settings-ws)
+> 2. [Bot](#bot-settings)
+> 2. [TradingView](#tradingview-settings-part-of-bot-section)
+> 2. [IMAP listener](imap-listener-settings-for-Tradingview-plugin)
+> 2. [Exchanges](#exchanges)
+> 2. [Pairs](#pairs)
+> 2. [Strategy settings](#strategy-settings)
 
 
 
