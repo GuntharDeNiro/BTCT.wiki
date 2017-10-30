@@ -22,7 +22,7 @@
   - [[Supported exchanges|Supported exchanges]] ​
 * **Trading strategies**
   - [[About Gunbot strategies|About Gunbot strategies]]
-  - [[Bollinger Band|Bollinger Bands]]
+  - [[Bollinger Bands|Bollinger Bands]]
   - [[StepGain|StepGain]]
   - [[Gain|Gain]]
   - [[PingPong|PingPong]]
