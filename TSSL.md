@@ -4,7 +4,7 @@
 
 Set a range for trailing even lower buy prices, or getting even better sell prices without risking much potential profit.
 
-For selling it works like this: you define a range around your last bought price, say you bought at 0.100 and set a range of 0.5%, Gunbot will now wait until price reaches either 0.095 or 0.105. When the lower value is reached, a sell order will be placed. When the higher value is reached, the range trails up and would now be set from 0.100 to 0.110. This could go on forever, as long as the price keeps going up and does not hit the lower part of the range at any moment (at which a sell order would be placed). You can select an option to only sell at profit, when you're still in the initial range there would otherwise be the risk of a stop limit sell at loss.
+For selling it works like this: you define a range around your last bought price, say you bought at 0.100 and set a range of 0.5%, Gunbot will now wait until price reaches either 0.095 or 0.105. When the lower value is reached, a sell order will be placed. When the higher value is reached, the range trails up and would now be set from 0.100 to 0.110. This could go on forever, as long as the price keeps going up and does not hit the lower boundary of the range at any moment (at which a sell order would be placed). You can select an option to only sell at profit, when you're still in the initial range there would otherwise be the risk of a stop limit sell at loss.
 
 For buying, it works the other way around, ever looking for a better buy price. Starting point for buying is the lowest EMA.
 
