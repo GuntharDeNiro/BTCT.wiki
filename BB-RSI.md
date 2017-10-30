@@ -1,4 +1,4 @@
-# Bollinger Bands - Relative Strenght Index (BBRSI)
+# Bollinger Bands - Relative Strenght Index (bbrsi)
 
 
 [Info on RSI]: https://en.wikipedia.org/wiki/Relative_strength_index
