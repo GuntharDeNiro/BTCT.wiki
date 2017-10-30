@@ -3,6 +3,7 @@
 This strategy can be used for pairs that move up and down between a predictable price range for longer periods. You set fixed prices at which Gunbot should buy and sell.
 
 
+>[Pingpong tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
 
 ## Relevant settings
