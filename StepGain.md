@@ -1,6 +1,6 @@
 # Stepgain
 
-[Info on EMA]: https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average
+> [Info on EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average)
 
 Stepgain is similar to gain, but here you set a minimum buy level below the lowest EMA at that moment, and a second, even lower buy level. Gunbot will buy when the price stops dropping after reaching the first buy level, or when it keeps dropping and reaches the second buy level. This way you can try to get a really good buy price. 
 
@@ -13,7 +13,7 @@ It is no longer needed to configure the trendwatcher manually.
 > The aim is to get higher profits. How is that done? By defining different levels or steps of gain.
 
 
->[Stepgain tuner (thanks @allanster!)]: https://gunthy.org/forum/index.php/topic,1788.0.html
+>[Stepgain tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
 
 
