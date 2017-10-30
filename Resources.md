@@ -1,4 +1,9 @@
+# Community resources
+
+
+
 ## Configs
+
 [Krypto's All Pairs Gunbot Config and Advice](https://gist.github.com/KryptoGB/7b98d073d01cf0bd9d8ad39bd6930059)  Run, All The Pairs!  Good advice for newbies. Stepgain 5.0.4
 
 [Diesel's Stepgain](https://github.com/GuntharDeNiro/BTCT/wiki/What%3F-Diesels-Config-for-Stepgain)  The original Stepgain config that started them all 5.0.4
@@ -8,7 +13,9 @@
 [Dante's Stepgain/Gain](https://pastebin.com/WSZdAP1m) 5.0.5.5 This only works for bittrex 5 minutes (bot parameters have been modified) not used anymore as Dante exclusively uses Tradingview plugin for gunbot
 
 [Vosechu's 3.3.2 config](https://gist.github.com/vosechu/91705eb5ced52512c61cca47e4367bc3)  Gain/Stepgain for 3.3.2
- 
+
+
+
 ## Tools
 [Berti's Gunfigurator-NODE](https://github.com/atomize/Gunfigurator-NODE) A self-hosted version of Gunfigurator that allows for real-time editing of the Gunbot 5.x.x configuration file from a web browser
 
@@ -28,7 +35,7 @@
 
 [Skjalls Gunbot GUI](https://gunthygui.com/) Paid, 7 day free trial
 
-[br41nbug's Free Tracking Spreadsheet for Bittrex](https://gunthy.org/index.php/topic,1248.msg5979.html#msg5979)
+[br41nbug's Free Tracking Spreadsheet for Bittrex](https://gunthy.org/forum/index.php/topic,1248.msg5979.html#msg5979)
 
 [Nate's Gunbot Config Updater](https://github.com/zcpnate/Gunbot-Polo-Updater/) Also features Dump Protect and BTCPanic
 
@@ -38,18 +45,22 @@
 
 [Moxis's Cryptolator](https://moxis.github.io/Cryptolator/)  Telegram notifications from Polo and Bittrex
 
-[Jessmil's Gunbot MarketTrender](https://gunthy.org/index.php/topic,1460.0.html) Paid, Change config based on market conditions, Work In Progress
+[Jessmil's Gunbot MarketTrender](https://gunthy.org/forum/index.php/topic,1460.0.html) Paid, Change config based on market conditions, Work In Progress
 
 [Nidkil's Gunbot Config Updater](https://github.com/nidkil/gunbot_config_updater)  Update config automatically from a Url
 
 [Gunbot Proxy](https://github.com/taniman/gunbotproxycommunity) Free Proxy for Gunbot on Poloniex 
- 
+
+
+
 ## Exploring Gunbot
 [Krypto's Double Up Exploit for Stepgain](https://gist.github.com/KryptoGB/ebe716caf0e7970630ef67ccd12c2872) Works on other strategies too
 
-[Exquitas Trading View Tutorial](https://gunthy.org/index.php/topic,1401.0.html)
+[Exquitas Trading View Tutorial](https://gunthy.org/forum/index.php/topic,1401.0.html)
 
-[Culture's How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/index.php/topic,1417.msg6945.html#msg6945)
+[Culture's How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/forum/index.php/topic,1417.msg6945.html#msg6945)
+
+
 
 ## Tips and advice
 > DON'T USE YOUR RENT MONEY TO FEED THE BOT! -Diesel
@@ -62,7 +73,10 @@
 
 > Turn Double_Up false until you know what that setting does and when/how to use it properly.
 
+
+
 ## Useful Links
+
 [CryptoPanic news aggregator](https://cryptopanic.com/)
 
 [The Golden Moving Average Crossover](https://www.benzinga.com/trading-ideas/technicals/15/08/5764478/study-determines-the-best-moving-average-crossover-trading-st)
