@@ -3,10 +3,10 @@
 > **Contents:**
 >
 > 1. [Download Gunbot](#1-download-gunbot)
-> 2. [Installation](#2-unpack-install-required-software)
-> 3. [Running the GUI](#3-run-gunthy-gui )
+> 2. [Installation](#2-unpack--install)
+> 3. [Running the GUI](#3-run-gunthy-ui)
 > 4. [Optional: manually edit config.js](#optional-manually-setup-the-json-configuration-file)
-> 5. [Learn about Gunbot strategies](#learn-about-Gunbot-strategies)
+> 5. [Learn about Gunbot strategies](#learn-about-gunbot-strategies)
 
 
 
