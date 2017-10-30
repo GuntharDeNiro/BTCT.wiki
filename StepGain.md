@@ -6,7 +6,7 @@ Stepgain is similar to gain, but here you set a minimum buy level below the lowe
 
 With selling, you define a minimum gain as a percentage compared to the bought price, and a second sell level at which you’d definitely want to sell. A sell order will be placed when the first level is reached and the price no longer increases, or when the second level is reached. This way you can get much higher gains then setting a single fixed gain.
 
-It is no longer needed to configure the trendwatcher manually.
+It is no longer needed or possible to configure the trendwatcher manually.
 
 
 
