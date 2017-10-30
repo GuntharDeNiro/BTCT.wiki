@@ -1,15 +1,26 @@
-## Welcome to the GUNBOT Wiki! 
+## Welcome to the Gunbot Wiki! 
 
-![](https://gunthy.org/Themes/default/images/smflogo.png)
+> **Latest stable version: Gunbot XT Edition (v5.0.5.6) - Includes a shiny new GUI**
+>
+> This wiki is written for the latest stable release.
 
-*Latest stable version v3.2.2*
 
-*V5 GUI is not yet out but On The Way !*
 
-*This wiki is 3.3.2 lovers compliant*
+Gunbot is an easy to use, advanced crypto trading bot. You define your trading strategy and watch Gunbot do the trading for you. Enabling you to get up to hundreds of profitable trades per day, 24/7.
 
-This wiki is under preparation with existing pages from previous wiki that being imported + new content.
+For security reasons, Gunbot runs on your local computer or your server only. This way your trading API secret stays private, and nobody can influence your trading.
 
-**DISCLAIMER:** I suggest everyone to read this wiki, even if you don't want to buy the GUNBOT: the algorithm this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with GUNBOT is the ability to trade and make profit 24/7, even when you sleep.
+No need for a subscription, a one time fee gets you lifetime support and software updates.
 
-Disclaimer origin : [First BitcoinTalk thread](https://bitcointalk.org/index.php?topic=1715214.0).
+Gunbot is used by thousands of users and has an awesome community  :heart:
+
+**We aim to build the perfect money machine.**
+
+
+
+
+
+**DISCLAIMER:** We suggest everyone to read this wiki, even if you don't want to buy Gunbot: the algorithms this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with Gunbot is the ability to trade and make profit 24/7, even when you sleep.
+
+
+Project origin: [BitcoinTalk thread](https://bitcointalk.org/index.php?topic=1715214.0).
