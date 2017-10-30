@@ -1,6 +1,6 @@
 # Bollinger Bands (bb)
 
-[Info on Bollinger Bands]: https://en.wikipedia.org/wiki/Bollinger_Bands
+>[Info on Bollinger Bands] (https://en.wikipedia.org/wiki/Bollinger_Bands)
 
 Bollinger Bands indicate relative high and low prices, using this information you can thus buy relatively low and sell relatively high. With this strategy you can configure at which percentage from the lower Bollinger Band Gunbot should buy, and at which percentage from the upper Bollinger Band a sell order should be placed.  Bollinger Bands are referred to as `bb` in the config.js file.
 
@@ -16,7 +16,7 @@ This strategy is often combined with Stepgain, with bb as the buying strategy, t
 
 
 
-> [BB tuner (thanks @allanster!)]: https://gunthy.org/forum/index.php/topic,1788.0.html
+>[BB tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
 
 
