@@ -92,7 +92,7 @@ Examples:
 * BUY_POLONIEX_BTC_ETH would buy ETH using BTC		
 * SELL_POLONIEX_USDT_BTC would sell BTC for USDT
 * STOPLOSS_BITTREX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered.
-		
+  ​	
 For Bittrex
 BUY_BITTREX_MAINPAIR-TRADINGPAIR
 Examples:
