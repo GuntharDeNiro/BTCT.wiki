@@ -122,7 +122,7 @@ This list is regularly updated.
 * * *
 *   **Gunthy Username:** [jontix](https://gunthy.org/forum/index.php?action=profile;u=145)
 *   **Referral Code:** jonerys
-*   **Telegram Username:** [@poytb](https://telegram.me/jonerys)
+*   **Telegram Username:** [@jonerys](https://telegram.me/jonerys)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** N/A
 *   **Languages:** Portuguese, English
@@ -175,6 +175,14 @@ This list is regularly updated.
 *   **Thread/Website:** N/A
 *   **Languages:** English, Dutch
 *   **Other:** Various support/assistance
+* * *
+*   **Gunthy Username:** [pim](https://gunthy.org/forum/index.php?action=profile;u=259)
+*   **Referral Code:** pim
+*   **Telegram Username:** [@boekenbox](https://telegram.me/boekenbox)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, German, Dutch
+*   **Other:** Personal support
 * * *
 *   **Gunthy Username:** [RchGrav](https://gunthy.org/forum/index.php?action=profile;u=1262)
 *   **Referral Code:** RchGrav
@@ -247,4 +255,13 @@ This list is regularly updated.
 *   **Thread/Website:** N/A
 *   **Languages:** English
 *   **Other:** Various support/assistance
+* * *
+*   Gunthy Username: [x-online](https://gunthy.org/forum/index.php?action=profile;u=1757)
+*   Referral Code: 10percents
+*   Telegram Username: [@poytb](https://telegram.me/poytb)
+*   Direct Purchase: Yes
+*   Thread/Website: N/A
+*   Languages: Thai, English 
+*   Other: Setup Assistance, Premium Config, Group support, 1 on 1 training
+
 
