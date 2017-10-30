@@ -84,7 +84,6 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 | `TV_PYRAMID`            | false         | *Values: true or false.* Setting this value to true enables the use of pyramid contracts through Tradingview.This might possibly trigger a large amount of trades. Be sure to have checked your strategy and balances before trying this. |
 | `TV_TRADING_LIMIT_SELL` | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit sell orders placed through Tradingview The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
 | `TV_PROTECTION`         | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
-| `RETRY_TV_ORDER`        | false         | *Values: true or false.* This parameter can be used to prevent consecutive orders being placed when orders are not successful. Set this to false to disable looping of orders. |
 
 
 
