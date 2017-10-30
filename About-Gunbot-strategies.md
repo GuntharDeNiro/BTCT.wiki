@@ -21,8 +21,8 @@ Settings for strategies are global, and apply to all pairs that you set to run o
 
 > **Contents:**
 >
-> 1. [All strategy combinations](#Strategies-and-combining-them)
-> 2. [Using Overrides](#Using-overrides)
+> 1. [All strategy combinations](#strategies-and-combining-them)
+> 2. [Using Overrides](#using-overrides)
 
 
 
