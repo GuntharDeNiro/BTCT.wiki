@@ -16,7 +16,7 @@ Let's assume we have three different market conditions to create setups for:
 
 1. Prices are going to the moon, all over the market. (let's call this setup "Super Bullish")
 
-2. Prices are kind of flat, there are fluctiations, but nothing is going seriously down- or upwards (let's call this setups "Sideways")
+2. Prices are kind of flat, there are fluctiations, but nothing is going seriously down- or upwards. (let's call this setups "Sideways")
 
 3. Prices are going down and fast, all over the market. (let's call this setup "Super Bearish")
 
