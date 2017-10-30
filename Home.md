@@ -20,6 +20,7 @@ Gunbot is used by thousands of users and has an awesome community  :heart:
 
 
 
+
 **DISCLAIMER:** We suggest everyone to read this wiki, even if you don't want to buy Gunbot: the algorithms this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with Gunbot is the ability to trade and make profit 24/7, even when you sleep.
 
 
