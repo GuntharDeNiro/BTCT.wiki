@@ -32,7 +32,7 @@ To handle these market conditions, we'll use two different strategies, and one o
 
 |                   | Strategy                                 | Logic                                    |
 | ----------------- | ---------------------------------------- | ---------------------------------------- |
-| **Super Bullish** | Fast, aggressive `stepgain`              | Market is great, let's buy on small price drops at fast trends and sell on moderate to great gains. |
+| **Super Bullish** | Fast, aggressive `stepgain`              | Market is great, let's buy on small price drops at fast trends and sell for moderate to great gains. |
 | **Sideways**      | Slower, conservative`bbstepgain`         | Market is kind of neutral, let's be more careful and only buy low on the lower Bollinger Band, sell for moderate to great gains. |
 | **Super Bearish** | Slower, sell only with `bbstepgain` + `BUY_ENABLED` override | Market is a total disaster. Let's only sell our assets as soon as a profit is reached. Do not buy again until market improves and another setup is activated. |
 
