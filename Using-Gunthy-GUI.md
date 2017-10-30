@@ -18,7 +18,7 @@ The new UI introduces a new way of handling strategies and pairs: you can now sa
 3. **Configure your trading strategies**. Edit all your strategy settings on a single page.
 
 
-![ui-api-keys](https://user-images.githubusercontent.com/2372008/32149961-61313436-bd0c-11e7-99e8-cf6d5fb28f5f.png) 
+![ui-api-keys](https://user-images.githubusercontent.com/2372008/32149960-60d66b96-bd0c-11e7-975d-8e8e45d65cb0.png) 
 
    ​
 
