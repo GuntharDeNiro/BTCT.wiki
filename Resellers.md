@@ -24,14 +24,6 @@ This list is regularly updated.
 *   **Languages:** Russian, English
 *   **Other:** Can help with running the bot version 4.x.
 * * *
-*   **Gunthy Username:** [Cat](https://gunthy.org/forum/index.php?action=profile;u=60)
-*   **Referral Code:** GrumpyKitty
-*   **Telegram Username:** [@LadyDKitty](https://telegram.me/LadyDKitty)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** English
-*   **Other:** N/A
-* * *
 *   **Gunthy Username:** [CaptainCorporate](https://gunthy.org/forum/index.php?action=profile;u=61)
 *   **Referral Code:** CaptainCorporate
 *   **Telegram Username:** [@CaptainCorporate](https://telegram.me/CaptainCorporate)
