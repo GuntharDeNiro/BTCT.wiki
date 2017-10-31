@@ -33,7 +33,7 @@ Following settings options are available for `stepgain`
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
 | `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `PERIOD`             | 55            | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes |
+| `PERIOD`             | 15            | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes |
 | `BUY_LEVEL`          | 0.1           | *Values: numerical – represent a percentage.* Relevant: when gain is used as buying strategy – also acts as global protection against buying above EMA for other strategies. This setting can be used as protection against buying above EMA. The default value of 0.1% will prevent the bot from buying when the price is not at least >0.1 % under the lowest EMA. |
 | `GAIN`               | 0.6           | *Values: numerical – represents a percentage.* Used as a security setting, defining the minimum gain of all your trades. |
 | `EMA1`               | 16            | *Values: numerical – represents an amount of candlesticks.* Set this to the amount of candlesticks you want to use for your long EMA calculation. The closing price for each candle is used in the EMA calculation. For example: when you set PERIOD to 5, and want to have 2h for long EMA – you need to set EMA1 to 24 (24 * 5 mins). |
