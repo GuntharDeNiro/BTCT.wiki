@@ -84,7 +84,7 @@ This list is regularly updated.
 *   **Referral Code:** Exquitas
 *   **Telegram Username:** [@exquitas](https://telegram.me/exquitas)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://www.gunbot.tv/)
+*   **Thread/Website:** [Website](https://www.crypto-tradingbot.com/)
 *   **Languages:** English, French, German, Luxembourgish
 *   **Other:** Support Admin/Free Support
 * * *
