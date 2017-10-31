@@ -9,7 +9,7 @@ Gunbot has six different strategies that can be used to trade: most of these can
 | `gain`     | Buy at a percentage below EMA, sell when your set gain is reached. |
 | `stepgain` | Like gain, but after hitting initial buy or sell level, a trend watcher will check if prices will further decrease or increase - making sure to only buy or sell when the trend reverses . |
 | `bb`       | Buy and Sell at configurable points between the lower and upper Bollinger Bands. |
-| `bbrsi`    | Combine Bollinger Bands with the Relative Strenght Index, to only buy or sell when pairs are oversold or overbought. |
+| `bbrsi`    | Combine Bollinger Bands with the Relative Strength Index, to only buy or sell when pairs are oversold or overbought. |
 | `pp`       | Set a fixed buy and sell price, perfect for coins that stay withing a predictable price range. |
 | `tssl`     | Trailing Stop / Stop Limit: a moving range for buying and selling, trailing optimal buy and sell levels. |
 
