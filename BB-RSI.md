@@ -1,9 +1,9 @@
-# Bollinger Bands - Relative Strenght Index (bbrsi)
+# Bollinger Bands - Relative Strength Index (bbrsi)
 
 
 >[Info on RSI](https://en.wikipedia.org/wiki/Relative_strength_index)
 
-With this strategy Bollinger Bands and Relative Strenght Index (RSI) are combined, making sure you only buy or sell when the market is oversold or overbought.
+With this strategy Bollinger Bands and Relative Strength Index (RSI) are combined, making sure you only buy or sell when the market is oversold or overbought.
 
 It works like this (with default values): Gunbot will buy when the price matches LOW_BB 1 and RSI is below 30, when a coin is oversold and very likely to increase in price. Gunbot will sell when price meets HIGH_BB 1 and RSI is above 70, when the coin is overbought and likely to decrease in price soon.
 
