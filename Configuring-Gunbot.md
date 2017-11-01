@@ -15,7 +15,7 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 > 1. [WebSockets](#websockets-settings-ws)
 > 2. [Bot](#bot-settings)
 > 3. [TradingView](#tradingview-settings-part-of-bot-section)
-> 4. [IMAP listener](imap-listener-settings-for-Tradingview-plugin)
+> 4. [IMAP listener](#imap-listener-settings-for-tradingview-plugin)
 > 5. [Exchanges](#exchanges)
 > 6. [Pairs](#pairs)
 > 7. [Strategy settings](#strategy-settings)
