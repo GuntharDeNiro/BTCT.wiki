@@ -1,6 +1,6 @@
 # Candlestick period
 
-[Info on candlestick patterns]: https://en.wikipedia.org/wiki/Candlestick_pattern
+[Info on candlestick patterns](https://en.wikipedia.org/wiki/Candlestick_pattern)
 
 The `PERIOD` you set for candlesticks in your strategy is very important, since it has a big effect on how `EMA1` and `EMA2` are calculated. This article provides a really quick overview of what the impact of `PERIOD` is. 
 
