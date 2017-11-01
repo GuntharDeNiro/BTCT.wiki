@@ -8,6 +8,7 @@ Set a range for trailing even lower buy prices, or getting even better sell pric
 
 *Example of TSSL with a 1% range. Notice how ever higher ranges are set until price finally hits the lower boundary and a sell order is placed.*
 
+
 For selling it works like this: you define a range around your last bought price, say you bought at 0.1000 and set a range of 0.5%, Gunbot will now wait until price reaches either 0.0995 or 0.1005. When the lower value is reached, a sell order will be placed. When the higher value is reached, the range trails up and would now be set from 0.1000 to 0.1010. This could go on forever, as long as the price keeps going up and does not hit the lower boundary of the range at any moment (at which a sell order would be placed). 
 
 You can select an option to only sell at profit, to avoid the risk of a stop limit sell at loss while you're still in the initial range around bought price.
