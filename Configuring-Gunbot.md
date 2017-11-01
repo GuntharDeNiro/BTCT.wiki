@@ -12,7 +12,7 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 
 > **Contents:**
 >
-> 1. [WebSockets](#webSockets-settings-ws)
+> 1. [WebSockets](#websockets-settings-ws)
 > 2. [Bot](#bot-settings)
 > 3. [TradingView](#tradingview-settings-part-of-bot-section)
 > 4. [IMAP listener](imap-listener-settings-for-Tradingview-plugin)
