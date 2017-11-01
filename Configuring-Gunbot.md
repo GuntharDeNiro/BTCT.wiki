@@ -12,28 +12,13 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 
 > **Contents:**
 >
-> 1. [Client](#client-settings)
-> 2. [WebSockets](#webSockets-settings-ws)
+> 1. [WebSockets](#webSockets-settings-ws)
 > 2. [Bot](#bot-settings)
-> 2. [TradingView](#tradingview-settings-part-of-bot-section)
-> 2. [IMAP listener](imap-listener-settings-for-Tradingview-plugin)
-> 2. [Exchanges](#exchanges)
-> 2. [Pairs](#pairs)
-> 2. [Strategy settings](#strategy-settings)
-
-
-
-## Client settings
-
-These settings are used to setup the port number and hostname to be used for the WebGUI. 
-
-It is recommended to use the default values unless you know what you are doing.
-
-| Parameter  | Default value | Description                              |
-| ---------- | ------------- | ---------------------------------------- |
-| `port`     | 3000          | You can change the port for the WebGUI here |
-| `hostname` | 127.0.0.1     | The IP address or hostname to be used for the WebGUI. Defaults to your localhost. An external IP can also be set. |
-
+> 3. [TradingView](#tradingview-settings-part-of-bot-section)
+> 4. [IMAP listener](imap-listener-settings-for-Tradingview-plugin)
+> 5. [Exchanges](#exchanges)
+> 6. [Pairs](#pairs)
+> 7. [Strategy settings](#strategy-settings)
 
 
 ## WebSockets settings (ws)
@@ -44,7 +29,8 @@ It is recommended to use the default values unless you know what you are doing.
 
 | Parameter  | Default value | Description                              |
 | ---------- | ------------- | ---------------------------------------- |
-| `port`     | 5000          | You can change the port for WebSockets here. |
+| `port`     | 5001          | You can change the port for WebSockets here. |
+| `clientport`     | 3000          | You can change the client port for third party web interfaces here. |
 | `hostname` | 127.0.0.1     | The IP address or hostname to be used for WebSockets. Defaults to your localhost. An external IP can also be set. |
 
 
@@ -167,7 +153,7 @@ Below you'll find details on every parameter. At the pages for strategy descript
 | `SELLLVL2`           | 2             | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as selling strategy. This sets the level 2 target for selling with stepgain as selling strategy. |
 | `SELLLVL3`           | 70            | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as selling strategy. This sets the level 3 target for selling with stepgain as selling strategy. |
 | `BUYLVL`             | 2             | *Values: 1 / 2 / 3 – represents steps.* Relevant: only when stepgain is used as buying strategy. This sets which step should be considered when using stepgain as buying strategy. 1: Buy when price drops below BUYLVL1 and stops dropping or hits BUYLVL2. 2: Buy when price drops below BUYLVL2 and stops dropping or hits BUYLVL3. 3: Buy when price hits BUYLVL3. |
-| `SELLLVL`            | 2             | *Values: 1 / 2 / 3 – represents steps.* Relevant: only when stepgain is used as selling strategy. This sets which step should be considered when using stepgain as selling strategy. 1: Buy when price rises above SELLLVL1 and stops rising or hits SELLLVL2. 2: Buy when price rises above SELLLVL2 and stops rising or hits SELLLVL3. 3: Buy when price hits SELLLVL3. |
+| `SELLLVL`            | 2             | *Values: 1 / 2 / 3 – represents steps.* Relevant: only when stepgain is used as selling strategy. This sets which step should be considered when using stepgain as selling strategy. 1: Sell when price rises above SELLLVL1 and stops rising or hits SELLLVL2. 2: Sell when price rises above SELLLVL2 and stops rising or hits SELLLVL3. 3: Sell when price hits SELLLVL3. |
 | `PP_BUY`             | 0.00000001    | *Values: numerical – represents a price*. Relevant: only pp Is used as buying strategy. Set the exact price you want Gunbot buying for when using pp as buying strategy. |
 | `PP_SELL`            | 0.12345678    | *Values: numerical – represents a price.* Relevant: only pp Is used as selling strategy. Set the excact price you want Gunbot buying for when using pp as selling strategy. |
 | `PANIC_SELL`         | false         | *Values: true or false.* When set to true, all coins will be sold at market value. This can incur losses! |
