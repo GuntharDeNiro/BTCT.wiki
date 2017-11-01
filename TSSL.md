@@ -12,7 +12,7 @@ For buying, it works the other way around, ever looking for a better buy price. 
 
 
 
-> Trailing stop / stop limit can be used on all strategies as an addional sell option: to start trailing profits after the normal selling point of your strategy is reached.
+> Trailing stop / stop limit can be used most strategies as an additional sell option: to start trailing profits after the normal selling point of your strategy is reached.
 
 
 
