@@ -4,8 +4,7 @@
 
 Set a range for trailing even lower buy prices, or getting even better sell prices without risking much potential profit.
 
-![tssl](https://user-images.githubusercontent.com/2372008/32302927-a52c4c60-bf65-11e7-9b57-731ff4ca629f.png)
-
+PLACEHOLDER
 *Example of TSSL with a 1% range. Notice how ever higher ranges are set until price finally hits the lower boundary and a sell order is placed.*
 
 
