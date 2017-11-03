@@ -31,7 +31,7 @@ The new UI introduces a new way of handling strategies and pairs: you can now sa
 
 5. **Preview your setup and run Gunbot at the dashboard** Use the preview function to double check on your setup before activating it,  When all looks good, run Gunbot directly from the dashboard.
 
-  *You can save many different setups. If you want to run another setup, you can stop running the current one on the dashboard before starting another setup. You could for example have two setups containing the same pairs but different strategy settings for bearish or bullish markets.* *If you've made any changes to a strategy or setup, restart your setup to apply your changes.*
+  *You can save many different setups. If you want to run another setup, you can stop running the current one on the dashboard before starting another setup. You could for example have two setups containing the same pairs but different strategy settings for bearish or bullish markets.* *If you've made any changes to a strategy or setup, you can apply these to a running setup on the dashboard.*
 
 
  ![ui-dashboard](https://user-images.githubusercontent.com/2372008/32149963-61875064-bd0c-11e7-927e-8fe5a3b723a9.png)
