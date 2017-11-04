@@ -36,7 +36,7 @@ The following combinations can be used, each has its own section in the config f
 - **gain** – pure gain
 - **pp** – pure pingpong
 - **stepgain** – pure stepgain
-- **tssl** - pure trailing stop / stop limit
+- **tssl** - trailing stop / stop limit
 - **bbrsi** - Bollinger Bands and Relative Strenght Index combined
 - **bbgain** – buy using Bollinger Bands, sell with gain
 - **gainbb** – buy with gain, sell with stepgain
