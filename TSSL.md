@@ -2,7 +2,7 @@
 
 [Info on EMA]: https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average
 
-Set a range for trailing even lower buy prices and getting even better sell prices without risking much potential profit.
+Set a range for trailing lower buy prices and getting even better sell prices without risking much potential profit.
 
 ![photo5467403371519518836](https://user-images.githubusercontent.com/2372008/32368726-09fbe2d2-c087-11e7-95b5-385c2913aabf.jpg)
 *Example of selling with TSSL with a 0,5% range. Notice how ever higher ranges are set until the price finally hits the lower boundary and a sell order is placed.*
