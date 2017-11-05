@@ -18,3 +18,35 @@ Example:
 
 > ./gunthy-linx64 --config=https://gunthy.org/config.js
 
+
+
+## Change the port of Gunthy GUI
+
+By default Gunthy GUI works on port 5000, but you can change this to whatever port you want, by opening command prompt in your Gunbot folder and following these steps:
+
+
+
+**Windows:**
+
+> set PORT=9000
+>
+> gunthy-gui.exe
+
+
+
+**Linux:**
+
+> PORT=9000 ./gunthy-gui-linx64
+
+
+
+**Mac:**
+
+> PORT=9000 ./gunthy-gui-mac
+
+
+
+**ARM:**
+
+> PORT=9000 ./gunthy-gui-arm
+
