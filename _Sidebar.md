@@ -8,16 +8,18 @@
   - [[Become a reseller|Become a reseller]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
+  - [[What's new in Gunbot XT Edition|New in 5056]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
   - [[ARM installation|ARM installation]]
+* **Gunthy GUI**
+  - [[Using Gunthy GUI|Using Gunthy GUI]]  
+  - [[Example of using setups|Example of using setups]]  
+* **Configuration**
   - [[Configuring Gunbot|Configuring Gunbot]] 
   - [[Configuring older versions|Configuring older versions]]
   - [[Advanced usage|Advanced usage]]
-* **Gunthy GUI**
-  - [[Using Gunthy GUI|Using Gunthy GUI]]  
-  - [[Example of using setups|Example of using setups]]
 * **Exchanges**  
   - [[Supported exchanges|Supported exchanges]] ​
 * **Trading strategies**
