@@ -8,7 +8,7 @@
   - [[Become a reseller|Become a reseller]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in Gunbot XT Edition|New in 5056]]
+  - [[Changes in Gunbot XT Edition|New in 5056]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
