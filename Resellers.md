@@ -104,8 +104,8 @@ This list is regularly updated.
 *   **Languages:** English, Spanish
 *   **Other:** Various support/assistance
 * * *
-*   **Gunthy Username:** [liviu](https://gunthy.org/forum/index.php?action=profile;u=70)
-*   **Referral Code:** N/A
+*   **Gunthy Username:** [liviuv](https://gunthy.org/forum/index.php?action=profile;u=70)
+*   **Referral Code:** thecryptobot
 *   **Telegram Username:** [@leeview](https://telegram.me/leeview)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,656.0.html)
