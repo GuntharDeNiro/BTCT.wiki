@@ -39,8 +39,8 @@ The following combinations can be used, each has its own section in the config f
 - **tssl** - trailing stop / stop limit
 - **bbrsi** - Bollinger Bands and Relative Strenght Index combined
 - **bbgain** – buy using Bollinger Bands, sell with gain
-- **gainbb** – buy with gain, sell with stepgain
-- **bbstepgain** - buy using Bollinger bands, sell with gain
+- **gainbb** – buy with gain, sell with Bollinger Bands
+- **bbstepgain** - buy using Bollinger Bands, sell with gain
 - **stepgainbb** – buy using stepgain, sell using Bollinger bands
 - **bbpp** - buy using Bollinger Bands, sell with pingpong
 - **ppbb** – buy with pingpong, sell with Bollinger Bands
