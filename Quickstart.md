@@ -4,7 +4,7 @@
 >
 > 1. [Download Gunbot](#1-download-gunbot)
 > 2. [Installation](#2-unpack--install)
-> 3. [Running the GUI](#3-run-gunthy-ui)
+> 3. [Running the GUI](#3-run-gunthy-gui)
 > 4. [Optional: manually edit config.js](#optional-manually-setup-the-json-configuration-file)
 > 5. [Learn about Gunbot strategies](#learn-about-gunbot-strategies)
 
@@ -31,7 +31,7 @@ Instructions per operating system:
 
 
 
-## 3. Run Gunthy UI 
+## 3. Run Gunthy GUI 
 
 > Starting with Gunbot XT Edition a new browser based UI is officially available! Features at launch:
 >
