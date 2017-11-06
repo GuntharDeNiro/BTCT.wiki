@@ -1,6 +1,6 @@
 # Using and combining Gunbot strategies
 
-Gunbot has six different strategies that can be used to trade: most of these can be freely combined, where one strategy is being used for buying, and another for selling. 
+Gunbot has six different main strategies that can be used to trade: these can be freely combined, where one strategy is being used for buying, and another for selling.  In total, you can use up to 36 different strategies.
 
 
 
@@ -32,24 +32,45 @@ Each combination of strategies has its own section in the config file. If you wa
 
 The following combinations can be used, each has its own section in the config file: 
 
-- **bb** – pure bollinger bands
-- **gain** – pure gain
-- **pp** – pure pingpong
-- **stepgain** – pure stepgain
-- **tssl** - trailing stop / stop limit
-- **bbrsi** - Bollinger Bands and Relative Strenght Index combined
-- **bbgain** – buy using Bollinger Bands, sell with gain
-- **gainbb** – buy with gain, sell with Bollinger Bands
-- **bbstepgain** - buy using Bollinger Bands, sell with gain
-- **stepgainbb** – buy using stepgain, sell using Bollinger bands
-- **bbpp** - buy using Bollinger Bands, sell with pingpong
-- **ppbb** – buy with pingpong, sell with Bollinger Bands
-- **gainstepgain** – buy with gain, sell with stepgain
-- **stepgaingain** - buy with stepgain, sell with gain
-- **gainpp** – buy with gain, sell with pp
-- **ppgain** – buy with pingpong, sell with gain
-- **stepgainpp** – buy with stepgain, sell with pp
-- **ppstepgain** – buy with pingpong, sell with stepgain
+| Strategy name   | Buy strategy               | Sell strategy              |
+| --------------- | -------------------------- | -------------------------- |
+| `bb`            | Bollinger Bands            | Bollinger Bands            |
+| `gain`          | Gain                       | Gain                       |
+| `pp`            | Pingpong                   | Pingpong                   |
+| `stepgain`      | Stepgain                   | Stepgain                   |
+| `tssl`          | Trailing stop / stop limit | Trailing stop / stop limit |
+| `bbrsi`         | Bollinger Bands + RSI      | Bollinger Bands + RSI      |
+| `tsslbb`        | Trailing stop / stop limit | Bollinger Bands            |
+| `gainbbrsi`     | Gain                       | Bollinger Bands + RSI      |
+| `bbrsigain`     | Bollinger Bands + RSI      | Gain                       |
+| `ppbbrsi`       | Pingpong                   | Bollinger Bands + RSI      |
+| `tsslpp`        | Trailing stop / stop limit | Pingpong                   |
+| `bbrsipp`       | Bollinger Bands + RSI      | Pingpong                   |
+| `tsslstepgain`  | Trailing stop / stop limit | Stepgain                   |
+| `tsslgain`      | Trailing stop / stop limit | Gain                       |
+| `bbrsitssl`     | Bollinger Bands + RSI      | Trailing stop / stop limit |
+| `pptssl`        | Pingpong                   | Trailing stop / stop limit |
+| `stepgaintssl`  | Stepgain                   | Trailing stop / stop limit |
+| `gaintssl`      | Gain                       | Trailing stop / stop limit |
+| `bbtssl`        | Bollinger Bands            | Trailing stop / stop limit |
+| `stepgainbbrsi` | Stepgain                   | Bollinger Bands + RSI      |
+| `bbbbrsi`       | Bollinger Bands            | Bollinger Bands + RSI      |
+| `tsslbbrsi`     | Trailing stop / stop limit | Bollinger Bands + RSI      |
+| `bbrsibb`       | Bollinger Bands + RSI      | Bollinger Bands            |
+| `bbrsistepgain` | Bollinger Bands + RSI      | Stepgain                   |
+| `bbgain`        | Bollinger Bands            | Gain                       |
+| `gainbb`        | Gain                       | Bollinger Bands            |
+| `bbstepgain`    | Bollinger Bands            | Stepgain                   |
+| `stepgainbb`    | Stepgain                   | Bollinger Bands            |
+| `bbpp`          | Bollinger Bands            | Pingpong                   |
+| `ppbb`          | Pingpong                   | Bollinger Bands            |
+| `gainstepgain`  | Gain                       | Stepgain                   |
+| `stepgaingain`  | Stepgain                   | Gain                       |
+| `gainpp`        | Gain                       | Pingpong                   |
+| `ppgain`        | Pingpong                   | Gain                       |
+| `stepgainpp`    | Stepgain                   | Pingpong                   |
+| `ppstepgain`    | Pingpong                   | Stepgain                   |
+
 
 
 
