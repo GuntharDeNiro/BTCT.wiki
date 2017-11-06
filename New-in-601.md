@@ -17,7 +17,9 @@ Gunbot XT Edition includes a fully new browser based GUI. You no longer need to 
 
 The new strategies can be used as buying or selling strategy, Gunbot now has a total of 36 different trading strategies!
 
+## New exchange: Bitfinex
 
+Gunbot now supports trading at Bitfinex. Contact your reseller for a licence.
 
 ## Various
 
