@@ -8,7 +8,7 @@
   - [[Become a reseller|Become a reseller]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in 5.0.5.6?|New in 5056]]
+  - [[What's new in 6.0.1?|New in 601]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
