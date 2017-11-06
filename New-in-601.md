@@ -1,6 +1,6 @@
 # What's new in Gunbot XT Edition
 
-Here's a quick overview of the most important changes introduced with Gunbot XT Edition (v5.0.5.6).
+Here's a quick overview of the most important changes introduced with Gunbot XT Edition (v6.0.1).
 
 
 
