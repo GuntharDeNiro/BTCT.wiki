@@ -3,6 +3,10 @@
 The new UI introduces a new way of handling strategies and pairs: you can now save presets of your settings for them to run at any time (called 'setups'). Get familiar with the basic concepts.
 
 
+> **Only use the import function with 5.0.5.6 config.js files!**
+
+
+
 
 1. **Create a password for your Gunthy GUI.** When opening Gunthy GUI for the first time, you have to setup a password first. Make sure you remember it.
 
