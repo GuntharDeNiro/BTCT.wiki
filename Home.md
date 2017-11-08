@@ -1,8 +1,8 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest version is currently is final testing stage: Gunbot XT Edition (v6.0.1) - Includes a shiny new GUI!**
+> **Latest stable version: Gunbot XT Edition (v6.0.1) - Includes a shiny new GUI!**
 >
-> This wiki is written for the latest release.
+> This wiki is written for the latest stable release.
 
 
 
