@@ -29,7 +29,7 @@ Gunbot now supports trading at Bitfinex. Contact your reseller for a licence.
 
 - **New trend watcher for stepgain:** Xtreme Trend Watcher does what it's supposed to do and is configurable by setting `PERIOD` and `SMAPERIOD` to your desired timeframe.
 
-- **Configurable ratio for averaging down:**  with `DOUBLE_UP_CAP`  you can set a ratio for each `DOUBLE_UP` buy order, compared to your current balance for your pair. Us this if you want to average down in a slower, more controlled way. 
+- **Configurable ratio for averaging down:**  with `DOUBLE_UP_CAP`  you can set a ratio for each `DOUBLE_UP` buy order, compared to your current balance for your pair. Use this if you want to average down in a slower, more controlled way. 
 
 - **New configurable trades timeout:** with `TRADES_TIMEOUT` you can define the minimum amount of time between trades for a pair, eliminating double buy orders during normal trading or fast consecutive buy orders when averaging down.
 
