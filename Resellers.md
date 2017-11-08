@@ -142,7 +142,7 @@ This list is regularly updated.
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [Website](http://gunbot.services)
 *   **Languages:** English
-*   **Other:** N/A
+*   **Other:** Support Admin/Free Support
 * * *
 *   **Gunthy Username:** [nelsonmurciia](https://gunthy.org/forum/index.php?action=profile;u=2046)
 *   **Referral Code:** N/A
