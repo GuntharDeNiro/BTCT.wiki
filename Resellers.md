@@ -28,7 +28,7 @@ This list is regularly updated.
 *   **Referral Code:** CaptainCorporate
 *   **Telegram Username:** [@CaptainCorporate](https://telegram.me/CaptainCorporate)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [Website](http://www.youtube.com/dobcryptocurrency)
 *   **Languages:** English, Turkish
 *   **Other:** N/A
 * * *
