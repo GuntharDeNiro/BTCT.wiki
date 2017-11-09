@@ -20,7 +20,7 @@ This list is regularly updated.
 *   **Referral Code:** dobygun
 *   **Telegram Username:** [@dobcrypto](https://telegram.me/dobcrypto)
 *   **Direct Purchase:** No
-*   **Thread/Website:** N/A
+*   **Thread/Website:** N/A[Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [Website](http://www.youtube.com/dobcryptocurrency)
 *   **Languages:** Russian, English
 *   **Other:** Can help with running the bot version 4.x.
 * * *
@@ -28,7 +28,7 @@ This list is regularly updated.
 *   **Referral Code:** CaptainCorporate
 *   **Telegram Username:** [@CaptainCorporate](https://telegram.me/CaptainCorporate)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [Website](http://www.youtube.com/dobcryptocurrency)
+*   **Thread/Website:** N/A
 *   **Languages:** English, Turkish
 *   **Other:** N/A
 * * *
