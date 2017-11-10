@@ -32,7 +32,7 @@ Following settings options are available for `tssl`
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
 | `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `PERIOD`             | 5             | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes |
+| `PERIOD`             | 5             | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes. Only use periods that are available on the charts on your exchange.  |
 | `BUY_LEVEL`          | 0.1           | *Values: numerical – represent a percentage.* This setting can be used as protection against buying above EMA. The default value of 0.1% will prevent the bot from buying when the price is not at least 0.1 % under the lowest EMA. |
 | `GAIN`               | 0.6           | *Values: numerical – represents a percentage.* Used as a security setting, defining the minimum gain of all your trades. |
 | `BUY_RANGE`          | 0.6           | *Values: numerical – represent a percentage.* This sets the buy range for pure tssl. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.095 and 0.105.  |
