@@ -21,7 +21,7 @@ Following settings options are available for `gain`
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
 | `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `PERIOD`             | 5             | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes |
+| `PERIOD`             | 5             | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes. Only use periods that are available on the charts on your exchange.  |
 | `BUY_LEVEL`          | 0.1           | *Values: numerical – represent a percentage.* This sets the target for buying with gain as buying strategy, at a percentage below the lowest EMA at that moment. |
 | `GAIN`               | 0.6           | *Values: numerical – represents a percentage.*This sets the target for selling with Gain as selling strategy. The bot will sell when the set percentage above last buying price is reached. |
 | `EMA1`               | 16            | *Values: numerical – represents an amount of candlesticks.* Set this to the amount of candlesticks you want to use for your long EMA calculation. The closing price for each candle is used in the EMA calculation. For example: when you set PERIOD to 5, and want to have 2h for long EMA – you need to set EMA1 to 24 (24 * 5 mins). |
