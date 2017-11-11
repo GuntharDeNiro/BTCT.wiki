@@ -48,6 +48,14 @@ This list is regularly updated.
 *   **Languages:** Portuguese, English, Spanish
 *   **Other:** N/A
 * * *
+*   **Gunthy Username:** [Crypto_advisor](https://gunthy.org/forum/index.php?action=profile;u=3664)
+*   **Referral Code:** CA
+*   **Telegram Username:** [@Crypto_Advisor](https://telegram.me/Crypto_Advisor)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](https://youtube.com/cryptoadvisor)
+*   **Languages:** English, French
+*   **Other:** support/assistance + tutorial videos and community resources
+* * *
 *   **Gunthy Username:** [Crypto_Keeper](https://gunthy.org/forum/index.php?action=profile;u=32)
 *   **Referral Code:** ck2018
 *   **Telegram Username:** [@crypto_keeper](https://telegram.me/crypto_keeper)
@@ -72,6 +80,14 @@ This list is regularly updated.
 *   **Languages:** English, Spanish, Portuguese
 *   **Other:** N/A
 * * *
+*   **Gunthy Username:** [dobcrypto](https://gunthy.org/forum/index.php?action=profile;u=5)
+*   **Referral Code:** dobygun
+*   **Telegram Username:** [@dobcrypto](https://telegram.me/dobcrypto)
+*   **Direct Purchase:** No
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [Youtube](http://www.youtube.com/dobcryptocurrency)
+*   **Languages:** Russian - native language, English(in some places)
+*   **Other:** Can help with running the bot.
+* * *
 *   **Gunthy Username:** [Exquitas](https://gunthy.org/forum/index.php?action=profile;u=1659)
 *   **Referral Code:** Exquitas
 *   **Telegram Username:** [@exquitas](https://telegram.me/exquitas)
@@ -91,7 +107,7 @@ This list is regularly updated.
 *   **Gunthy Username:** [fuathan](https://gunthy.org/forum/index.php?action=profile;u=2581)
 *   **Referral Code:** fuathan
 *   **Telegram Username:** [@fuathanOfficialGunbotReseller](https://telegram.me/fuathanOfficialGunBotSeller)
-*   **Direct Purchase:** No
+*   **Direct Purchase:** Yes
 *   **Thread/Website:** N/A
 *   **Languages:** English, Turkish
 *   **Other:** Various support/assistance
