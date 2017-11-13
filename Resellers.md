@@ -128,14 +128,6 @@ This list is regularly updated.
 *   **Languages:** English
 *   **Other:** [TheCryptoBot](https://thecryptobot.com/)
 * * *
-*   **Gunthy Username:** [jontix](https://gunthy.org/forum/index.php?action=profile;u=145)
-*   **Referral Code:** jonerys
-*   **Telegram Username:** [@jonerys](https://telegram.me/jonerys)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** Portuguese, English
-*   **Other:** Various support/assistance
-* * *
 *   **Gunthy Username:** [kelagland](https://gunthy.org/forum/index.php?action=profile;u=904)
 *   **Referral Code:** kelagland
 *   **Telegram Username:** [@kelagland](https://telegram.me/kelagland)
