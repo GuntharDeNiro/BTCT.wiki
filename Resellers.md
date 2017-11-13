@@ -32,14 +32,6 @@ This list is regularly updated.
 *   **Languages:** English, Turkish
 *   **Other:** N/A
 * * *
-*   **Gunthy Username:** [Criptotradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183)
-*   **Referral Code:** Criptotradingbot
-*   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://criptotradingbot.com/)
-*   **Languages:** Spanish
-*   **Other:** Free support
-* * *
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
 *   **Referral Code:** Criptonauta_Gun
 *   **Telegram Username:** [@Criptonauta](https://telegram.me/Criptonauta)
@@ -55,14 +47,6 @@ This list is regularly updated.
 *   **Thread/Website:** [Website](https://youtube.com/cryptoadvisor)
 *   **Languages:** English, French
 *   **Other:** support/assistance + tutorial videos and community resources
-* * *
-*   **Gunthy Username:** [Crypto_Keeper](https://gunthy.org/forum/index.php?action=profile;u=32)
-*   **Referral Code:** ck2018
-*   **Telegram Username:** [@crypto_keeper](https://telegram.me/crypto_keeper)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** English
-*   **Other:** N/A
 * * *
 *   **Gunthy Username:** [cw](https://gunthy.org/forum/index.php?action=profile;u=171)
 *   **Referral Code:** N/A
@@ -128,14 +112,6 @@ This list is regularly updated.
 *   **Languages:** English
 *   **Other:** [TheCryptoBot](https://thecryptobot.com/)
 * * *
-*   **Gunthy Username:** [kelagland](https://gunthy.org/forum/index.php?action=profile;u=904)
-*   **Referral Code:** kelagland
-*   **Telegram Username:** [@kelagland](https://telegram.me/kelagland)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** English
-*   **Other:** Various support/assistance
-* * *
 *   **Gunthy Username:** [Krypto](https://gunthy.org/forum/index.php?action=profile;u=2586)
 *   **Referral Code:** KryptoGB
 *   **Telegram Username:** [@KryptoGB](https://telegram.me/KryptoGB)
@@ -160,14 +136,6 @@ This list is regularly updated.
 *   **Languages:** Español
 *   **Other:** Venta y Soporte en Español
 * * *
-*   **Gunthy Username:** [Nostromo_VL](https://gunthy.org/forum/index.php?action=profile;u=998)
-*   **Referral Code:** Nospromo
-*   **Telegram Username:** [@CryptoNostromo](https://telegram.me/CryptoNostromo)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** French, English
-*   **Other:** Various support/assistance
-* * *
 *   **Gunthy Username:** [okkies](https://gunthy.org/forum/index.php?action=profile;u=2422)
 *   **Referral Code:** okkies
 *   **Telegram Username:** [@okkies](https://telegram.me/okkies)
@@ -183,30 +151,6 @@ This list is regularly updated.
 *   **Thread/Website:** N/A
 *   **Languages:** English, German, Dutch
 *   **Other:** Personal support
-* * *
-*   **Gunthy Username:** [RchGrav](https://gunthy.org/forum/index.php?action=profile;u=1262)
-*   **Referral Code:** RchGrav
-*   **Telegram Username:** [@RchGrav](https://telegram.me/RchGrav)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](http://gunbot.trade/)
-*   **Languages:** English, Portuguese
-*   **Other:** Various support/assistance and hosting
-* * *
-*   **Gunthy Username:** [renatodvc](https://gunthy.org/forum/index.php?action=profile;u=219)
-*   **Referral Code:** RENATODVC
-*   **Telegram Username:** [@renatodvc](https://telegram.me/renatodvc)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** English, Portuguese
-*   **Other:** N/A
-* * *
-*   **Gunthy Username:** [SomeRandy](https://gunthy.org/forum/index.php?action=profile;u=944)
-*   **Referral Code:** Anurag
-*   **Telegram Username:** [@AnuragPutti](https://telegram.me/AnuragPutti)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** English, Hindi
-*   **Other:** N/A
 * * *
 *   **Gunthy Username:** [sids1jain](https://gunthy.org/forum/index.php?action=profile;u=1723)
 *   **Referral Code:** CryptoSid
@@ -232,22 +176,6 @@ This list is regularly updated.
 *   **Languages:** English, German
 *   **Other:** Various support/assistance
 * * *
-*   **Gunthy Username:** [sakus](https://gunthy.org/forum/index.php?action=profile;u=2977)
-*   **Referral Code:** Sakus
-*   **Telegram Username:** [@TheRealSakus](https://telegram.me/TheRealSakus)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** German, English
-*   **Other:** Various support/assistance
-* * *
-*   **Gunthy Username:** [Thuong Tin](https://gunthy.org/forum/index.php?action=profile;u=2564)
-*   **Referral Code:** GoldenBuffaloes
-*   **Telegram Username:** [@stvteam](https://telegram.me/stvteam)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](http://gunbot.trauvangdn.vn/)
-*   **Languages:** Vietnamese, English
-*   **Other:** N/A
-* * *
 *   **Gunthy Username:** [Turbosteel1](https://gunthy.org/forum/index.php?action=profile;u=1693)
 *   **Referral Code:** Turbo10
 *   **Telegram Username:** [@Turbosteel](https://telegram.me/Turbosteel)
@@ -255,14 +183,6 @@ This list is regularly updated.
 *   **Thread/Website:** N/A
 *   **Languages:** English
 *   **Other:** Various support/assistance
-* * *
-*   **Gunthy Username:** [x-online](https://gunthy.org/forum/index.php?action=profile;u=1757)
-*   **Referral Code:** 10percents
-*   **Telegram Username:** [@poytb](https://telegram.me/poytb)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** Thai, English 
-*   **Other:** Setup Assistance, Premium Config, Group support, 1 on 1 training
 * * *
 *   **Gunthy Username:** [Yalper](https://gunthy.org/forum/index.php?action=profile;u=777)
 *   **Referral Code:** YalperOff
