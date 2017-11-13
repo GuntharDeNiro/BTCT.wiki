@@ -118,6 +118,8 @@ The notation scheme for pairs is slightly different for each exchange, see the e
 - Bittrex: BTC-LTC
 - Kraken: XLTCXXBT
 - Cryptopia: LTC_BTC
+- Bitfinex: LTC-BTC
+
 
 Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set in the bb strategy would look like this:
 
