@@ -9,8 +9,11 @@ This strategy is often combined with Stepgain, with bb as the buying strategy, t
 
 
 > The formula for the Bollinger Bands as calculated by Gunbot is:
+
 > Middle Band = SMAPERIOD simple moving average (SMA)
+
 > Upper Band = Middle Band + (SMAPERIOD standard deviation of price x STDV)
+
 > Lower Band = Middle Band - (SMAPERIOD standard deviation of price x STDV)
 
 
