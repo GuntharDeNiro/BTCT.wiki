@@ -12,7 +12,7 @@
 
    `chmod +x gunthy-gui-macos`
 
-2. Start running Gunthy UI with the following command. Keep this terminal window open.
+2. Start running Gunthy GUI with the following command. Keep this terminal window open.
 
    `./gunthy-gui-macos`
 
