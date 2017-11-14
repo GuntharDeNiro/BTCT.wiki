@@ -7,7 +7,7 @@
 
 
 1. Unpack the release .zip file in a new folder
-2. Start running Gunthy UI by double clicking **gunthy-gui.exe**
+2. Start running Gunthy GUI by double clicking **gunthy-gui.exe**
 3. Open `localhost:5000`  in a browser on the same system. (modern browsers recommended, preferably Chrome or Firefox)
 
 
