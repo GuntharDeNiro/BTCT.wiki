@@ -40,6 +40,14 @@ This list is regularly updated.
 *   **Languages:** Portuguese, English, Spanish
 *   **Other:** N/A
 * * *
+*   **Gunthy Username:** [CriptoTradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183)
+*   **Referral Code:** Criptotradingbot
+*   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Website](https://criptotradingbot.com/)
+*   **Languages:** 	Spanish
+*   **Other:** Free support
+* * *
 *   **Gunthy Username:** [Crypto_advisor](https://gunthy.org/forum/index.php?action=profile;u=3664)
 *   **Referral Code:** CA
 *   **Telegram Username:** [@Crypto_Advisor](https://telegram.me/Crypto_Advisor)
