@@ -24,7 +24,7 @@ When you run Gunbot using the official GUI, the logs are saved as `out.log` in t
 
   Common solution:
 
-  - Make sure to close every other process blocking port 5000. Often this is a process called gunthy, still running as a system process. Reboot if you are unsure if you managed to close it.
+  - Make sure to close every other process blocking port 5000 (or any other port mentioned in the error). Often this is a process called gunthy, still running as a system process. Reboot if you are unsure if you managed to close it.
 
     ​
 
