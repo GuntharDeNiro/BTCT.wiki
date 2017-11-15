@@ -16,6 +16,8 @@ You can select an option to only sell at profit, to avoid the risk of a stop lim
 For buying, it works the other way around, ever looking for a better buy price. Starting point for buying is the lowest EMA.
 
 
+> Profit = `GAIN` - `SELL_RANGE` - Exchange fees
+
 
 ## Relevant indicators
 
