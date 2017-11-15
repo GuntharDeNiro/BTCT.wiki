@@ -22,6 +22,6 @@ If you don't want to use Gunthy GUI, you can start running Gunbot core by starti
 
 
 
-> Having problems? Go to [[Troubleshooting|Troubleshooting]].
+> Having problems? Go to [[Troubleshooting|Troubleshooting]]
 
 
