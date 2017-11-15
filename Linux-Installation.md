@@ -28,3 +28,6 @@
 If you don't want to use Gunthy GUI, you can start running Gunbot core with:
 
 `./gunthy-linx64`
+
+
+> Having problems? Go to [[Troubleshooting|Troubleshooting]]
