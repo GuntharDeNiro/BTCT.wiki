@@ -16,6 +16,14 @@ This list is regularly updated.
 *   **Languages:** Español, English, Portuguese
 *   **Other:** Various support/assistance
 * * *
+*   **Gunthy Username:** [br41nbug](https://gunthy.org/forum/index.php?action=profile;u=2056)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@br41nbug](https://telegram.me/br41nbug)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [tradingbot.org](http://www.tradingbot.org)
+*   **Languages:** English, Spanish
+*   **Other:** Alternative Payment with Altcoins available
+* * *
 *   **Gunthy Username:** [dobcrypto](https://gunthy.org/forum/index.php?action=profile;u=5)
 *   **Referral Code:** dobygun
 *   **Telegram Username:** [@dobcrypto](https://telegram.me/dobcrypto)
