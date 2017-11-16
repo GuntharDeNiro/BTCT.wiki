@@ -54,7 +54,7 @@ When you run Gunbot using the official GUI, the logs are saved as `out.log` in t
 
   Common solutions:
 
-  - Check the syntax of your trading pairs.
+  - Check the syntax of your trading pairs. Pair syntax is case sensitive.
 
 
 
