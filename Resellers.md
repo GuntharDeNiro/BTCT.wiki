@@ -12,7 +12,7 @@ This list is regularly updated.
 *   **Referral Code:** Aitor
 *   **Telegram Username:** [@AitorRuiz](https://telegram.me/AitorRuiz)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://gunbot.shop)
+*   **Thread/Website:** [gunbot.shop](https://gunbot.shop)
 *   **Languages:** Español, English, Portuguese
 *   **Other:** Various support/assistance
 * * *
@@ -44,7 +44,7 @@ This list is regularly updated.
 *   **Referral Code:** Criptotradingbot
 *   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://criptotradingbot.com/)
+*   **Thread/Website:** [criptotradingbot.com](https://criptotradingbot.com/)
 *   **Languages:** 	Spanish
 *   **Other:** Free support
 * * *
@@ -52,7 +52,7 @@ This list is regularly updated.
 *   **Referral Code:** CA
 *   **Telegram Username:** [@Crypto_Advisor](https://telegram.me/Crypto_Advisor)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://youtube.com/cryptoadvisor)
+*   **Thread/Website:** [youtube.com/cryptoadvisor](https://youtube.com/cryptoadvisor)
 *   **Languages:** English, French
 *   **Other:** support/assistance + tutorial videos and community resources
 * * *
@@ -76,7 +76,7 @@ This list is regularly updated.
 *   **Referral Code:** dobygun
 *   **Telegram Username:** [@dobcrypto](https://telegram.me/dobcrypto)
 *   **Direct Purchase:** No
-*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [Youtube](http://www.youtube.com/dobcryptocurrency)
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [youtube.com/dobcryptocurrency](http://www.youtube.com/dobcryptocurrency)
 *   **Languages:** Russian - native language, English(in some places)
 *   **Other:** Can help with running the bot.
 * * *
@@ -84,7 +84,7 @@ This list is regularly updated.
 *   **Referral Code:** Exquitas
 *   **Telegram Username:** [@exquitas](https://telegram.me/exquitas)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://www.crypto-tradingbot.com/)
+*   **Thread/Website:** [crypto-tradingbot.com](https://www.crypto-tradingbot.com/)
 *   **Languages:** English, French, German, Luxembourgish
 *   **Other:** Support Admin/Free Support
 * * *
@@ -132,7 +132,7 @@ This list is regularly updated.
 *   **Referral Code:** NARKO10
 *   **Telegram Username:** [@NarKotix](https://telegram.me/NarKotix)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](http://gunbot.services)
+*   **Thread/Website:** [gunbot.services](http://gunbot.services)
 *   **Languages:** English
 *   **Other:** Support Admin/Free Support
 * * *
@@ -140,7 +140,7 @@ This list is regularly updated.
 *   **Referral Code:** N/A
 *   **Telegram Username:** [@VCMen](https://telegram.me/VCMen)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](http://gunbot.trading/)
+*   **Thread/Website:** [gunbot.trading](http://gunbot.trading/)
 *   **Languages:** Español
 *   **Other:** Venta y Soporte en Español
 * * *
@@ -152,19 +152,19 @@ This list is regularly updated.
 *   **Languages:** English, Dutch
 *   **Other:** Various support/assistance
 * * *
-*   **Gunthy Username:** [pim](https://gunthy.org/forum/index.php?action=profile;u=259)
-*   **Referral Code:** pim
-*   **Telegram Username:** [@boekenbox](https://telegram.me/boekenbox)
+*   **Gunthy Username:** [pim](https://gunthy.org/forum/index.php?action=profile;u=259) 
+*   **Referral Code:** awesome-gunbot
+*   **Telegram Usernames:** [@boekenbox](https://telegram.me/boekenbox) / [@medeeiros](https://telegram.me/medeeiros) (reseller duo)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
+*   **Thread/Website:** [awesome-gunbot.com](https://www.awesome-gunbot.com/)
 *   **Languages:** English, German, Dutch
-*   **Other:** Personal support
+*   **Other:** Wiki Admin / Lead GUI Dev / Personal support
 * * *
 *   **Gunthy Username:** [sids1jain](https://gunthy.org/forum/index.php?action=profile;u=1723)
 *   **Referral Code:** CryptoSid
 *   **Telegram Username:** [@Sids1jain](https://telegram.me/Sids1jain)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](http://thegunbot.com/)
+*   **Thread/Website:** [thegunbot.com](http://thegunbot.com/)
 *   **Languages:** English
 *   **Other:** Various support/assistance
 * * *
@@ -172,7 +172,7 @@ This list is regularly updated.
 *   **Referral Code:** SOYAB
 *   **Telegram Username:** [@Soyab007](https://telegram.me/@Soyab007)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://www.tradingbotpro.com/)
+*   **Thread/Website:** [tradingbotpro.com](https://www.tradingbotpro.com/)
 *   **Languages:** English, Hindi
 *   **Other:** Various support/assistance
 * * *
@@ -196,7 +196,7 @@ This list is regularly updated.
 *   **Referral Code:** YalperOff
 *   **Telegram Username:** [@yalper](https://telegram.me/yalper)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [Website](https://www.youtube.com/channel/UCzrQN_jxcxLCEyEgh5YUk8w)
+*   **Thread/Website:** [Youtube](https://www.youtube.com/channel/UCzrQN_jxcxLCEyEgh5YUk8w)
 *   **Languages:** Español, English, Portuguese
 *   **Other:** N/A
 
