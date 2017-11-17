@@ -80,7 +80,6 @@ The following combinations can be used, each has its own section in the config f
 On pair level you can define exceptions for parts of a strategy. You could for example use a higher `TRADING_LIMIT` on a pair that you see particular potential in. The following example does just that.
 
 
-
 ```json
 "BTC-ADA": {
 	"strategy": "stepgain",
