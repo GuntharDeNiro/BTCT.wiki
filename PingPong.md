@@ -1,6 +1,6 @@
 # Pingpong
 
-This strategy can be used for pairs that move up and down between a predictable price range for longer periods. You set fixed prices at which Gunbot should buy and sell.
+This strategy can be used for pairs that move up and down between a predictable price range for longer periods. You set fixed prices at which Gunbot should buy and sell, Gunbot will buy or sell as soon as the exact target is hit, or when the price is even better.
 
 
 >[Pingpong tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
@@ -24,8 +24,8 @@ Following settings options are available for `pp`
 | `LOW_BB`             | 40            | *Values: numerical – represents a percentage.* This sets the target for buying with bb as buying strategy. The bot will buy when the price hits a point 40% from LOW_BB. This is not used in pp strategy. |
 | `STDV`               | 2             | *Values: numerical (recommended: between 1.9 and 2.1)* – represents a multiplier value used in the bollinger bands calculation.  This value defines the multiplier used for calculation of the lower and upper bollinger bands. This is only used for using `DOUBLE_UP `in pp strategy. |
 | `SMAPERIOD`          | 50            | *Values: numerical – represents a number of candlesticks.* This parameter defines the amount of periods to be used for the simple moving average calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 50 on the exchange charts, set this value to 50. This is only used for using `DOUBLE_UP` in pp strategy. |
-| `PP_BUY`             | 0.00000001    | *Values: numerical – represents a price*. Set the exact price you want Gunbot buying for when using pp as buying strategy. |
-| `PP_SELL`            | 0.12345678    | *Values: numerical – represents a price.*  Set the excact price you want Gunbot sell for when using pp as selling strategy. |
+| `PP_BUY`             | 0.00000001    | *Values: numerical – represents a price*. Set the exact price you want Gunbot buying for when using pp as buying strategy. A buy order will be placed as soon as this price point has been hit, or an even better price is available. |
+| `PP_SELL`            | 0.12345678    | *Values: numerical – represents a price.*  Set the excact price you want Gunbot sell for when using pp as selling strategy. A sell order will be placed as soon as this price point has been hit, or an even better price is available.  |
 | `PANIC_SELL`         | false         | *Values: true or false.* When set to true, all coins will be sold at market value. This can incur losses! |
 | `DOUBLE_UP`          | false         | *Values: true or false.* When set to true, DOUBLE_UP will try to get rid of bags by averaging down. Works on all strategies. No limit is set for buy orders placed when averaging down, make sure you have enough of your primary currency available. Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in `HIGH_BB`), and will then buy again when the upper Bollinger Band drops below the average buy price. |
 | `DOUBLE_UP_CAP`      | 1             | *Values: numerical - represents a ratio.* This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC.|
