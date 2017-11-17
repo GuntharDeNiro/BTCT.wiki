@@ -4,6 +4,11 @@ When you run Gunbot using the official GUI, the logs are saved as `out.log` in t
 
 For all common solutions it is strongly recommended to stop running your bot first!
 
+> **Contents:**
+>
+> 1. [Gunbot issues](#common-gunbot-issues)
+> 2. [GUI related issues](#common-gunthy-gui-related-issues)
+
 
 ## Common Gunbot issues
 
