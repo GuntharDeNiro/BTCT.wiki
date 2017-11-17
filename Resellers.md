@@ -24,14 +24,6 @@ This list is regularly updated.
 *   **Languages:** English, Spanish
 *   **Other:** Alternative Payment with Altcoins available
 * * *
-*   **Gunthy Username:** [dobcrypto](https://gunthy.org/forum/index.php?action=profile;u=5)
-*   **Referral Code:** dobygun
-*   **Telegram Username:** [@dobcrypto](https://telegram.me/dobcrypto)
-*   **Direct Purchase:** No
-*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/board,21.0.html) / [Youtube](http://www.youtube.com/dobcryptocurrency)
-*   **Languages:** Russian - native language, English(in some places)
-*   **Other:** Can help with running the bot.
-* * *
 *   **Gunthy Username:** [CaptainCorporate](https://gunthy.org/forum/index.php?action=profile;u=61)
 *   **Referral Code:** CaptainCorporate
 *   **Telegram Username:** [@CaptainCorporate](https://telegram.me/CaptainCorporate)
@@ -199,6 +191,14 @@ This list is regularly updated.
 *   **Thread/Website:** N/A
 *   **Languages:** English
 *   **Other:** Various support/assistance
+* * *
+*   **Gunthy Username:** [ViperBots](https://gunthy.org/forum/index.php?action=profile;u=3754)
+*   **Referral Code:** Viper
+*   **Telegram Username:** [@ViperBots](https://telegram.me/viperbots)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [viperbots.com](http://www.viperbots.com/)
+*   **Languages:** Any
+*   **Other:** [Telegram group](https://t.me/joinchat/FrRFOEub-JSZsvRdNOWiVg)
 * * *
 *   **Gunthy Username:** [Yalper](https://gunthy.org/forum/index.php?action=profile;u=777)
 *   **Referral Code:** YalperOff
