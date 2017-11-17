@@ -18,7 +18,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 **Common solution:**
 
 - Double check if your API and secret are correct and do not start or end with a blank space.
-- If the problem persists: contact @Exquitas, @Narkotix or Gunthar.
+- If the problem persists: contact [@Exquitas](https://t.me/exquitas), [@Narkotix](https://t.me/narkotix) or Gunthar.
   ​
 ***
 
