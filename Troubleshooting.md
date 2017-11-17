@@ -13,7 +13,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 ## Common Gunbot issues
 
 
-#### INVALID LICENSE FOR BITTREX!!! Please contact Gunthar! #### 
+#### INVALID LICENSE FOR -exchange-!!! Please contact Gunthar! #### 
 
 **Common solution:**
 
