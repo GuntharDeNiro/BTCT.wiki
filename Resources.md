@@ -43,7 +43,7 @@
 
 [mehtadone's CrytptoGramBot](https://github.com/mehtadone/CryptoGramBot) Telegram notifications from Polo Bittrex, Coinigy. Also features exports for spreadsheets.
 
-[Moxis's Cryptolator](https://moxis.github.io/Cryptolator/)  Telegram notifications from Polo and Bittrex
+[CryptoSight](https://moxis.github.io/Cryptosight/)  Telegram notifications from Polo and Bittrex
 
 [Jessmil's Gunbot MarketTrender](https://gunthy.org/forum/index.php/topic,1460.0.html) Paid, Change config based on market conditions, Work In Progress
 
