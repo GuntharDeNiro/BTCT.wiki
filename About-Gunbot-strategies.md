@@ -85,6 +85,6 @@ On pair level you can define exceptions for parts of a strategy. You could for e
 "BTC-ADA": {
 	"strategy": "stepgain",
 	"override": {
-                "BTC_TRADING_LIMIT": 9000.00,
+                "TRADING_LIMIT": 9000.00,
                  },
 ```
