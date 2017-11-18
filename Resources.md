@@ -85,8 +85,6 @@
 
 [Dante's pick and settings channel](https://t.me/joinchat/AAAAAEKNDTrHwA0XZCR_2w) Telegram channel
 
-[TheGobOne's Gunbot Youtube Channel](https://www.youtube.com/channel/UCcbaSggxm8mApW2RG7psLrw/videos) Youtube channel devoted to Gunbot, ICO's, Tools etc...
-
 [Crypto Advisor's Youtube Channel](https://www.youtube.com/user/S1mpleAdrien/videos) Gunbot and other crypto videos
 
 [We Need To Talk's Youtube Channel](https://www.youtube.com/channel/UCnHWfRsg8JTlTCeJ6Gd50Tw/videos) Gunbot and other crypto videos.
