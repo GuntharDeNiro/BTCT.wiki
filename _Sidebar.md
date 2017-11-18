@@ -8,7 +8,7 @@
   - [[Become a reseller|Become a reseller]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in 6.0.1?|New in 601]]
+  - [[What's new?|New in 601]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
@@ -32,11 +32,11 @@
   - [[PingPong|PingPong]]
   - [[BB-RSI|BB-RSI]]
   - [[Trailing stop - stop limit|TSSL]]
+* **Add-ons**
+  - [[TradingView|TradingView]]
 * **Various**  
   - [[Candlestick period|Candlestick period]]
   - [[Handling bags|Handling bags]]
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
-* **Third Party Tools**
-  - [[TradingView|TradingView]]
-  - [[Web-UI|Web-UI]]
+
