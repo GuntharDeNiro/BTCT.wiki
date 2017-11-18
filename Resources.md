@@ -17,7 +17,7 @@
 
 
 ## Tools
-[Open Source GUI](https://github.com/GuntharDeNiro/BTCT/wiki/Web-UI)
+[Open Source Web-UI](https://github.com/GuntharDeNiro/BTCT/wiki/Web-UI)
 
 [Berti's Gunfigurator-NODE](https://github.com/atomize/Gunfigurator-NODE) A self-hosted version of Gunfigurator that allows for real-time editing of the Gunbot 5.x.x configuration file from a web browser
 
