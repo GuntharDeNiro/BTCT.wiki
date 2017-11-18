@@ -17,6 +17,8 @@
 
 
 ## Tools
+[Open Source GUI](https://github.com/GuntharDeNiro/BTCT/wiki/Web-UI)
+
 [Berti's Gunfigurator-NODE](https://github.com/atomize/Gunfigurator-NODE) A self-hosted version of Gunfigurator that allows for real-time editing of the Gunbot 5.x.x configuration file from a web browser
 
 [Dyvosit's Bittrex Dust Killer](https://gist.github.com/dyvosvit/991b885ec92647ad108b332f6377db69?signup=true)
