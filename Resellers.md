@@ -200,6 +200,14 @@ This list is regularly updated.
 *   **Languages:** Any
 *   **Other:** [Telegram group](https://t.me/joinchat/FrRFOEub-JSZsvRdNOWiVg)
 * * *
+*   Gunthy Username: [x-online](https://gunthy.org/forum/index.php?action=profile;u=1757)
+*   Referral Code: 10percents
+*   Telegram Username: [@poytb](https://telegram.me/poytb)
+*   Direct Purchase: Yes
+*   Thread/Website: N/A
+*   Languages: Thai, English 
+*   Other: Setup Assistance, Premium Config, Group support, 1 on 1 training
+* * *
 *   **Gunthy Username:** [Yalper](https://gunthy.org/forum/index.php?action=profile;u=777)
 *   **Referral Code:** YalperOff
 *   **Telegram Username:** [@yalper](https://telegram.me/yalper)
