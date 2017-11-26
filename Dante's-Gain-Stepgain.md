@@ -1,3 +1,5 @@
+**This page is community content**
+
 A configuration which tries to buy "safely", using a lot of values to avoid getting into pumps at the top. Modify LASTPOINTS and AVGPOINTS accordingly to your aggression.
 
      "stepgaingain": {

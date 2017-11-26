@@ -1,6 +1,6 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot XT Edition (v6.0.1) - Includes a shiny new GUI!**
+> **Latest stable version: Gunbot XT Edition (v6.0.2) - Includes BTC pump protection and order recalculation.**
 >
 > This wiki is written for the latest stable release.
 

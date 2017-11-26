@@ -1,3 +1,5 @@
+**This page is community content**
+
     "stepgain": {
       "BTC_TRADING_LIMIT": 0.005,
       "PERIOD": 5,

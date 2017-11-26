@@ -87,3 +87,6 @@ On pair level you can define exceptions for parts of a strategy. You could for e
                 "TRADING_LIMIT": 9000.00,
                  },
 ```
+
+
+

@@ -30,7 +30,15 @@ The new UI introduces a new way of handling strategies and pairs: you can now sa
 
 
 ![ui-setup](https://user-images.githubusercontent.com/2372008/32149954-5f302156-bd0c-11e7-84a2-8011305c6f04.png) 
-   ​
+   
+
+**Adding overrides** If you want to override settings for a single pair, do this on the edit setup page too.
+
+![gui-override](https://user-images.githubusercontent.com/2372008/32993701-2b77d718-cd5c-11e7-9c5a-833a0b329974.gif)
+
+
+
+
 
 
 5. **Preview your setup and run Gunbot at the dashboard** Use the preview function to double check on your setup before activating it,  When all looks good, run Gunbot directly from the dashboard.

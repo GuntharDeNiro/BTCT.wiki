@@ -1,3 +1,8 @@
+> **This page is about a legacy Gunbot version**
+>
+
+
+
 The GUNBOT Users manual and license agreements
 ----------------------------------------------
 
@@ -14,14 +19,13 @@ The GUNBOT Users manual and license agreements
 Start GUNBOT.exe (or node gunbot if you are on *nix)
 ![enter image description here](https://ibin.co/35Kibir1XaWJ.png)
 
-
 ----------
 
 
 Insert your poloniex API key and API secret and press continue. The GUNBOT will ask permission to poloniex and will return a success message if API keys are correct and if your GUNBOT license is valid. If anything goes wrong (i.e. you typed wrong credentials) it will give you an error message. Note: the GUNBOT license is unique and personal for each user. You can't login to another user's GUNBOT using your API keys. If you need more than 1 license, PM me for details.
 
  -  Once your login is successful, the GUNBOT configurator appears on your screen:
- ![enter image description here](https://ibin.co/35Kn6qTZkQNq.png)
+    ![enter image description here](https://ibin.co/35Kn6qTZkQNq.png)
 
 
 ----------
@@ -106,14 +110,14 @@ Insert your poloniex API key and API secret and press continue. The GUNBOT will 
    you to not close the configurator window (just minimize it) because
    if you want to start a new pair to trade, you will have to type your
    API keys again.
-![enter image description here](https://ibin.co/35KoIDUclwCN.png)
+   ![enter image description here](https://ibin.co/35KoIDUclwCN.png)
 
 This is your GUNBOT brain at work. On top-left there are 3 buttons. Hover your mouse over them to see tips: start GUNBOT, stop GUNBOT and cleanup console logs. Push the first one (with the GUNBOT target icon) and it begins...
 
 ![enter image description here](https://ibin.co/35KqyJh1Z6Br.png)
 It gives you some information at the start: date/time logs of starting point, your BTC balance, some information about currency pair you selected and the trading style. Check all information log: if anything is wrong, push the stop button, close the trading console and use the configurator again.
           If you let it run it starts its calculations: EMA1 and EMA2 values following the time in hours you set in the configurator, recommended currencies to trade today (with currency pair, last 24 volume, and variation); it will show up only currencies matching values you typed in the configurator (Minimum volume and Minimum variation), all other currencies are discarded. Once in 24 hours, the GUNBOT will update the list again. Then it starts its job with the pair to trade (picture below):
-          
+
 ![enter image description here](https://ibin.co/35KrjSg7CgcZ.png)
 
  The price updates every x second you set in the configurator (Time delay price). Don't set it too long or you will miss trades. Don't set it <20 seconds or your IP will get banned from poloniex. With the price calculations it starts to set price to buy: in this example you see the last price < price to buy so....it places a buy order (picture below):
@@ -121,7 +125,7 @@ It gives you some information at the start: date/time logs of starting point, yo
 ![enter image description here](https://ibin.co/35Kt4VmJbAci.png)
 
  The poloniex callback to your GUNBOT occurs and it notifies you a trade: order number, date/time, amount, rate, total, trade id, type. If you log in at poloniex, you can see that trade on your order book. By now, the GUNBOT gives out another important information: the price target to sell. This is a very important step: if we will need to make a manual trade, we will know what to do. We will talk about manual trades later.
- 
+
 ![enter image description here](https://ibin.co/35KukATTwev2.png)
 
 Target to sell information on price updater. In the picture above you can see the last price is > price target to sell so.....it sells! Profit 1.24%!!!
@@ -130,7 +134,7 @@ Target to sell information on price updater. In the picture above you can see th
 
 > Note about fees: at poloniex, you will never know what fee you are paying before the trade. It depends on your tier status and if you are a maker or not. The most users are paying 0.15%-0.25% (depends if you are a maker on that trade). The GUNBOT assumes you are always a maker and it calculates the profit with the maximum fees: 0.25%. That's the reason why he sold at 1.24% of profit even if you set 1% of profit in the configurator.
           This is it! The GUNBOT does it over and over, repeatedly 24/7, even when you sleep! In one of the next posts on this thread, we will talk about possible ways to help the GUNBOT in case it needs your help because the market conditions are apocalyptic Wink 
-          
+​          
 
 The picture below shows the profit/loss calculation at poloniex website for the currency pair and the trades that occurred with GUNBOT while I was writing this tutorial Tongue
 ------------------------------------------------------------------------

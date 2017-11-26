@@ -44,6 +44,20 @@ Heartbeat messages occur when Gunbot cannot retrieve data from Gunbot data serve
 - Check for abnormalities in your config.js file (when not using the GUI). Even a missing `"` will cause errors.
 
 
+------
+
+#### WARNING: we couldnt get a BOUGHT PRICE for [pair]
+
+This is not an error, but a notification that Gunbot could not retrieve the bought price from the exchange. This usually happens when the last buy order for a pair was over 30 days ago. Sell orders will not be placed until you manually enter the bought price as an override.
+
+**Solution:**
+
+- Add the `BOUGHT_PRICE` as an override for your pair. Can be done over the GUI on the edit setup page, or manually in config.js when you don't use the GUI.
+
+
+
+
+
 
 ## Common Gunthy GUI related issues
 
@@ -75,9 +89,9 @@ This happens when Gunbot cannot be started correctly.
 
 - Verify that both the gunthy and gunthy-gui executables are allowed to be executed by your current user
 - Remove or rename `err.log` and `out.log`.
-  
+
 ***
-  
+
 #### No new log entries are shown on the dashboard, instead an `Empty logs` message appears #### 
 
 **Common solution:**

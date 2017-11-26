@@ -1,3 +1,9 @@
+> **This page is community content**
+
+
+
+
+
 In a lot of groups are advices not to run the new UI on a public server, below is a small how to, to protect your UI with a password behind the proxy. 
 
 First of we to install nginx depends on your operation system, in this case we use debian/ubuntu.

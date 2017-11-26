@@ -1,4 +1,8 @@
-Diesel Stepgain for 4.0.5
+**This page is community content**
+
+
+
+# Diesel Stepgain for 4.0.5
 
 OK peeps, just because it gets asked for constantly. Note that this config is for version 4.0.5 and that NO CONFIG will give unbelievable returns in every market for every coin on every day. This works for me and my trade style, your results and expectations are your own and will vary. 
 
@@ -7,7 +11,7 @@ It is designed to have an extremely short trend watch. This means that a buy or 
 This is NOT a complete config.js. Just the applicable sections. 
 
 I make no guarantees, and no, I will not analyze your individual coins for peak performance. I do not sell configs.
- 
+
 Please do NOT PM me in Telegram - I freely answer question on the main channel if I am around. And someone else smarter than me will probably answer, so bonus! 
 
     "bot": {

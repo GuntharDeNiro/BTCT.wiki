@@ -6,7 +6,7 @@
 
 All Gunbot settings are done in a single file names “config.js”. This is where you set up your exchange API keys, add pairs and define your strategies. When the config file is overwritten while Gunbot is running, the changed settings will be loaded automatically. Below you'll find detailed explanations of all the options in the configuration file.
 
-Make sure that no parameters are removed when setting it up. Make sure the JSON-Formatting stays intact. Test for syntax errors on https://jsonlint.com, *always remove your API keys before testing!*
+Make sure that no parameters are removed when setting it up. Make sure the JSON-formatting stays intact. Test for syntax errors on https://jsonlint.com, *always remove your API keys before testing!*
 
 
 
@@ -27,11 +27,11 @@ These settings are used to setup the port number and hostname for WebSockets.
 
 It is recommended to use the default values unless you know what you are doing.
 
-| Parameter  | Default value | Description                              |
-| ---------- | ------------- | ---------------------------------------- |
-| `port`     | 5001          | You can change the port for WebSockets here. |
-| `clientport`     | 3000          | You can change the client port for third party web interfaces here. |
-| `hostname` | 127.0.0.1     | The IP address or hostname to be used for WebSockets. Defaults to your localhost. An external IP can also be set. |
+| Parameter    | Default value | Description                              |
+| ------------ | ------------- | ---------------------------------------- |
+| `port`       | 5001          | You can change the port for WebSockets here. |
+| `clientport` | 3000          | You can change the client port for third party web interfaces here. |
+| `hostname`   | 127.0.0.1     | The IP address or hostname to be used for WebSockets. Defaults to your localhost. An external IP can also be set. |
 
 
 
@@ -47,6 +47,7 @@ It is recommended to use the default values unless you know what you are doing.
 | ------------------------ | ------------- | ---------------------------------------- |
 | `debug`                  | false         | Used to show debug messages in the bot, when set to true. |
 | `BOT_DELAY`              | 1             | *Values: numerical – represents a multiplier value used in the formula to delay the bot.* Bot will delay processing a new pair for a random amount of milliseconds. Useful for when Poloniex complains about sending to many requests. Formula: random value between 200 an 400 ms * BOT_DELAY |
+| `BOT_CCLEAN`             | 999           | *Values: numerical – represents time in hours.* This parameter forces the Gunbot cache to be cleaned by restarting the bot every x hours. Only set this to a low value when your bot actually has problems not trading after a longer period of use. |
 | `interval_ticker_update` | 25000         | *Values: numerical – represents time in milliseconds.* This parameter defines after how many milliseconds new prices are being pulled from the exchange for each pair (default value of 25000 = 25 seconds). Set this to a lower value if you want Gunbot to retrieve prices faster, for example while you’re interested in following shorter trends.This value is related to "period_storage_ticker”, since it defines how often new prices are being added to the array. |
 | `period_storage_ticker`  | 2000          | *Values: numerical - represent a number.* This parameter defines how many of the received prices from the exchange are being kept in the array for calculating other indicators. It is critical that you don’t set this value too low, otherwise you don’t have enough values for functions like the trend watcher or local EMA calculation. A new price gets added to this array every time the tickers are updated, or every time a new cycle starts faster than the set time for "interval_ticker_update" – the latter only happens if you run very little pairs in your bot. |
 | `timeout_buy`            | 60000         | *Values: numerical – represent time in milliseconds.* This is an internal timeout that prevents the bot from buying again within the set amount of milliseconds after a buy order has been placed. |
@@ -62,13 +63,17 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 
 
 
-| Parameter               | Default Value | Description                              |
-| ----------------------- | ------------- | ---------------------------------------- |
-| `TV_GAIN`               | 0.6           | *Values: numerical – represent a percentage.* Set a minimum gain in % that trades initiated by Tradingview must comply to. When sell orders are being placed by Tradingview that would have a lower gain than this value, Gunbot will not place the order. Use this to prevent selling at loss. |
-| `TV_TRADING_LIMIT_BUY`  | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `TV_PYRAMID`            | false         | *Values: true or false.* Setting this value to true enables the use of pyramid contracts through Tradingview.This might possibly trigger a large amount of trades. Be sure to have checked your strategy and balances before trying this. |
-| `TV_TRADING_LIMIT_SELL` | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit sell orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `TV_PROTECTION`         | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
+| Parameter                | Default Value | Description                              |
+| ------------------------ | ------------- | ---------------------------------------- |
+| `TV_GAIN`                | 0.6           | *Values: numerical – represent a percentage.* Set a minimum gain in % that trades initiated by Tradingview must comply to. When sell orders are being placed by Tradingview that would have a lower gain than this value, Gunbot will not place the order. Use this to prevent selling at loss. |
+| `TV_TRADING_LIMIT_BUY`   | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
+| `TV_PYRAMID`             | false         | *Values: true or false.* Setting this value to true enables the use of pyramid contracts through Tradingview.This might possibly trigger a large amount of trades. Be sure to have checked your strategy and balances before trying this. |
+| `TV_TRADING_LIMIT_SELL`  | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit sell orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
+| `TV_PROTECTION`          | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
+| `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
+| `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents a price in BTC value.* The maximum amount of BTC to be accumulated for a pair. |
+
+
 
 
 
@@ -121,9 +126,15 @@ The notation scheme for pairs is slightly different for each exchange, see the e
 - Bitfinex: LTC-BTC
 
 
-Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set in the bb strategy would look like this:
+Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set in the bb strategy would look like this in config.js:
 
 `"BTC_DASH": { "strategy": "bb", "override": {"DOUBLE_UP": true}}`
+
+f you want to override settings for pairs using the GUI, you can do this on the edit setup page too like shown below:
+
+![gui-override](https://user-images.githubusercontent.com/2372008/32993701-2b77d718-cd5c-11e7-9c5a-833a0b329974.gif)
+
+
 
 
 
@@ -137,16 +148,16 @@ Below you'll find details on every parameter. At the pages for strategy descript
 
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
-| `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `PERIOD`             | 15            | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes. Only use periods that are available on the charts on your exchange.  |
+| `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
+| `PERIOD`             | 15            | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes. Only use periods that are available on the charts on your exchange. |
 | `BUY_LEVEL`          | 0.1           | *Values: numerical – represent a percentage.* Relevant: when gain is used as buying strategy – also acts as global protection against buying above EMA for other strategies. This setting can be used as protection against buying above EMA. The default value of 0.1% will prevent the bot from buying when the price is not at least >0.1 % under the lowest EMA. |
 | `GAIN`               | 0.6           | *Values: numerical – represents a percentage.* Relevant: when gain is used as selling strategy. This sets the target for selling with Gain as selling strategy. The bot will sell when the set percentage above last buying price is reached. Also used as a security setting in other strategies, defining the minimum gain of all your trades. |
 | `EMA1`               | 16            | *Values: numerical – represents an amount of candlesticks.* Set this to the amount of candlesticks you want to use for your long EMA calculation. The closing price for each candle is used in the EMA calculation. For example: when you set PERIOD to 5, and want to have 2h for long EMA – you need to set EMA1 to 24 (24 * 5 mins). |
 | `EMA2`               | 8             | *Values: numerical – represents an amount of candlesticks.* Set this to the amount of candlesticks you want to use for your short EMA calculation. The closing price for each candle is used in the EMA calculation. For example: when you set PERIOD to 5, and want to have 1h for short EMA – you need to set EMA2 to 12 (12 * 5 mins). |
-| `HIGH_BB`            | 45            | *Values: numerical – represents a percentage.* Relevant: when bb is used as selling strategy & when DOUBLE_UP is activated. This sets the target for selling with bb as selling strategy. The bot will sell when the price hits a point 40% from HIGH_BB. |
-| `LOW_BB`             | 45            | *Values: numerical – represents a percentage.* Relevant: only when bb is used as buying strategy. This sets the target for buying with bb as buying strategy. The bot will buy when the price hits a point 40% from LOW_BB. |
+| `HIGH_BB`            | 45            | *Values: numerical – represents a percentage.* Relevant: when bb is used as selling strategy & when DOUBLE_UP is activated. This sets the target for selling with bb as selling strategy. The bot will sell when the price hits a point 45% from HIGH_BB. |
+| `LOW_BB`             | 45            | *Values: numerical – represents a percentage.* Relevant: only when bb is used as buying strategy. This sets the target for buying with bb as buying strategy. The bot will buy when the price hits a point 45% from LOW_BB. |
 | `STDV`               | 2             | *Values: numerical (recommended: between 1.9 and 2.1)* – represents a multiplier value used in the bollinger bands calculation. Relevant: when using bb as buying or selling strategy & when DOUBLE_UP is activated. This value defines the multiplier used for calculation of the lower and upper bollinger bands. |
-| `SMAPERIOD`          | 20            | *Values: numerical – represents a number of candlesticks.* This parameter defines the amount of periods to be used for the simple moving average calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 20 on the exchange charts, set this value to 20. Also used for configuring the trend watcher in stepgain strategies.  |
+| `SMAPERIOD`          | 20            | *Values: numerical – represents a number of candlesticks.* This parameter defines the amount of periods to be used for the simple moving average calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 20 on the exchange charts, set this value to 20. Also used for configuring the trend watcher in stepgain strategies. |
 | `BUYLVL1`            | 0.6           | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as buying strategy. This sets the level 1 target for buying with stepgain as buying strategy. |
 | `BUYLVL2`            | 2             | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as buying strategy. This sets the level 2 target for buying with stepgain as buying strategy. |
 | `BUYLVL3`            | 70            | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as buying strategy. This sets the level 3 target for buying with stepgain as buying strategy. |
@@ -154,20 +165,23 @@ Below you'll find details on every parameter. At the pages for strategy descript
 | `SELLLVL2`           | 2             | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as selling strategy. This sets the level 2 target for selling with stepgain as selling strategy. |
 | `SELLLVL3`           | 70            | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as selling strategy. This sets the level 3 target for selling with stepgain as selling strategy. |
 | `BUYLVL`             | 2             | *Values: 1 / 2 / 3 – represents steps.* Relevant: only when stepgain is used as buying strategy. This sets which step should be considered when using stepgain as buying strategy. 1: Buy when price drops below BUYLVL1 and stops dropping or hits BUYLVL2. 2: Buy when price drops below BUYLVL2 and stops dropping or hits BUYLVL3. 3: Buy when price hits BUYLVL3 and stops dropping. |
-| `SELLLVL`            | 2             | *Values: 1 / 2 / 3 – represents steps.* Relevant: only when stepgain is used as selling strategy. This sets which step should be considered when using stepgain as selling strategy. 1: Sell when price rises above SELLLVL1 and stops rising or hits SELLLVL2. 2: Sell when price rises above SELLLVL2 and stops rising or hits SELLLVL3. 3: Sell when price hits SELLLVL3 or the upward trend reverses. |
-| `PP_BUY`             | 0.00000001    | *Values: numerical – represents a price*. Relevant: only when pp Is used as buying strategy. Set the exact price you want Gunbot buying for when using pp as buying strategy. A buy order will be placed as soon as this price point has been hit, or an even better price is available. |
-| `PP_SELL`            | 0.12345678    | *Values: numerical – represents a price.* Relevant: only when pp Is used as selling strategy. Set the excact price you want Gunbot buying for when using pp as selling strategy. A sell order will be placed as soon as this price point has been hit, or an even better price is available. |
+| `SELLLVL`            | 2             | *Values: 1 / 2 / 3 – represents steps.* Relevant: only when stepgain is used as selling strategy. This sets which step should be considered when using stepgain as selling strategy. 1: Sell when price rises above SELLLVL1 and stops rising or hits SELLLVL2. 2: Sell when price rises above SELLLVL2 and stops rising or hits SELLLVL3. 3: Sell when price hits SELLLVL3 and stops rising. |
+| `PP_BUY`             | 0.00000001    | *Values: numerical – represents a price*. Relevant: only when pp Is used as buying strategy. Set the exact price you want Gunbot buying for when using pp as buying strategy. A buy order will be placed as soon as this price point has been hit, or an even better price is available. Only use whole numbers for fiat pairs. |
+| `PP_SELL`            | 0.12345678    | *Values: numerical – represents a price.* Relevant: only when pp Is used as selling strategy. Set the excact price you want Gunbot buying for when using pp as selling strategy. A sell order will be placed as soon as this price point has been hit, or an even better price is available. Only use whole numbers for fiat pairs. |
 | `PANIC_SELL`         | false         | *Values: true or false.* When set to true, all coins will be sold at market value. This can incur losses! |
 | `DOUBLE_UP`          | false         | *Values: true or false.* When set to true, DOUBLE_UP will try to get rid of bags by averaging down. Works on all strategies. No limit is set for buy orders placed when averaging down, make sure you have enough of your primary currency available. Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in `HIGH_BB`), and will then buy again when the upper Bollinger Band drops below the average buy price. |
-| `DOUBLE_UP_CAP`      | 1             | *Values: numerical - represents a ratio.* This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC.|
+| `DOUBLE_UP_CAP`      | 1             | *Values: numerical - represents a ratio.* This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC. |
 | `STOP_LIMIT`         | 60            | *Values: numerical – represents a percentage.* Sets a stop limit to sell a coin at a calculated loss. Setting a stop limit at 60 would cause that all balance for a coin are sold when the current price is >60% lower than bought price. After a stop limit sell order has been placed, the bot will go into buying mode after `TRADES_TIMEOUT` has passed and will buy again when market conditions meet your buying strategy. |
 | `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. |
-| `MIN_VOLUME_TO_BUY`  | 0.0001        | *Values: numerical – represents the total value of a coins holdings in primary currency.* Sets a threshold for buy orders. If you own less than the set amount, buy orders will still be placed. This prevents owning very small quantities (dust) blocking buy orders. |
-| `MIN_VOLUME_TO_SELL` | 0.0001        | *Values: numerical – represents the total value of a coins holdings in primary currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. |
+| `MIN_VOLUME_TO_BUY`  | 0.0001        | *Values: numerical – represents the total value of a coins holdings in primary currency.* Sets a threshold for buy orders. If you own less than the set amount, buy orders will still be placed. This prevents owning very small quantities (dust) blocking buy orders. Only use whole numbers for fiat pairs. |
+| `MIN_VOLUME_TO_SELL` | 0.0001        | *Values: numerical – represents the total value of a coins holdings in primary currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. Only use whole numbers for fiat pairs. |
 | `TSSL_TARGET_ONLY`   | true          | *Values: true or false.* Setting this to true protects you from sell orders at loss when using tssl as strategy. When set to false, hitting the lower boundary of the range set directly after buying leads to a sell at loss. |
 | `RSI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to buy at. Can only be used in bbrsi in combination with Bollinger Bands |
-| `RSI_SELL_LEVEL`      | 70            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to sell at. Can only be used in bbrsi in combination with Bollinger Bands |
+| `RSI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to sell at. Can only be used in bbrsi in combination with Bollinger Bands |
 | `BUY_RANGE`          | 0.6           | *Values: numerical – represent a percentage.* This sets the buy range for tssl. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. Only used in tssl strategy. |
 | `SELL_RANGE`         | 0.6           | *Values: numerical – represent a percentage.* This sets the sell range for tssl. Setting a range of 0.5% at a bought price of 0.1 would set a range between 0.0995 and 0.1005. Only used in tssl strategy. |
-| `BOUGHT_PRICE`         | 0.6           | *Values: numerical – represent a price.* Only to be used as override for pairs, use this to manually enter the last (or average) bought price when Gunbot can no longer retrieve it from the exchange |
-| `TRADES_TIMEOUT`         | 600           | *Values: numerical – represent time in seconds.* This sets a timeout preventing any trades to be placed for a pair after the last order, after starting the bot or after applying config changes. Use this to prevent double buys or fast consecutive buy orders when averaging down. Affects buy and sell orders. When the timeout is active you will see `Waiting to Trade - Safety Switch is on` in the logs.  |
+| `BOUGHT_PRICE`       | 0.6           | *Values: numerical – represent a price.* Only to be used as override for pairs, use this to manually enter the last (or average) bought price when Gunbot can no longer retrieve it from the exchange |
+| `TRADES_TIMEOUT`     | 600           | *Values: numerical – represent time in seconds.* This sets a timeout preventing any trades to be placed for a pair after the last order, after starting the bot or after applying config changes. Use this to prevent double buys or fast consecutive buy orders when averaging down. Affects buy and sell orders. When the timeout is active you will see `Waiting to Trade - Safety Switch is on` in the logs. |
+| `OKKIES_MODE`        | true          | *Values: true or false.* Setting this to true disables buy orders when there is too much price and volume pressure on BTC. Configurable with `BTC_MONEY_FLOW`. Only use this if BTC pumps have a significant effect on your trading pair. |
+| `BTC_MONEY_FLOW`     | 35            | *Values: numerical, ranging between 0 and 100.* Sets the value on the Money Flow Index (MFI) you want `OKKIES_MODE` to disable buy orders. As soon as MFI hits the set value or drops below it, `OKKIES_MODE` will be enabled. |
+

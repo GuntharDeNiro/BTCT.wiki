@@ -1,109 +1,92 @@
-# What is TradingView
+# TradingView add-on
 
-TradingView is an advanced financial visualization platform with the ease of use of a modern website. Whether you are looking at basic price charts or plotting complex spread symbols with overlayed strategy back testing.
+TradingView is the most active social network for traders and investors. TradingView allows users to create and share technical analysis and advanced trading strategies on their interactive charts. 
 
-TradingView is the most active social network for traders and investors. Talk to millions of traders from all the world, discuss trading ideas and place live orders. Enjoy an unparalleled experience even from iPads or other devices, previously possible only with high end trading stations.
+With the Gunbot TradingView add-on you can trade on signals from Tradingview, completely managing your strategy at Tradingview. Gunbo receives trade signals by e-mail and trades accordingly.
 
-This definition is taken from their website. Basically TradingView allows user to talk using technical analysis on their interactive charts. Now how does this work with gunbot? Basically the Gunbot Developers have created a TradingView plugin that allows Gunbot to receive the alerts that you configure on tradingview by using a mail service in order to buy/sell a specific pair or cryptocurrency that you are trading.
 
-Consider that this plugin is an extra-addon to current gunbot implementation and has an extra cost of 0.05 BTC
 
-# How does Gunbot interact with TradingView
+> This is a paid add-on that costs 0.05 BTC.
 
-Basically as expressed before, Gunbot is watching an email inbox through an imap listener which allows the bot to quickly verify if there's any alerts, it looks something like this when its fetching the emails:
 
-![](https://i.imgur.com/YSnzWol.png)
 
-The respective configuration sections are shown here:
+### Tradingview settings
 
-```javascript
+To run Gunbot with the TradingView add-on, the following are the only relevant settings. Normal Gunbot strategy and pair settings are not relevant and not used. Be sure to add one pair for the exchange you want to run TV on though (this can be any pair, it will not be used by the add-on)!
 
-        "client": {
-                 "port": 3000,
-                 "hostname": "127.0.0.1"
-        },
-        "ws": {
-                 "port": 5000,
-                 "hostname": "127.0.0.1"
-        },
-	"bot": {
-		"debug": true, // not used in production
-                "BOT_DELAY": 1,
-		"period_storage_ticker": 2000, // number of prices to store to calculate TA indicators
-		"interval_ticker_update": 25000, // interval to fetch prices (default 25 seconds)
-		"timeout_buy": 60000, // internal timeout for buy orders
-		"timeout_sell": 60000, // internal timeout for sell orders
-                "TV_GAIN": 1, // Gain % bot will try to achieve when selling using TradingView plugin, 
-                              // take in consideration that this depends on the main pair you are running, ie: 
-                              // USDT-BTC, then require units in USDT, BTC-ARK would require units to be BTC, 
-                              // ETH-SNT would require units to be in ETH
-                "TV_TRADING_LIMIT_BUY": 0.01, // Amount of main pair unit to use per buy order, tradingview can 
-                                              // buy multiple times
-                "TV_PYRAMID":false, // Setting this value to true enables the use of pyramid contracts through 
-                                    // Tradingview.
-                                    // This might possibly trigger a large amount of trades. Be sure to have 
-                                    // checked your strategy and balances before trying this.
-                "TV_PROTECTION": true, // This prevents the bot from selling at a lower value than TV_GAIN 
-                                       // profit
-                "RETRY_TV_ORDER": false, // This parameter can be used to prevent consecutive orders being 
-                                         // placed when orders are not successful.
-		"WATCH_MODE": false, // if true it will not buy/sell
-		"VERBOSE": true, // if true it will show up more informations on console
-		
-	},
-	"imap_listener": {
-		"enabled": false, // if true, tradingview plugin is enabled (need a license)
-		"authorized_froms": ["noreply@tradingview.com"], // set here the sender email you want to enable
-		"user": "YOUR_EMAIL_HERE", // set here your TradingView alerts email
-		"password": "YOUR_PASSWORD_HERE", // Your email password
-		"host": "imap.gmail.com", // IMAP server
-		"port": 993, // port to use with your IMAP server
-		"tls": true, // tls options
-		"tlsOptions": {
-			"rejectUnauthorized": false
-		},
-         "exchanges": {
-            "bittrex":{
-                  "key": "YOUR_API_KEY_HERE",
-                  "secret": "YOUR_SECRET_KEY_HERE"
-             },
-            "poloniex": {
-                  "key": "YOUR_API_KEY_HERE",
-                  "secret": "YOUR_SECRET_KEY_HERE"
-             },
-            "cryptopia":{ 
-                  "key": "YOUR_API_KEY_HERE",
-                  "secret": "YOUR_SECRET_KEY_HERE"
-             },
-            "kraken":{
-                  "key": "YOUR_API_KEY_HERE",
-                  "secret": "YOUR_SECRET_KEY_HERE"
-             }
-	}
 
-```
-# Formats for BUY, SELL, STOPLOSS alerts
 
-The alerts messages have to be in the following format in order for Gunbot to understand them:
+| Parameter                | Default Value | Description                              |
+| ------------------------ | ------------- | ---------------------------------------- |
+| `TV_GAIN`                | 0.6           | *Values: numerical – represent a percentage.* Set a minimum gain in % that trades initiated by Tradingview must comply to. When sell orders are being placed by Tradingview that would have a lower gain than this value, Gunbot will not place the order. Use this to prevent selling at loss. |
+| `TV_TRADING_LIMIT_BUY`   | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
+| `TV_PYRAMID`             | false         | *Values: true or false.* Setting this value to true enables the use of pyramid contracts through Tradingview.This might possibly trigger a large amount of trades. Be sure to have checked your strategy and balances before trying this. |
+| `TV_TRADING_LIMIT_SELL`  | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit sell orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
+| `TV_PROTECTION`          | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
+| `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
+| `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents a price in BTC worth.* The maximum amount of BTC to be accumulated for a pair. |
 
-For Poloniex
+
+
+## Imap listener settings 
+
+You need the IMAP settings to configure Gunbot to listen to TradingView signals, which will arrive by e-mail.
+
+
+
+| Parameter            | Default Value                 | Description                              |
+| -------------------- | ----------------------------- | ---------------------------------------- |
+| `enabled`            | false                         | Set this to true to enable the Tradingview plugin. You need to acquire a licence for this. |
+| `authorized_froms`   | [\"noreply@tradingview.com\"] | Set the Tradingview sender email address that you want to use. |
+| `user`               | YOUR_EMAIL_HERE               | Set your own email address here. This address listens for mails from Tradingview. |
+| `password`           | YOUR_PASSWORD_HERE            | Input the password for your own email address. |
+| `host`               | imap.gmail.com                | The address of the IMAP server that the plugin needs to connect to. |
+| `port`               | 993                           | The port number for the IMAP server      |
+| `tls`                | true                          | Defines if TLS encryption is used for the IMAP connection. |
+| `rejectUnauthorized` | false                         |                                          |
+
+
+
+## Alert message contents
+
+The alerts messages have to be in the following format in order for Gunbot act on them.
+
+### **For Poloniex**
+
 BUY_POLONIEX_MAINPAIR_TRADINGPAIR
-Examples:
-* BUY_POLONIEX_BTC_ETH would buy ETH using BTC		
-* SELL_POLONIEX_USDT_BTC would sell BTC for USDT
-* STOPLOSS_BITTREX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered.
-  ​	
-For Bittrex
-BUY_BITTREX_MAINPAIR-TRADINGPAIR
-Examples:
-* BUY_BITTREX_ETH-MYST would buy MYST using ETH
-* BUY_BITTREX_BTC-XLM would buy XLM using BTC
-* SELL_BITTREX_BTC-ETH would sell ETH for BTC
-* BUY_BITTREX_USDT-NEO would buy NEO using USDT
 
-For Kraken:
+Examples:
+
+- BUY_POLONIEX_BTC_ETH would buy ETH using BTC		
+- SELL_POLONIEX_USDT_BTC would sell BTC for USDT
+- STOPLOSS_BITTREX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered.
+
+
+
+### **For Bittrex**
+
+BUY_BITTREX_MAINPAIR-TRADINGPAIR
+
+Examples:
+
+- BUY_BITTREX_ETH-MYST would buy MYST using ETH
+
+- BUY_BITTREX_BTC-XLM would buy XLM using BTC
+
+- SELL_BITTREX_BTC-ETH would sell ETH for BTC
+
+- BUY_BITTREX_USDT-NEO would buy NEO using USDT
+
+  ​
+
+### For Kraken:
+
 * BUY_KRAKEN_DASHEUR would buy DASH using EURO
 * SELL_KRAKEN_XLTCXXBT would buy LTC using BTC
+
+
+
+
 
 More examples and syntax for exchanges available for Gunbot:
 * BUY_POLONIEX_BTC_ETH

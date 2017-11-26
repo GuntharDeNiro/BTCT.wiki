@@ -5,10 +5,9 @@
 * **How to get Gunbot**
   - [[Purchasing Gunbot|Purchasing Gunbot]]
   - [[Resellers|Resellers]]
-  - [[Become a reseller|Become a reseller]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new?|New in 601]]
+  - [[What's new?|New in 602]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
