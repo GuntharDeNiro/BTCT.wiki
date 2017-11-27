@@ -1,3 +1,5 @@
+> **This article is about a legacy Gunbot version**
+
  When To Stop GunBot And Go Manual
 ---------------------------------------
 
