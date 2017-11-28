@@ -126,6 +126,14 @@ The notation scheme for pairs is slightly different for each exchange, see the e
 - Bitfinex: LTC-BTC
 
 
+
+
+> **Warning:** Never trade on different pairs that cross-over on the same exchange account. You cannot trade BTC_ETH and ETH_LTC in the same account, or any other two pairs where one coin is present in both pairs. This is not a Gunbot limitation, but an exchange wallet limitation.
+>
+> The issue is you only have one wallet for each coin in your exchange account. That results in a funds battle if you run pairs that cross each other. So for example, BTC-ETH and ETH-XMR are crossed. BTC-ETH will sell all your ETH, and leave ETH-XMR unfunded. 
+
+
+
 Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set in the bb strategy would look like this in config.js:
 
 `"BTC_DASH": { "strategy": "bb", "override": {"DOUBLE_UP": true}}`
@@ -184,4 +192,3 @@ Below you'll find details on every parameter. At the pages for strategy descript
 | `TRADES_TIMEOUT`     | 600           | *Values: numerical – represent time in seconds.* This sets a timeout preventing any trades to be placed for a pair after the last order, after starting the bot or after applying config changes. Use this to prevent double buys or fast consecutive buy orders when averaging down. Affects buy and sell orders. When the timeout is active you will see `Waiting to Trade - Safety Switch is on` in the logs. |
 | `OKKIES_MODE`        | true          | *Values: true or false.* Setting this to true disables buy orders when there is too much price and volume pressure on BTC. Configurable with `BTC_MONEY_FLOW`. Only use this if BTC pumps have a significant effect on your trading pair. |
 | `BTC_MONEY_FLOW`     | 35            | *Values: numerical, ranging between 0 and 100.* Sets the value on the Money Flow Index (MFI) you want `OKKIES_MODE` to disable buy orders. As soon as MFI hits the set value or drops below it, `OKKIES_MODE` will be enabled. |
-
