@@ -1,5 +1,4 @@
 
-
 # Authorized resellers
 
 This is the complete list of all authorized Gunbot resellers. You can apply to become a reseller by contacting [Gunthar](https://gunthy.org/forum/index.php?action=pm;sa=send;u=1).
@@ -81,6 +80,14 @@ This list is regularly updated.
 *   **Languages:** Russian - native language, English(in some places)
 *   **Other:** Can help with running the bot.
 *   * *
+*   **Gunthy Username:** [dragonsfire1981](https://gunthy.org/forum/index.php?action=profile;u=1366)
+*   **Referral Code:** Macca
+*   **Telegram Username:** [@stevemcmahon](https://telegram.me/stevemcmahon)
+*   **Direct Purchase:** No
+*   **Thread/Website:** N/A
+*   **Languages:** English
+*   **Other:** Various support/assistance
+*   * *
 *   **Gunthy Username:** [Exquitas](https://gunthy.org/forum/index.php?action=profile;u=1659)
 *   **Referral Code:** Exquitas
 *   **Telegram Username:** [@exquitas](https://telegram.me/exquitas)
@@ -89,11 +96,11 @@ This list is regularly updated.
 *   **Languages:** English, French, German, Luxembourgish
 *   **Other:** Support Admin/Free Support
 *   * *
-*   **Gunthy Username:** [dragonsfire1981](https://gunthy.org/forum/index.php?action=profile;u=1366)
-*   **Referral Code:** Macca
-*   **Telegram Username:** [@stevemcmahon](https://telegram.me/stevemcmahon)
-*   **Direct Purchase:** No
-*   **Thread/Website:** N/A
+*   **Gunthy Username:** [Footrimz](https://gunthy.org/forum/index.php?action=profile;u=144)
+*   **Referral Code:** Bitbybitbot
+*   **Telegram Username:** [@Bitqyking](https://telegram.me/Bitqyking)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [bitqyking.com](http://www.bitqyking.com)
 *   **Languages:** English
 *   **Other:** Various support/assistance
 *   * *
