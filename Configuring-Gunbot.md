@@ -128,7 +128,7 @@ The notation scheme for pairs is slightly different for each exchange, see the e
 
 
 
-> **Warning:** Never trade on different pairs that cross-over on the same exchange account. You cannot trade BTC_ETH and ETH_LTC in the same account, or any other two pairs where one coin is present in both pairs. This is not a Gunbot limitation, but an exchange wallet limitation.
+> **Warning:** Never trade on different pairs that cross-over on the same exchange account. You should not trade BTC_ETH and ETH_LTC in the same account, or any other two pairs where one coin is present in both pairs. This is not a Gunbot limitation, but an exchange wallet limitation.
 >
 > The issue is you only have one wallet for each coin in your exchange account. That results in a funds battle if you run pairs that cross each other. So for example, BTC-ETH and ETH-XMR are crossed. BTC-ETH will sell all your ETH, and leave ETH-XMR unfunded. 
 
