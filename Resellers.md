@@ -23,7 +23,6 @@ This list is regularly updated.
 *   **Thread/Website:** [tradingbot.org](http://www.tradingbot.org)
 *   **Languages:** English, Spanish
 *   **Other:** 1 Month free Gunbot hosting included on request. Alternative Payment with Altcoins available.
-
 *   * *
 *   **Gunthy Username:** [CaptainCorporate](https://gunthy.org/forum/index.php?action=profile;u=61)
 *   **Referral Code:** CaptainCorporate
