@@ -40,14 +40,6 @@ This list is regularly updated.
 *   **Languages:** Portuguese, English, Spanish
 *   **Other:** N/A
 *   * *
-*   **Gunthy Username:** [CriptoTradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183)
-*   **Referral Code:** Criptotradingbot
-*   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [criptotradingbot.com](https://criptotradingbot.com/)
-  *   **Languages:** Spanish
-*   **Other:** Free support
-*   * *
 *   **Gunthy Username:** [Crypto_advisor](https://gunthy.org/forum/index.php?action=profile;u=3664)
 *   **Referral Code:** CA
 *   **Telegram Username:** [@Crypto_Advisor](https://telegram.me/Crypto_Advisor)
@@ -95,14 +87,6 @@ This list is regularly updated.
 *   **Thread/Website:** [crypto-tradingbot.com](https://www.crypto-tradingbot.com/)
 *   **Languages:** English, French, German, Luxembourgish
 *   **Other:** Support Admin/Free Support
-*   * *
-*   **Gunthy Username:** [Footrimz](https://gunthy.org/forum/index.php?action=profile;u=144)
-*   **Referral Code:** Bitbybitbot
-*   **Telegram Username:** [@Bitqyking](https://telegram.me/Bitqyking)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [bitqyking.com](http://www.bitqyking.com)
-*   **Languages:** English
-*   **Other:** Various support/assistance
 *   * *
 *   **Gunthy Username:** [fuathan](https://gunthy.org/forum/index.php?action=profile;u=2581)
 *   **Referral Code:** fuathan
@@ -192,14 +176,6 @@ This list is regularly updated.
 *   **Languages:** English, German
 *   **Other:** Various support/assistance
 *   * *
-*   **Gunthy Username:** [Turbosteel1](https://gunthy.org/forum/index.php?action=profile;u=1693)
-*   **Referral Code:** Turbo10
-*   **Telegram Username:** [@Turbosteel](https://telegram.me/Turbosteel)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
-*   **Languages:** English
-*   **Other:** Various support/assistance
-*   * *
 *   **Gunthy Username:** [ViperBots](https://gunthy.org/forum/index.php?action=profile;u=3754)
 *   **Referral Code:** Viper
 *   **Telegram Username:** [@ViperBots](https://telegram.me/viperbots)
@@ -215,13 +191,6 @@ This list is regularly updated.
 *   **Thread/Website:** N/A
 *   **Languages:** Thai, English 
 *   **Other:** Setup Assistance, Premium Config, Group support, 1 on 1 training
-*   * *
-*   **Gunthy Username:** [Yalper](https://gunthy.org/forum/index.php?action=profile;u=777)
-*   **Referral Code:** YalperOff
-*   **Telegram Username:** [@yalper](https://telegram.me/yalper)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [Youtube](https://www.youtube.com/channel/UCzrQN_jxcxLCEyEgh5YUk8w)
-*   **Languages:** Español, English, Portuguese
-*   **Other:** N/A
+
 
 
