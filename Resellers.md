@@ -1,7 +1,7 @@
 
 # Authorized resellers
 
-This is the complete list of all authorized Gunbot resellers. You can apply to become a reseller by contacting [Gunthar](https://gunthy.org/forum/index.php?action=pm;sa=send;u=1).
+This is the only complete list of all authorized Gunbot resellers. You can apply to become a reseller by contacting [Gunthar](https://gunthy.org/forum/index.php?action=pm;sa=send;u=1).
 
 In order to buy Gunbot you can contact [Gunthar](https://gunthy.org/forum/index.php?action=pm;sa=send;u=1) with the referral code of your choosing **or contact a reseller directly**. The discount for all codes is 10%.
 
