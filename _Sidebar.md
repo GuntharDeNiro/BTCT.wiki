@@ -13,7 +13,6 @@
   - [[Linux installation|Linux installation]]
   - [[ARM installation|ARM installation]]
   - [[Troubleshooting|Troubleshooting]]
-
 * **Gunthy GUI**
   - [[Using Gunthy GUI|Using Gunthy GUI]]  
   - [[Example of using setups|Example of using setups]]  
@@ -25,7 +24,6 @@
   - [[Supported exchanges|Supported exchanges]] ​
 * **Trading strategies**
   - [[About Gunbot strategies|About Gunbot strategies]]
-
   - [[Bollinger Bands|Bollinger Bands]]
   - [[Emotionless|Emotionless]] 
   - [[Gain|Gain]]
