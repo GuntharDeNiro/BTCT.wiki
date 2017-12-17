@@ -8,9 +8,11 @@ v7.0.1 is a major release and introduces a new exchange, many new features, and 
 
 #### Upgrading
 
+> **GUI:** all settings from v6x can be migrated just by copying db.sqlite to the v7.0.1 folder before first run.
+
 It is recommended to do a clean install in a new folder, because of many new parameters in config.js and changed default values. 
 
-**GUI:** settings from v6x can be migrated by copying db.sqlite to the v7.0.1 folder before first run.
+
 
 
 
