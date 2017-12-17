@@ -18,7 +18,8 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 > 4. [IMAP listener](#imap-listener-settings-for-tradingview-plugin)
 > 5. [Exchanges](#exchanges)
 > 6. [Pairs](#pairs)
-> 7. [Strategy settings](#strategy-settings)
+> 7. [Strategies](#strategy-settings)
+> 8. [Double Up](#double-up-part-of-strategy-section)
 
 
 ## WebSockets settings (ws)
@@ -47,7 +48,8 @@ It is recommended to use the default values unless you know what you are doing.
 | ------------------------ | ------------- | ---------------------------------------- |
 | `debug`                  | false         | Used to show debug messages in the bot, when set to true. |
 | `BOT_DELAY`              | 1             | *Values: numerical – represents a multiplier value used in the formula to delay the bot.* Bot will delay processing a new pair for a random amount of milliseconds. Useful for when Poloniex complains about sending to many requests. Formula: random value between 200 an 400 ms * BOT_DELAY |
-| `BOT_CCLEAN`             | 999           | *Values: numerical – represents time in hours.* This parameter forces the Gunbot cache to be cleaned by restarting the bot every x hours. Only set this to a low value when your bot actually has problems not trading after a longer period of use. |
+| `BOT_CCLEAN`             | 999           | *Values: numerical – represents time in hours.* This parameter forces the Gunbot cache to be cleaned by restarting the bot every x hours. This setting does not trigger `TRADES_TIMEOUT`. Only set this to a low value when your bot actually has problems not trading after a longer period of use. |
+| `CANCEL_ORDERS_ENABLED`  | true          | *Values: true or false.* When set to true, the bot will remove unfulfilled orders when the price has moved away from the buy or sell price for unfulfilled orders. Set this to false if you trade manually on pairs you also run with Gunbot. |
 | `interval_ticker_update` | 25000         | *Values: numerical – represents time in milliseconds.* This parameter defines after how many milliseconds new prices are being pulled from the exchange for each pair (default value of 25000 = 25 seconds). Set this to a lower value if you want Gunbot to retrieve prices faster, for example while you’re interested in following shorter trends.This value is related to "period_storage_ticker”, since it defines how often new prices are being added to the array. |
 | `period_storage_ticker`  | 2000          | *Values: numerical - represent a number.* This parameter defines how many of the received prices from the exchange are being kept in the array for calculating other indicators. It is critical that you don’t set this value too low, otherwise you don’t have enough values for functions like the trend watcher or local EMA calculation. A new price gets added to this array every time the tickers are updated, or every time a new cycle starts faster than the set time for "interval_ticker_update" – the latter only happens if you run very little pairs in your bot. |
 | `timeout_buy`            | 60000         | *Values: numerical – represent time in milliseconds.* This is an internal timeout that prevents the bot from buying again within the set amount of milliseconds after a buy order has been placed. |
@@ -102,29 +104,58 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 In this section you insert your API key and secret for the exchanges you want to trade on. 
 You don’t need to remove the exchanges you do not want to trade on.
 
-The following options exist for each Exchange. Only fill in those that you actually need, and registered a Gunbot licence on. Gunbot requires all API permissions, except for withdrawals.
+***If you want to use a different API key for trading than the one you initially registered with us, no problem! You can just use a new key without contacting support. Do make sure you keep the initially registered key active.***
+
+The following options exist for each Exchange. Only fill in those that you actually need, and registered a Gunbot licence on. Gunbot requires all API permissions, except withdrawals.
 
 
 
-| Parameter | Default value        | Description                              |
-| --------- | -------------------- | ---------------------------------------- |
-| key       | YOUR_API_KEY_HERE    | Change this value to your Exchange API key |
-| secret    | YOUR_SECRET_KEY_HERE | Change this value to the secret belonging to your API key |
+| Parameter    | Default value       | Description                              |
+| ------------ | ------------------- | ---------------------------------------- |
+| masterkey    | YOURMASTERAPIKEY    | The exchange key used for your Gunbot purchase (or the last key support swapped). Not necessarily used for trading, key needs to exist at the exchange. |
+| mastersecret | YOURMASTERSECRETKEY | The secret belonging to the key used for your Gunbot purchase (or the last key support swapped) |
+| key          | YOURAPIKEY          | The exchange API key you want to use for trading with Gunbot. Needs to be on the same exchange account as the masterkey. You can also enter the masterkey here again to trade with this key. |
+| secret       | YOURSECRETKEY       | Change this value to the secret belonging to your API key |
+
+> #### YOU ARE RESPONSIBLE FOR YOUR OWN KEYS. DO NOT LOSE YOUR MASTER KEY AND MASTER SECRET. EVER.
+>
+> Make absolutely sure you safely keep a copy of your master key and secret. Never deactivate two factor authentication at your exchange when not strictly needed.
+
+
 
 
 
 ## Pairs
 
-In the pairs sections you can configure which pairs to use, on which exchange and which strategy should be used, optional overrides are possible. You need to remove any example pairs in the file that you are not planning to use.
+In the pairs sections you can configure which pairs to use, on which exchange and which strategy should be used, optional overrides are possible. You need to remove any example pairs in the config.js file that you are not planning to use.
 
-The notation scheme for pairs is slightly different for each exchange, see the examples in the configuration fire. Configuring a pair trading BTC (primary) for LTC would look like this for each exchange:
+The set market coin is the one you want to accumulate. You use the base coin to buy another asset, and sell it back for profit in the base currency. 
 
-- Poloniex: BTC_LTC
-- Bittrex: BTC-LTC
-- Kraken: XLTCXXBT
-- Cryptopia: LTC_BTC
-- Bitfinex: LTC-BTC
+Gunbot normalizes pair notation, so all pairs for all exchanges follow the same logic:
 
+**BASECOIN-MARKETCOIN**
+
+
+
+All pairs with BTC as base currency are written like:
+
+**BTC-ETH, BTC-OK, BTC-XLM**
+
+
+
+All pairs with USDT as base currency are written like:
+
+**USDT-BTC, USDT-ETH, USDT-XMR**
+
+
+
+For a few coins on Bitfinex, the API display name is required. These are:
+
+IOTA = **IOT**
+DASH = **DSH**
+QTUM = **QTM**
+DATA = **DAT**
+QASH = **QSH**
 
 
 
@@ -136,7 +167,7 @@ The notation scheme for pairs is slightly different for each exchange, see the e
 
 Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set in the bb strategy would look like this in config.js:
 
-`"BTC_DASH": { "strategy": "bb", "override": {"DOUBLE_UP": true}}`
+`"BTC-DASH": { "strategy": "bb", "override": {"DOUBLE_UP": true}}`
 
 f you want to override settings for pairs using the GUI, you can do this on the edit setup page too like shown below:
 
@@ -157,6 +188,7 @@ Below you'll find details on every parameter. At the pages for strategy descript
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
 | `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
+| `FUNDS_RESERVE`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* Sets an amount of base currency that will not be traded with. For a BTC_x pair, funds in BTC would be reserved, for an ETH_x pair the bot will keep the amount in ETH reserved, etc. It is recommended to use the same value for all pairs you run in this base currency. |
 | `PERIOD`             | 15            | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes. Only use periods that are available on the charts on your exchange. |
 | `BUY_LEVEL`          | 0.1           | *Values: numerical – represent a percentage.* Relevant: when gain is used as buying strategy – also acts as global protection against buying above EMA for other strategies. This setting can be used as protection against buying above EMA. The default value of 0.1% will prevent the bot from buying when the price is not at least >0.1 % under the lowest EMA. |
 | `GAIN`               | 0.6           | *Values: numerical – represents a percentage.* Relevant: when gain is used as selling strategy. This sets the target for selling with Gain as selling strategy. The bot will sell when the set percentage above last buying price is reached. Also used as a security setting in other strategies, defining the minimum gain of all your trades. |
@@ -177,18 +209,33 @@ Below you'll find details on every parameter. At the pages for strategy descript
 | `PP_BUY`             | 0.00000001    | *Values: numerical – represents a price*. Relevant: only when pp Is used as buying strategy. Set the exact price you want Gunbot buying for when using pp as buying strategy. A buy order will be placed as soon as this price point has been hit, or an even better price is available. Only use whole numbers for fiat pairs. |
 | `PP_SELL`            | 0.12345678    | *Values: numerical – represents a price.* Relevant: only when pp Is used as selling strategy. Set the excact price you want Gunbot buying for when using pp as selling strategy. A sell order will be placed as soon as this price point has been hit, or an even better price is available. Only use whole numbers for fiat pairs. |
 | `PANIC_SELL`         | false         | *Values: true or false.* When set to true, all coins will be sold at market value. This can incur losses! |
-| `DOUBLE_UP`          | false         | *Values: true or false.* When set to true, DOUBLE_UP will try to get rid of bags by averaging down. Works on all strategies. No limit is set for buy orders placed when averaging down, make sure you have enough of your primary currency available. Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in `HIGH_BB`), and will then buy again when the upper Bollinger Band drops below the average buy price. |
-| `DOUBLE_UP_CAP`      | 1             | *Values: numerical - represents a ratio.* This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC. |
 | `STOP_LIMIT`         | 60            | *Values: numerical – represents a percentage.* Sets a stop limit to sell a coin at a calculated loss. Setting a stop limit at 60 would cause that all balance for a coin are sold when the current price is >60% lower than bought price. After a stop limit sell order has been placed, the bot will go into buying mode after `TRADES_TIMEOUT` has passed and will buy again when market conditions meet your buying strategy. |
 | `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. |
-| `MIN_VOLUME_TO_BUY`  | 0.0001        | *Values: numerical – represents the total value of a coins holdings in primary currency.* Sets a threshold for buy orders. If you own less than the set amount, buy orders will still be placed. This prevents owning very small quantities (dust) blocking buy orders. Only use whole numbers for fiat pairs. |
-| `MIN_VOLUME_TO_SELL` | 0.0001        | *Values: numerical – represents the total value of a coins holdings in primary currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. Only use whole numbers for fiat pairs. |
+| `MIN_VOLUME_TO_BUY`  | 0.001        | *Values: numerical – represents the total value of a coins holdings in base currency.* Sets a threshold for buy orders. If you own less than the set amount, buy orders will still be placed. This prevents owning very small quantities (dust) blocking buy orders. Only use whole numbers for fiat pairs. |
+| `MIN_VOLUME_TO_SELL` | 0.001        | *Values: numerical – represents the total value of a coins holdings in base currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. Only use whole numbers for fiat pairs. |
 | `TSSL_TARGET_ONLY`   | true          | *Values: true or false.* Setting this to true protects you from sell orders at loss when using tssl as strategy. When set to false, hitting the lower boundary of the range set directly after buying leads to a sell at loss. |
-| `RSI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to buy at. Can only be used in bbrsi in combination with Bollinger Bands |
-| `RSI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to sell at. Can only be used in bbrsi in combination with Bollinger Bands |
+| `RSI_BUY_ENABLED`   | false          | *Values: true or false.* Setting this to true will make sure Gunbot only buys when both strategy buying conditions and `RSI_BUY_LEVEL` are met.  |
+| `RSI_SELL_ENABLED`   | false          | *Values: true or false.* Setting this to true will make sure Gunbot only sells when both strategy selling conditions and `RSI_BUY_LEVEL` are met. |
+| `RSI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to allow the strategy to buy at. Additionally used as RSI level for Double Up buy orders. |
+| `RSI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to allow the strategy to sell at. Only acts as an added confirmation.  |
 | `BUY_RANGE`          | 0.6           | *Values: numerical – represent a percentage.* This sets the buy range for tssl. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. Only used in tssl strategy. |
 | `SELL_RANGE`         | 0.6           | *Values: numerical – represent a percentage.* This sets the sell range for tssl. Setting a range of 0.5% at a bought price of 0.1 would set a range between 0.0995 and 0.1005. Only used in tssl strategy. |
 | `BOUGHT_PRICE`       | 0.6           | *Values: numerical – represent a price.* Only to be used as override for pairs, use this to manually enter the last (or average) bought price when Gunbot can no longer retrieve it from the exchange |
 | `TRADES_TIMEOUT`     | 600           | *Values: numerical – represent time in seconds.* This sets a timeout preventing any trades to be placed for a pair after the last order, after starting the bot or after applying config changes. Use this to prevent double buys or fast consecutive buy orders when averaging down. Affects buy and sell orders. When the timeout is active you will see `Waiting to Trade - Safety Switch is on` in the logs. |
 | `OKKIES_MODE`        | true          | *Values: true or false.* Setting this to true disables buy orders when there is too much price and volume pressure on BTC. Configurable with `BTC_MONEY_FLOW`. Only use this if BTC pumps have a significant effect on your trading pair. |
 | `BTC_MONEY_FLOW`     | 35            | *Values: numerical, ranging between 0 and 100.* Sets the value on the Money Flow Index (MFI) you want `OKKIES_MODE` to disable buy orders. As soon as MFI hits the set value or drops below it, `OKKIES_MODE` will be enabled. |
+
+
+
+## Double Up (part of strategy section) 
+
+These settings are used for averaging down with Double Up. They are part of the strategy section, but do not apply to the normal buying and selling part of the strategy.
+
+
+| Parameter       | Default value | Description                              |
+| --------------- | ------------- | ---------------------------------------- |
+| `DOUBLE_UP`     | false         | *Values: true or false.* When set to true, DOUBLE_UP will try to get rid of bags by averaging down. Works on all strategies. Averaging down can use up a lot of balance, make sure you have enough of your base currency available. Gunbot will start averaging down a bag according to your setting for `DU_METHOD`. |
+| `DU_METHOD`     | HIGHBB        | *Values: HIGHBB or RSI*. This sets the trigger for placing buy orders with Double Up. When set to **HIGH_BB** Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in `HIGH_BB`), and will then buy again when the upper Bollinger Band drops below the average buy price and the price is below last buy price, as set in `DU_BUYDOWN`. When set to **RSI** buy orders will only be placed when the set `RSI_BUY_LEVEL` is reached and the price is below last buy price, as set in `DU_BUYDOWN`. |
+| `DOUBLE_UP_CAP` | 1             | *Values: numerical - represents a ratio.* This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC. |
+| `DU_CAP_COUNT`  | 1             | *Values: numerical - represents a number.* Limits the amount of times a Double Up order can be placed for a pair. The default setting of 1 would limit Double Up to only 1 buy before it waits to sell. When you set this higher, the bot will invest more and will get a lower average bought price to get rid of your bags faster. |
+| `DU_BUYDOWN`    | 2             | *Values: numerical, ranging between 0 and 100 - represents a percentage.* The minimum price drop compared to last bought price that needs to occur for Double Up buys to be placed. |

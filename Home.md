@@ -1,8 +1,12 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot XT Edition (v6.0.2) - Includes BTC pump protection and order recalculation.**
+> **Latest stable version: Gunbot XT Edition (v7.0.1) - **
 >
-> This wiki is written for the latest stable release.
+> **-- Includes Binance support, the new Emotionless strategy and much more!**
+>
+> This wiki is written for the latest stable release. 
+>
+> [[Changes in v7.0.1|New in 701]]
 
 
 

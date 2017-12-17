@@ -8,7 +8,7 @@ There are several things you can do to prevent this from happening, or to deal w
 
 ## Wait it out
 
-Not the most appealing option, but a common way to deal with bags is to just wait it out for the market to reach a profitable price level again. This of course won't always work, but it often does.  Try to always keep enough primary currency balance, to be able to keep on trading while you wait for one or more bags to recover.
+Not the most appealing option, but a common way to deal with bags is to just wait it out for the market to reach a profitable price level again. This of course won't always work, but it often does.  Try to always keep enough base currency balance, to be able to keep on trading while you wait for one or more bags to recover.
 
 Keep in mind that it is not possible to retrieve old bought prices from the exchange API. At some point, usually after 30 days, you have to provide `BOUGHT_PRICE` manually as an override for your pair. On Poloniex Gunbot is able to retrieve older bought prices than 30 days.
 

@@ -7,7 +7,7 @@
   - [[Resellers|Resellers]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new?|New in 602]]
+  - [[What's new?|New in 701]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
@@ -25,11 +25,13 @@
   - [[Supported exchanges|Supported exchanges]] ​
 * **Trading strategies**
   - [[About Gunbot strategies|About Gunbot strategies]]
+
   - [[Bollinger Bands|Bollinger Bands]]
-  - [[StepGain|StepGain]]
+  - [[Emotionless|Emotionless]] 
   - [[Gain|Gain]]
+  - [[Ichimoku|Ichimoku]] 
   - [[PingPong|PingPong]]
-  - [[BB-RSI|BB-RSI]]
+  - [[StepGain|StepGain]]
   - [[Trailing stop - stop limit|TSSL]]
 * **Add-ons**
   - [[TradingView|TradingView]]

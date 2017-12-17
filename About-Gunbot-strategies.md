@@ -1,17 +1,18 @@
 # Using and combining Gunbot strategies
 
-Gunbot has six different main strategies that can be used to trade: these can be freely combined, where one strategy is being used for buying, and another for selling.  In total, you can use up to 36 different strategies.
+Gunbot has 5 different main strategies that can be used to trade: these can be freely combined, where one strategy is being used for buying, and another for selling. Additionally, you can choose for the Emotionless or Ichimoku strategies - these cannot be combined with others.
 
 
 
-| Strategy   | Description (short)                      |
-| ---------- | ---------------------------------------- |
-| `gain`     | Buy at a percentage below EMA, sell when your set gain is reached. |
-| `stepgain` | Like gain, but after hitting initial buy or sell level, a trend watcher will check if prices will further decrease or increase - making sure to only buy or sell when the trend reverses . |
-| `bb`       | Buy and sell at configurable points between the lower and upper Bollinger Bands. |
-| `bbrsi`    | Combine Bollinger Bands with the Relative Strength Index, to only buy or sell when pairs are oversold or overbought. |
-| `pp`       | Set a fixed buy and sell price, perfect for coins that stay withing a predictable price range. |
-| `tssl`     | Trailing Stop / Stop Limit: a moving range for buying and selling, trailing optimal buy and sell levels. |
+| Strategy      | Description (short)                      |
+| ------------- | ---------------------------------------- |
+| `gain`        | Buy at a percentage below EMA, sell when your set gain is reached. |
+| `stepgain`    | Like gain, but after hitting initial buy or sell level, a trend watcher will check if prices will further decrease or increase - making sure to only buy or sell when the trend reverses . |
+| `bb`          | Buy and sell at configurable points between the lower and upper Bollinger Bands. |
+| `pp`          | Set a fixed buy and sell price, perfect for coins that stay withing a predictable price range. |
+| `tssl`        | Trailing Stop / Stop Limit: a moving range for buying and selling, trailing optimal buy and sell levels. |
+| `emotionless` | "Just works" strategy. No configurable strategy parameters. Perfect for novice traders. |
+| `ichimoku`    | Trading algorithm based on the Ichimoku cloud indicator. |
 
 
 
@@ -39,13 +40,10 @@ The following combinations can be used, each has its own section in the config f
 | `pp`            | Pingpong                   | Pingpong                   |
 | `stepgain`      | Stepgain                   | Stepgain                   |
 | `tssl`          | Trailing stop / stop limit | Trailing stop / stop limit |
-| `bbrsi`         | Bollinger Bands + RSI      | Bollinger Bands + RSI      |
+| `emotionless`   | Emotionless                | Emotionless                |
+| `ichimoku`      | Ichimoku                   | Ichimoku                   |
 | `tsslbb`        | Trailing stop / stop limit | Bollinger Bands            |
-| `gainbbrsi`     | Gain                       | Bollinger Bands + RSI      |
-| `bbrsigain`     | Bollinger Bands + RSI      | Gain                       |
-| `ppbbrsi`       | Pingpong                   | Bollinger Bands + RSI      |
 | `tsslpp`        | Trailing stop / stop limit | Pingpong                   |
-| `bbrsipp`       | Bollinger Bands + RSI      | Pingpong                   |
 | `tsslstepgain`  | Trailing stop / stop limit | Stepgain                   |
 | `tsslgain`      | Trailing stop / stop limit | Gain                       |
 | `bbrsitssl`     | Bollinger Bands + RSI      | Trailing stop / stop limit |
@@ -53,11 +51,6 @@ The following combinations can be used, each has its own section in the config f
 | `stepgaintssl`  | Stepgain                   | Trailing stop / stop limit |
 | `gaintssl`      | Gain                       | Trailing stop / stop limit |
 | `bbtssl`        | Bollinger Bands            | Trailing stop / stop limit |
-| `stepgainbbrsi` | Stepgain                   | Bollinger Bands + RSI      |
-| `bbbbrsi`       | Bollinger Bands            | Bollinger Bands + RSI      |
-| `tsslbbrsi`     | Trailing stop / stop limit | Bollinger Bands + RSI      |
-| `bbrsibb`       | Bollinger Bands + RSI      | Bollinger Bands            |
-| `bbrsistepgain` | Bollinger Bands + RSI      | Stepgain                   |
 | `bbgain`        | Bollinger Bands            | Gain                       |
 | `gainbb`        | Gain                       | Bollinger Bands            |
 | `bbstepgain`    | Bollinger Bands            | Stepgain                   |

@@ -12,12 +12,16 @@ The new UI introduces a new way of handling strategies and pairs: you can now sa
 
    ​
 
-2. **Add your exchange API key & secret.** You only need to do this once. This is essential for Gunbot to be able to trade.
+2. **Add your exchange API key & secret.** You only need to do this once. This is essential for Gunbot to be able to trade. 
 
-
-![ui-api-keys](https://user-images.githubusercontent.com/2372008/32149961-61313436-bd0c-11e7-99e8-cf6d5fb28f5f.png) 
+   The first key you enter for an exchange is your master key, you don't need to add a second key if you want to trade using the master key. See [[Configuring Gunbot|Configuring Gunbot#Pairs]] for more information about key management.
 
    ​
+
+
+![masterkey](https://user-images.githubusercontent.com/2372008/34016571-b5eb853c-e122-11e7-87e5-bb13e0becb4f.png) 
+
+   
 
 3. **Configure your trading strategies**. Edit all your strategy settings on a single page.
 
@@ -29,8 +33,9 @@ The new UI introduces a new way of handling strategies and pairs: you can now sa
 4. **Create a setup and save it.** This is where you select your trading pairs and set strategies.
 
 
-![ui-setup](https://user-images.githubusercontent.com/2372008/32149954-5f302156-bd0c-11e7-84a2-8011305c6f04.png) 
-   
+![setup701](https://user-images.githubusercontent.com/2372008/34016572-b60de050-e122-11e7-9cab-8e274d871f35.png) 
+
+
 
 **Adding overrides** If you want to override settings for a single pair, do this on the edit setup page too.
 
