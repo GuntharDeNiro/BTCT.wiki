@@ -114,8 +114,8 @@ The following options exist for each Exchange. Only fill in those that you actua
 | ------------ | ------------------- | ---------------------------------------- |
 | masterkey    | YOURMASTERAPIKEY    | The exchange key used for your Gunbot purchase (or the last key support swapped). Not necessarily used for trading, key needs to exist at the exchange. |
 | mastersecret | YOURMASTERSECRETKEY | The secret belonging to the key used for your Gunbot purchase (or the last key support swapped) |
-| key          | YOURAPIKEY          | The exchange API key you want to use for trading with Gunbot. Needs to be on the same exchange account as the masterkey. You can also enter the masterkey here again to trade with this key. |
-| secret       | YOURSECRETKEY       | Change this value to the secret belonging to your API key |
+| key          | YOURAPIKEY          | The exchange API key you want to use for trading with Gunbot. Needs to be on the same exchange account as the masterkey. You can also enter the master key here again to trade with this key. |
+| secret       | YOURSECRETKEY       | Change this value to the secret belonging to your API key that you want to use for trading.  |
 
 
 
