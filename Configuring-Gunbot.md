@@ -117,7 +117,9 @@ The following options exist for each Exchange. Only fill in those that you actua
 | key          | YOURAPIKEY          | The exchange API key you want to use for trading with Gunbot. Needs to be on the same exchange account as the masterkey. You can also enter the masterkey here again to trade with this key. |
 | secret       | YOURSECRETKEY       | Change this value to the secret belonging to your API key |
 
-> #### YOU ARE RESPONSIBLE FOR YOUR OWN KEYS. DO NOT LOSE YOUR MASTER KEY AND MASTER SECRET. EVER.
+
+
+> ### YOU ARE RESPONSIBLE FOR YOUR OWN KEYS. DO NOT LOSE YOUR MASTER KEY AND MASTER SECRET. EVER.
 >
 > Make absolutely sure you safely keep a copy of your master key and secret. Never deactivate two factor authentication at your exchange when not strictly needed.
 
