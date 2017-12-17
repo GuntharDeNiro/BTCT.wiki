@@ -16,6 +16,14 @@ This list is regularly updated.
 *   **Languages:** Español, English, Portuguese
 *   **Other:** Various support/assistance
 *   * *
+*   **Gunthy Username:** [bengra](https://gunthy.org/forum/index.php?action=profile;u=3477)
+*   **Referral Code:** coinrebels
+*   **Telegram Username:** [@bennygrahn](https://telegram.me/bennygrahn)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/)
+*   **Languages:** English, Swedish
+*   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat
+*   * *
 *   **Gunthy Username:** [br41nbug](https://gunthy.org/forum/index.php?action=profile;u=2056)
 *   **Referral Code:** N/A
 *   **Telegram Username:** [@br41nbug](https://telegram.me/br41nbug)
