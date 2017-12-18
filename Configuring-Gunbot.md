@@ -129,7 +129,7 @@ The following options exist for each Exchange. Only fill in those that you actua
 
 ## Pairs
 
-In the pairs sections you can configure which pairs to use, on which exchange and which strategy should be used, optional overrides are possible. You need to remove any example pairs in the config.js file that you are not planning to use.
+In the pairs sections you can configure which pairs to use, on which exchange and which strategy should be used, optional overrides are possible. You need to remove any example pairs in the config.js file that you are not planning to use. Pairs need to be written in CAPS.
 
 The set market coin is the one you want to accumulate. You use the base coin to buy another asset, and sell it back for profit in the base currency. 
 
@@ -154,10 +154,15 @@ All pairs with USDT as base currency are written like:
 For a few coins on Bitfinex, the API display name is required. These are:
 
 IOTA = **IOT**
+
 DASH = **DSH**
+
 QTUM = **QTM**
+
 DATA = **DAT**
+
 QASH = **QSH**
+
 
 
 
