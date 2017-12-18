@@ -3,7 +3,7 @@
 The new UI introduces a new way of handling strategies and pairs: you can now save presets of your settings for them to run at any time (called 'setups'). Get familiar with the basic concepts.
 
 
-> **Only use the import function with 5.0.5.6 config.js files!**
+> **Only use the import function to import config.js files from the same Gunbot version!**
 
 
 
