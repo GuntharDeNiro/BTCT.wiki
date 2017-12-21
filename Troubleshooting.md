@@ -43,6 +43,14 @@ Heartbeat messages occur when Gunbot cannot retrieve data from Gunbot data serve
 - Change `PERIOD` to a supported period that's available on the charts of your exchange
 - Check for abnormalities in your config.js file (when not using the GUI). Even a missing `"` will cause errors.
 
+***
+
+#### Binance: fetchMyTrades { code: -1021, msg: 'Timestamp for this request was 1000ms ahead of the server\'s time.' } ####
+
+**Common Solution:**
+
+- Check your systems clock is correct.
+
 
 ------
 
