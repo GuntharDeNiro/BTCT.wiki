@@ -4,7 +4,7 @@
 >
 > Requisites like node.js and pm2 are bundled with Gunbot, you don't need to install these.
 >
-> [Installation video](#installation-video)
+> **[Installation video](#installation-video)**
 
 
 
