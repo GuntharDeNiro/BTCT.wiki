@@ -18,7 +18,7 @@ This list is regularly updated.
 *   * *
 *   **Gunthy Username:** [bengra](https://gunthy.org/forum/index.php?action=profile;u=3477)
 *   **Referral Code:** coinrebels
-*   **Telegram Username:** [@bennygrahn](https://telegram.me/bennygrahn)
+*   **Telegram Username:** [@coinrebels](https://telegram.me/coinrebels)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/)
 *   **Languages:** English, Swedish
