@@ -32,3 +32,8 @@ If you don't want to use Gunthy GUI, you can start running Gunbot core with:
 
 
 > Having problems? Go to [[Troubleshooting|Troubleshooting]]
+
+
+## Installation video
+![macos-installation](https://user-images.githubusercontent.com/2372008/34313103-28a55d5e-e769-11e7-9be1-5ac2872c1d1f.gif)
+[higher resolution video](https://user-images.githubusercontent.com/2372008/34313103-28a55d5e-e769-11e7-9be1-5ac2872c1d1f.gif)
