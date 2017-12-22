@@ -3,6 +3,9 @@
 > Go to download page and get Gunbot XT Edition: https://github.com/GuntharDeNiro/BTCT/releases
 >
 > Requisites like node.js and pm2 are bundled with Gunbot, you don't need to install these.
+>
+> [Installation video](#installation-video)
+
 
 
 
