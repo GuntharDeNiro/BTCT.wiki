@@ -28,4 +28,4 @@ If you don't want to use Gunthy GUI, you can start running Gunbot core by starti
 
 ## Installation video
 ![windows-installation](https://user-images.githubusercontent.com/2372008/34314841-5677bce0-e778-11e7-8ecf-fdad6caaa0dc.gif)
-**[windows-installation](https://user-images.githubusercontent.com/2372008/34314841-5677bce0-e778-11e7-8ecf-fdad6caaa0dc.gif**
+**[higher resolution video](https://user-images.githubusercontent.com/2372008/34314841-5677bce0-e778-11e7-8ecf-fdad6caaa0dc.gif)**
