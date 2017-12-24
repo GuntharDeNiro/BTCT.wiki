@@ -2,7 +2,12 @@
 
 Here's a quick overview of the most important changes introduced with Gunbot XT Edition (v7.0.2).
 
-v7.0.2 fixes reported issues with v7.0.1. **It is strongly recommended to upgrade from v7.0.1 to v7.0.2**!
+v7.0.2 fixes reported issues with v7.0.1. 
+
+**It is strongly recommended to upgrade from v7.0.1 to v7.0.2**!
+
+
+***
 
 
 
@@ -17,6 +22,9 @@ It is recommended to do a clean install in a new folder when you are migrating f
 Coming from v7.0.1 you can just overwrite the executables, there are no new configuration parameters between v7.0.1 and v7.0.2.
 
 
+
+
+***
 
 
 
