@@ -1,12 +1,12 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot XT Edition (v7.0.1) - **
+> **Latest stable version: Gunbot XT Edition (v7.0.2) - **
 >
 > **-- Includes Binance support, the new Emotionless strategy and much more!**
 >
 > This wiki is written for the latest stable release. 
 >
-> [[Changes in v7.0.1|New in 701]]
+> [[Changes in v7.0.2|New in 702]]
 
 
 
