@@ -63,6 +63,8 @@ Examples:
 
 
 
+
+
 ### **For Bittrex**
 
 BUY_BITTREX_MAINPAIR-TRADINGPAIR
@@ -79,6 +81,23 @@ Examples:
 
   ​
 
+
+### **For Bitfinex**
+
+BUY_BITFINEX_MAINPAIR_TRADINGPAIR
+
+Examples:
+
+- BUY_BITFINEX_BTC-ETH would buy ETH using BTC	
+	
+- SELL_BITFINEX_BTC-ETH would sell ETH for BTC
+
+- STOPLOSS_BITFINEX_BTC-ETH would sell ETH for BTC if stoploss is triggered.
+
+
+
+
+
 ### For Kraken:
 
 * BUY_KRAKEN_DASHEUR would buy DASH using EURO
@@ -93,5 +112,3 @@ More examples and syntax for exchanges available for Gunbot:
 * SELL_POLONIEX_USDT_BTC
 * STOPLOSS_BITTREX_BTC-PIVX 
 * STOPLOSS_POLONIEX_BTC_XLM 
-* SELL_CRYPTOPIA_ETH_BTC
-* BUY_CRYPTOPIA_LTC_BTC
