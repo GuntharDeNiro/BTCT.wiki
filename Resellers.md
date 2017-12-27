@@ -132,7 +132,7 @@ This list is regularly updated.
 *   **Referral Code:** NARKO10
 *   **Telegram Username:** [@NarKotix](https://telegram.me/NarKotix)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [gunbot.services](http://gunbot.services)
+*   **Thread/Website:** [@NarKotix](https://telegram.me/NarKotix)
 *   **Languages:** English
 *   **Other:** Support Admin/Free Support
 *   * *
