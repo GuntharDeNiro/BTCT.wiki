@@ -184,6 +184,14 @@ This list is regularly updated.
 *   **Languages:** English, German
 *   **Other:** Various support/assistance
 *   * *
+*   **Gunthy Username:** [tripozide](https://gunthy.org/forum/index.php?action=profile;u=2731)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@tripozide](https://telegram.me/tripozide)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** Danish, English
+*   **Other:** Setup Assistance, Config Support, 1 on 1 training
+*   * *
 *   **Gunthy Username:** [ViperBots](https://gunthy.org/forum/index.php?action=profile;u=3754)
 *   **Referral Code:** Viper
 *   **Telegram Username:** [@ViperBots](https://telegram.me/viperbots)
