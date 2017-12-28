@@ -30,7 +30,7 @@ This list is regularly updated.
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [tradingbot.org](http://www.tradingbot.org)
 *   **Languages:** English, Spanish
-*   **Other:** 1 Month free Gunbot hosting included on request. Alternative Payment with Altcoins available.
+*   **Other:** Alternative Payment with Altcoins available
 *   * *
 *   **Gunthy Username:** [CaptainCorporate](https://gunthy.org/forum/index.php?action=profile;u=61)
 *   **Referral Code:** CaptainCorporate
@@ -158,7 +158,7 @@ This list is regularly updated.
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [awesome-gunbot.com](https://www.awesome-gunbot.com/)
 *   **Languages:** English, German, Dutch
-*   **Other:** Wiki Admin / Lead GUI Dev / Personal support
+*   **Other:** Wiki Admin / Lead GUI Dev / Personal support / Altcoin payments
 *   * *
 *   **Gunthy Username:** [sids1jain](https://gunthy.org/forum/index.php?action=profile;u=1723)
 *   **Referral Code:** CryptoSid
