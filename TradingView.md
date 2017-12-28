@@ -2,7 +2,7 @@
 
 TradingView is the most active social network for traders and investors. TradingView allows users to create and share technical analysis and advanced trading strategies on their interactive charts. 
 
-With the Gunbot TradingView add-on you can trade on signals from Tradingview, completely managing your strategy at Tradingview. Gunbo receives trade signals by e-mail and trades accordingly.
+With the Gunbot TradingView add-on you can trade on signals from Tradingview, completely managing your strategy at Tradingview. Gunbot receives trade signals by e-mail and trades accordingly.
 
 
 
