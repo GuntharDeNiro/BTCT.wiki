@@ -8,6 +8,14 @@ In order to buy Gunbot you can contact [Gunthar](https://gunthy.org/forum/index.
 This list is regularly updated.
 
 * * *
+*   **Gunthy Username:** [3KyNoX](https://gunthy.org/forum/index.php?action=profile;u=2459)
+*   **Referral Code:** 3KyNoX
+*   **Telegram Username:** [@3KyNoX](https://telegram.me/3KyNoX)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [noxen.net](http://noxen.net)
+*   **Languages:** French, English
+*   **Other:** Gunbot Subscriptions Offers with Hosting / Various support/assistance
+* * *
 *   **Gunthy Username:** [Aitor](https://gunthy.org/forum/index.php?action=profile;u=1494)
 *   **Referral Code:** Aitor
 *   **Telegram Username:** [@AitorRuiz](https://telegram.me/AitorRuiz)
