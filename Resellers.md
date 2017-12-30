@@ -10,7 +10,7 @@ This list is regularly updated.
 * * *
 *   **Gunthy Username:** [3KyNoX](https://gunthy.org/forum/index.php?action=profile;u=2459)
 *   **Referral Code:** 3KyNoX
-*   **Telegram Username:** [@3KyNoX](https://telegram.me/3KyNoX)
+*   **Telegram Username:** [@eKyNoX](https://telegram.me/eKyNoX)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [noxen.net](http://noxen.net)
 *   **Languages:** French, English
