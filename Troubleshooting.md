@@ -97,6 +97,7 @@ This happens when Gunbot cannot be started correctly.
 
 - Verify that both the gunthy and gunthy-gui executables are allowed to be executed by your current user
 - Remove or rename `err.log` and `out.log`.
+- For Mac: make sure that you've started gunthy-gui-macos from a terminal window, and not by using the "open with: terminal" option in the context menu.
 
 ***
 
@@ -105,6 +106,7 @@ This happens when Gunbot cannot be started correctly.
 **Common solution:**
 
 - Remove or rename `err.log` 
+- For Mac: make sure that you've started gunthy-gui-macos from a terminal window, and not by using the "open with: terminal" option in the context menu.
 
 
 
