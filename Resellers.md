@@ -49,7 +49,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Other:** N/A
 *   * *
 *   **Gunthy Username:** [CineXMike](https://gunthy.org/forum/index.php?action=profile;u=4137)
-*   **Referral Code:** N/A
+*   **Referral Code:** CineXMike
 *   **Telegram Username:** [@CineXMike](https://telegram.me/CineXMike)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** N/A
