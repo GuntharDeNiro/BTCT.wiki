@@ -48,6 +48,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** English, Turkish
 *   **Other:** N/A
 *   * *
+*   **Gunthy Username:** [CineXMike](https://gunthy.org/forum/index.php?action=profile;u=4137)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@CineXMike](https://telegram.me/CineXMike)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** N/A
+*   **Languages:** English, Dutch
+*   **Other:** N/A
+*   * *
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
 *   **Referral Code:** Criptonauta_Gun
 *   **Telegram Username:** [@Criptonauta](https://telegram.me/Criptonauta)
