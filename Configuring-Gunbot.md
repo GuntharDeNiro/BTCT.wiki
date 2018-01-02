@@ -104,7 +104,9 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 In this section you insert your API key and secret for the exchanges you want to trade on. 
 You don’t need to remove the exchanges you do not want to trade on.
 
-***If you want to use a different API key for trading than the one you initially registered with us, no problem! You can just use a new key without contacting support. Do make sure you keep the initially registered key active.***
+> It is recommended to run only one exchange per Gunbot instance. Run a second instance for your second exchange, by copying your Gunbot folder and making sure that the `port` (in the ws section) is set differently for each instance. Gunthy GUI can only run once on the same computer. 
+
+If you want to use a different API key for trading than the one you initially registered with us, no problem! You can just use a new key without contacting support. Do make sure you keep the initially registered key active.
 
 The following options exist for each Exchange. Only fill in those that you actually need, and registered a Gunbot licence on. Gunbot requires all API permissions, except withdrawals.
 
