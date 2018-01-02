@@ -49,7 +49,7 @@ Heartbeat messages occur when Gunbot cannot retrieve data from Gunbot data serve
 
 **Common Solution:**
 
-- Check your systems clock is correct.
+- Check if your systems clock is correct.
 
 
 ------
