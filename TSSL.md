@@ -20,6 +20,7 @@ For buying, it works the other way around, ever looking for a better buy price. 
 
 You can optionally use RSI as confirmation for entry and exit points while trading. Making sure you only buy or sell when trailing meets your conditions and the market is either oversold or overbought.
 
+> To start trading with TSSL, you need a recent trading history for the trading pair at your exchange. Placing a single small manual buy order is enough to get started using TSSL.
 
 >[TSSL tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
