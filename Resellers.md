@@ -128,14 +128,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** English, Spanish
 *   **Other:** Various support/assistance
 *   * *
-*   **Gunthy Username:** [liviuv](https://gunthy.org/forum/index.php?action=profile;u=70)
-*   **Referral Code:** thecryptobot
-*   **Telegram Username:** [@leeview](https://telegram.me/leeview)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,656.0.html)
-*   **Languages:** English
-*   **Other:** [TheCryptoBot](https://thecryptobot.com/)
-*   * *
 *   **Gunthy Username:** [Krypto](https://gunthy.org/forum/index.php?action=profile;u=2586)
 *   **Referral Code:** KryptoGB
 *   **Telegram Username:** [@KryptoGB](https://telegram.me/KryptoGB)
@@ -143,6 +135,22 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Thread/Website:** N/A
 *   **Languages:** English
 *   **Other:** Various support/assistance
+*   * *
+*   **Gunthy Username:** [KiKu](https://gunthy.org/forum/index.php?action=profile;u=3472)
+*   **Referral Code:** kiku17
+*   **Telegram Username:** [@KiKu17](https://telegram.me/KiKu17)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** Coming soon
+*   **Languages:** English, Hindi, Gujarati, Marathi, Punjabi
+*   **Other:** Various support/assistance
+*   * *
+*   **Gunthy Username:** [liviuv](https://gunthy.org/forum/index.php?action=profile;u=70)
+*   **Referral Code:** thecryptobot
+*   **Telegram Username:** [@leeview](https://telegram.me/leeview)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Thread](https://gunthy.org/forum/index.php/topic,656.0.html)
+*   **Languages:** English
+*   **Other:** [TheCryptoBot](https://thecryptobot.com/)
 *   * *
 *   **Gunthy Username:** [NarKotix](https://gunthy.org/forum/index.php?action=profile;u=1068)
 *   **Referral Code:** NARKO10
