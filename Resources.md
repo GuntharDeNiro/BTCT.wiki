@@ -62,6 +62,8 @@
 
 [Culture's How to make Gunbot v5 BB precisely match your charts on TradingView or wherever](https://gunthy.org/forum/index.php/topic,1417.msg6945.html#msg6945)
 
+[Run multiple instances of Gunbot and change ports](https://gunbot.shop/run-multiple-instances-of-gunbot-and-change-ports/) Guide to running multiple instances on windows
+
 
 
 ## Tips and advice
