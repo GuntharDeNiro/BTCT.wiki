@@ -55,6 +55,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/)
 *   **Languages:** English, Swedish
 *   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat
+* * *
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
 *   **Referral Code:** Criptonauta_Gun
 *   **Telegram Username:** [@Criptonauta](https://telegram.me/Criptonauta)
