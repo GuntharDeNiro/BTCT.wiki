@@ -216,6 +216,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** Danish, English
 *   **Other:** Setup Assistance, Config Support, 1 on 1 training
 *   * *
+*   **Gunthy Username:** [venan](https://gunthy.org/forum/index.php?action=profile;u=4531)
+*   **Referral Code:** venan
+*   **Telegram Username:** [@Cryptoplanet_venan](https://telegram.me/Cryptoplanet_venan)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [cryptoplanet.pro/gunbot](https:/cryptoplanet.pro/gunbot/)
+*   **Languages:** Bulgarian, English, Greek, Russian
+*   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat
+*   * *
 *   **Gunthy Username:** [ViperBots](https://gunthy.org/forum/index.php?action=profile;u=3754)
 *   **Referral Code:** Viper
 *   **Telegram Username:** [@ViperBots](https://telegram.me/viperbots)
