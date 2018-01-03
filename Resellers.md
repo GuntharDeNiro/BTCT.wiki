@@ -8,14 +8,6 @@ In order to buy Gunbot you can contact [Gunthar](https://gunthy.org/forum/index.
 This list is regularly updated. Do not trust any reseller who is not on this list!
 
 * * *
-*   **Gunthy Username:** [1coinrebels](https://gunthy.org/forum/index.php?action=profile;u=4495)
-*   **Referral Code:** coinrebels
-*   **Telegram Username:** [@coinrebels](https://telegram.me/coinrebels)
-*   **Direct Purchase:** Yes
-*   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/)
-*   **Languages:** English, Swedish
-*   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat
-* * *
 *   **Gunthy Username:** [3KyNoX](https://gunthy.org/forum/index.php?action=profile;u=2459)
 *   **Referral Code:** 3KyNoX
 *   **Telegram Username:** [@eKyNoX](https://telegram.me/eKyNoX)
@@ -55,7 +47,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Thread/Website:** N/A
 *   **Languages:** English, Dutch
 *   **Other:** N/A
-*   * *
+* * *
+*   **Gunthy Username:** [coinrebels](https://gunthy.org/forum/index.php?action=profile;u=4535)
+*   **Referral Code:** coinrebels
+*   **Telegram Username:** [@coinrebels](https://telegram.me/coinrebels)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/)
+*   **Languages:** English, Swedish
+*   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
 *   **Referral Code:** Criptonauta_Gun
 *   **Telegram Username:** [@Criptonauta](https://telegram.me/Criptonauta)
