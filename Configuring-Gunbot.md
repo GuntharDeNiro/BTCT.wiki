@@ -46,7 +46,7 @@ It is recommended to use the default values unless you know what you are doing.
 
 | Parameter                | Default value | Description                              |
 | ------------------------ | ------------- | ---------------------------------------- |
-| `debug`                  | false         | Used to show debug messages in the bot, when set to true. This prevents buy orders from being placed, only use this if you really need to debug something.  |
+| `debug`                  | false         | Used to show debug messages in the bot, when set to true. Only use this if you really need to debug something.  |
 | `BOT_DELAY`              | 1             | *Values: numerical – represents a multiplier value used in the formula to delay the bot.* Bot will delay processing a new pair for a random amount of milliseconds. Useful for when Poloniex complains about sending to many requests. Formula: random value between 200 an 400 ms * BOT_DELAY |
 | `BOT_CCLEAN`             | 999           | *Values: numerical – represents time in hours.* This parameter forces the Gunbot cache to be cleaned by restarting the bot every x hours. This setting does not trigger `TRADES_TIMEOUT`. Only set this to a low value when your bot actually has problems not trading after a longer period of use. |
 | `CANCEL_ORDERS_ENABLED`  | true          | *Values: true or false.* When set to true, the bot will remove unfulfilled orders when the price has moved away from the buy or sell price for unfulfilled orders. Set this to false if you trade manually on pairs you also run with Gunbot. |
