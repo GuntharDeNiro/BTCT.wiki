@@ -8,7 +8,7 @@ In order to buy Gunbot you can contact [Gunthar](https://gunthy.org/forum/index.
 This list is regularly updated. Do not trust any reseller who is not on this list!
 
 * * *
-*   **Gunthy Username:** [coinrebels](https://gunthy.org/forum/index.php?action=profile;u=4495)
+*   **Gunthy Username:** [1coinrebels](https://gunthy.org/forum/index.php?action=profile;u=4495)
 *   **Referral Code:** coinrebels
 *   **Telegram Username:** [@coinrebels](https://telegram.me/coinrebels)
 *   **Direct Purchase:** Yes
