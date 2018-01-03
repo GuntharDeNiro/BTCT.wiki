@@ -16,6 +16,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** French, English
 *   **Other:** Gunbot Subscriptions Offers with Hosting / Various support/assistance
 * * *
+*   **Gunthy Username:** [alexchu](https://gunthy.org/forum/index.php?action=profile;u=3543)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@chutuannam](https://telegram.me/chutuannam)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [Telegram group](https://t.me/joinchat/GAC1wVJDFl16hjB2g5ttsw)
+*   **Languages:** English, Vietnamese
+*   **Other:** N/A
+* * *
 *   **Gunthy Username:** [Aitor](https://gunthy.org/forum/index.php?action=profile;u=1494)
 *   **Referral Code:** Aitor
 *   **Telegram Username:** [@AitorRuiz](https://telegram.me/AitorRuiz)
