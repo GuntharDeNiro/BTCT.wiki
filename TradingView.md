@@ -49,16 +49,16 @@ You need the IMAP settings to configure Gunbot to listen to TradingView signals,
 
 ## Alert message contents
 
-The alerts messages have to be in the following format in order for Gunbot act on them.
+The alerts messages have to be in the following format in order for Gunbot act on them. Alerts follow the same standardized pair syntax that also apply for normal Gunbot usage.
 
 ### **For Poloniex**
 
-BUY_POLONIEX_MAINPAIR_TRADINGPAIR
+BUY_POLONIEX_BASEPAIR_TRADINGPAIR
 
 Examples:
 
-- BUY_POLONIEX_BTC_ETH would buy ETH using BTC		
-- SELL_POLONIEX_USDT_BTC would sell BTC for USDT
+- BUY_POLONIEX_BTC-ETH would buy ETH using BTC		
+- SELL_POLONIEX_USDT-BTC would sell BTC for USDT
 - STOPLOSS_BITTREX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered.
 
 
@@ -89,26 +89,36 @@ BUY_BITFINEX_MAINPAIR_TRADINGPAIR
 Examples:
 
 - BUY_BITFINEX_BTC-ETH would buy ETH using BTC	
-	
 - SELL_BITFINEX_BTC-ETH would sell ETH for BTC
-
 - STOPLOSS_BITFINEX_BTC-ETH would sell ETH for BTC if stoploss is triggered.
 
+
+
+
+### **For Binance**
+
+BUY_BITFINEX_MAINPAIR_TRADINGPAIR
+
+Examples:
+
+- BUY_BINANCE_BTC-ETH would buy ETH using BTC	
+- SELL_BINANCE_BTC-ETH would sell ETH for BTC
+- STOPLOSS_BINANCE_BTC-ETH would sell ETH for BTC if stoploss is triggered.
 
 
 
 
 ### For Kraken:
 
-* BUY_KRAKEN_DASHEUR would buy DASH using EURO
-* SELL_KRAKEN_XLTCXXBT would buy LTC using BTC
+* BUY_KRAKEN_DASH-EUR would buy DASH using EURO
+* SELL_KRAKEN_BTC-LTC would buy LTC using BTC
 
 
 
 
 
 More examples and syntax for exchanges available for Gunbot:
-* BUY_POLONIEX_BTC_ETH
-* SELL_POLONIEX_USDT_BTC
+* BUY_POLONIEX_BTC-ETH
+* SELL_POLONIEX_USDT-BTC
 * STOPLOSS_BITTREX_BTC-PIVX 
-* STOPLOSS_POLONIEX_BTC_XLM 
+* STOPLOSS_POLONIEX_BTC-XLM 
