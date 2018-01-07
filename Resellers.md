@@ -72,6 +72,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** Portuguese, English, Spanish
 *   **Other:** N/A
 *   * *
+*   **Gunthy Username:** [CriptoTradingbot](https://gunthy.org/forum/index.php?action=profile;u=3183)
+*   **Referral Code:** Criptotradingbot
+*   **Telegram Username:** [@Criptotradingbotweb](https://telegram.me/Criptotradingbotweb)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [criptotradingbot.com](https://criptotradingbot.com)
+*   **Languages:** Spanish
+*   **Other:** Soporte gratis en Español
+*   * *
 *   **Gunthy Username:** [Crypto_advisor](https://gunthy.org/forum/index.php?action=profile;u=3664)
 *   **Referral Code:** CA
 *   **Telegram Username:** [@Crypto_Advisor](https://telegram.me/Crypto_Advisor)
