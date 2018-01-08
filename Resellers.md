@@ -80,6 +80,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** Spanish
 *   **Other:** Soporte gratis en Español
 *   * *
+*   **Gunthy Username:** [cryptosticks](https://gunthy.org/forum/index.php?action=profile;u=1821)
+*   **Referral Code:** cryptosticks
+*   **Telegram Username:** [cryptosticks](https://telegram.me/cryptosticks)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [GunBot-Escrow.com](https://www.GunBot-Escrow.com) / [APIswap.me](https://www.APIswap.me)
+*   **Languages:** English
+*   **Other:** Authorized Escrow / Authorized API swap
+*   * *
 *   **Gunthy Username:** [Crypto_advisor](https://gunthy.org/forum/index.php?action=profile;u=3664)
 *   **Referral Code:** CA
 *   **Telegram Username:** [@Crypto_Advisor](https://telegram.me/Crypto_Advisor)
