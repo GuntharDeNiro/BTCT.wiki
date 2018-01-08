@@ -84,7 +84,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Referral Code:** cryptosticks
 *   **Telegram Username:** [cryptosticks](https://telegram.me/cryptosticks)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [GunBot-Escrow.com](https://www.GunBot-Escrow.com) / [APIswap.me](https://www.APIswap.me)
+*   **Thread/Website:** [GunBot-Escrow.com](http://www.GunBot-Escrow.com) / [APIswap.me](http://www.APIswap.me)
 *   **Languages:** English
 *   **Other:** Authorized Escrow / Authorized API swap
 *   * *
