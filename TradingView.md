@@ -4,9 +4,31 @@ TradingView is the most active social network for traders and investors. Trading
 
 With the Gunbot TradingView add-on you can trade on signals from Tradingview, completely managing your strategy at Tradingview. Gunbot receives trade signals by e-mail and trades accordingly.
 
-
-
 > This is a paid add-on that costs 0.05 BTC.
+
+
+> **Contents:**
+>
+> 1. [Setup video](#setup-video)
+> 2. [Tradingview settings](#tradingview-settings)
+> 3. [Imap listener settings ](#imap-listener-settings)
+> 4. [Alert message contents](#alert-message-contents)
+
+
+
+### Setup video
+
+Before you start setting up your alerts, you need:
+
+- the IMAP data for the email address you receive alerts from TradingView on
+
+- a Pro subscription at tradingview.com (works with trial too)
+
+
+
+[Watch on YouTube](https://www.youtube.com/watch?v=H2EybuYxc3Y)
+
+[Script used in example: Finn's Microprofit Strategy](https://gunthy.org/forum/index.php/topic,1548.0.html)
 
 
 
