@@ -4,7 +4,7 @@ TradingView is the most active social network for traders and investors. Trading
 
 With the Gunbot TradingView add-on you can trade on alerts sent from custom strategies at Tradingview, completely managing your strategy at Tradingview. Gunbot receives trade signals by e-mail and trades accordingly.
 
-> This is a paid add-on that costs 0.05 BTC.
+> This is a paid add-on.
 
 
 > **Contents:**
