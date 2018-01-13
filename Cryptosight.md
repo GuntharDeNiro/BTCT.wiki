@@ -28,24 +28,28 @@ KEY = _insert-your-license-key-here_
 ## Step 6.
 Insert your Public and Secret API Keys in the fields below the name of your chosen exchange:
 
-\[POLONIEX\]
-\# API = INSERT YOUR PUBLIC API KEY HERE
-\# SECRET = INSERT YOU SECRET API KEY HERE
+```
+> [POLONIEX\]
+> # API = INSERT YOUR PUBLIC API KEY HERE
+> # SECRET = INSERT YOU SECRET API KEY HERE
 
-\[BITTREX\]
-\# API = INSERT YOUR PUBLIC API KEY HERE
-\# SECRET = INSERT YOU SECRET API KEY HERE
+> [BITTREX\]
+> # API = INSERT YOUR PUBLIC API KEY HERE
+> # SECRET = INSERT YOU SECRET API KEY HERE
 
-\[BINANCE\]
-\# API = INSERT YOUR PUBLIC API KEY HERE
-\# SECRET = INSERT YOU SECRET API KEY HERE
+> [BINANCE\]
+> # API = INSERT YOUR PUBLIC API KEY HERE
+> # SECRET = INSERT YOU SECRET API KEY HERE
+```
 
 ## Step 7.
 Remove the # from in-front of the API Keys of your chosen exchange:
 
+```
 \[BINANCE\]
 API = exampleexampleexample
 SECRET = exampleexampleexampleexampleexample
+```
 
 ## Step 8.
 Save the file and upload it to the __@Gunthy\_bot__ chat window.
