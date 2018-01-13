@@ -97,12 +97,12 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Other:** support/assistance + tutorial videos and community resources
 *   * *
 *   **Gunthy Username:** [cw](https://gunthy.org/forum/index.php?action=profile;u=171)
-*   **Referral Code:** N/A
+*   **Referral Code:** cryptowally
 *   **Telegram Username:** [@Cryptowally](https://telegram.me/Cryptowally)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** N/A
+*   **Thread/Website:** [Gunbot University](https://gunbotuniversity.com/)
 *   **Languages:** English
-*   **Other:** [Gunbot University](https://gunbotuniversity.com/)
+*   **Other:** Slack channel, Settings, VPS Hosting, White glove setup available, accepts BTC/LTC/DASH/BCH/Paypal, Affiliate program
 *   * *
 *   **Gunthy Username:** [Dante](https://gunthy.org/forum/index.php?action=profile;u=60)
 *   **Referral Code:** Dante2333
@@ -206,7 +206,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [awesome-gunbot.com](https://www.awesome-gunbot.com/)
 *   **Languages:** English, German, Dutch
-*   **Other:** Wiki Admin / Lead GUI Dev / Personal support / Altcoin payments
+*   **Other:** Wiki Admin / Lead GUI Dev / Premium support group / Altcoin payments
 *   * *
 *   **Gunthy Username:** [sids1jain](https://gunthy.org/forum/index.php?action=profile;u=1723)
 *   **Referral Code:** CryptoSid
