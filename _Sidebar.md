@@ -33,6 +33,7 @@
   - [[Trailing stop - stop limit|TSSL]]
 * **Add-ons**
   - [[TradingView|TradingView]]
+    [[Cryptosight|Cryptosight]]
 * **Various**  
   - [[Candlestick period|Candlestick period]]
   - [[Handling bags|Handling bags]]
