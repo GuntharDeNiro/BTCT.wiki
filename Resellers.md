@@ -60,9 +60,9 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Referral Code:** coinrebels
 *   **Telegram Username:** [@coinrebels](https://telegram.me/coinrebels)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/)
+*   **Thread/Website:** [coinrebels.com](http://www.coinrebels.com/) / [gunbot.com](http://www.gunbot.com/)
 *   **Languages:** English, Swedish
-*   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat
+*   **Other:** Premium Support, Setup Assistance, 1 on 1 training, Online chat, Payments with BTC, LTC & ETH, Affiliate program
 * * *
 *   **Gunthy Username:** [criptonauta](https://gunthy.org/forum/index.php?action=profile;u=16)
 *   **Referral Code:** Criptonauta_Gun
