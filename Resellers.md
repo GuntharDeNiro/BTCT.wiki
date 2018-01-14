@@ -26,7 +26,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 * * *
 *   **Gunthy Username:** [alexchu](https://gunthy.org/forum/index.php?action=profile;u=3543)
 *   **Referral Code:** N/A
-*   **Telegram Username:** [@chutuannam](https://telegram.me/chutuannam)
+*   **Telegram Username:** [@AlexChu85](https://telegram.me/AlexChu85)
 *   **Direct Purchase:** Yes
 *   **Thread/Website:** [Telegram group](https://t.me/joinchat/GAC1wVJDFl16hjB2g5ttsw)
 *   **Languages:** English, Vietnamese
