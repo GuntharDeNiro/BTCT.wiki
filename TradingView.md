@@ -75,7 +75,7 @@ The alerts messages have to be in the following format in order for Gunbot act o
 
 ### **For Poloniex**
 
-BUY_POLONIEX_BASEPAIR_TRADINGPAIR
+BUY_POLONIEX_BASEPAIR-TRADINGPAIR
 
 Examples:
 
@@ -119,7 +119,7 @@ Examples:
 
 ### **For Binance**
 
-BUY_BITFINEX_MAINPAIR_TRADINGPAIR
+BUY_BITFINEX_MAINPAIR-TRADINGPAIR
 
 Examples:
 
