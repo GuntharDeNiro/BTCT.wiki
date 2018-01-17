@@ -29,15 +29,15 @@ KEY = _insert-your-license-key-here_
 Insert your Public and Secret API Keys in the fields below the name of your chosen exchange:
 
 ```
-[POLONIEX\]
+[POLONIEX]
 # API = INSERT YOUR PUBLIC API KEY HERE
 # SECRET = INSERT YOU SECRET API KEY HERE
 
-[BITTREX\]
+[BITTREX]
 # API = INSERT YOUR PUBLIC API KEY HERE
 # SECRET = INSERT YOU SECRET API KEY HERE
 
-[BINANCE\]
+[BINANCE]
 # API = INSERT YOUR PUBLIC API KEY HERE
 # SECRET = INSERT YOU SECRET API KEY HERE
 ```
@@ -46,7 +46,7 @@ Insert your Public and Secret API Keys in the fields below the name of your chos
 Remove the # from in-front of the API Keys of your chosen exchange:
 
 ```
-\[BINANCE\]
+[BINANCE]
 API = exampleexampleexample
 SECRET = exampleexampleexampleexampleexample
 ```
