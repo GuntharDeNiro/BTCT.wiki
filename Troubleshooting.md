@@ -51,6 +51,14 @@ Heartbeat messages occur when Gunbot cannot retrieve data from Gunbot data serve
 
 - Check if your systems clock is correct.
 
+#### TypeError: Cannot read property 'askprice' of undefined ####
+
+***
+
+**Common Solution:**
+
+- Check if all of the pairs in your setup actually exist on your exchange, and that you've properly entered them to Gunbot.
+
 
 ------
 
