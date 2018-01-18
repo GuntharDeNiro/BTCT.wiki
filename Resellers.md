@@ -236,7 +236,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Referral Code:** N/A
 *   **Telegram Username:** [@tripozide](https://telegram.me/tripozide)
 *   **Direct Purchase:** Yes
-*   **Thread/Website:** [http://doubloontrader.com](http://doubloontrader.com/)
+*   **Thread/Website:** [doubloontrader.com](http://doubloontrader.com/)
 *   **Languages:** Danish, English
 *   **Other:** Setup Assistance, Config Support, 1 on 1 training
 *   * *
