@@ -168,7 +168,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** English, Hindi, Gujarati, Marathi, Punjabi
 *   **Other:** Various support/assistance
 *   * *
-*   **Gunthy Username:** [liviuv](https://gunthy.org/forum/index.php?action=profile;u=70)
+*   **Gunthy Username:** [leeview](https://gunthy.org/forum/index.php?action=profile;u=70)
 *   **Referral Code:** thecryptobot
 *   **Telegram Username:** [@leeview](https://telegram.me/leeview)
 *   **Direct Purchase:** Yes
