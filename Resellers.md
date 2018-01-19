@@ -152,6 +152,14 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 *   **Languages:** English, Spanish
 *   **Other:** Various support/assistance
 *   * *
+*   **Gunthy Username:** [Keade](https://gunthy.org/forum/index.php?action=profile;u=3852)
+*   **Referral Code:** N/A
+*   **Telegram Username:** [@keade](https://telegram.me/keade)
+*   **Direct Purchase:** Yes
+*   **Thread/Website:** [coinimation.com](http://www.coinimation.com/)
+*   **Languages:** English, Chinese (Cantonese and Mandarin)
+*   **Other:** Discord Community, Setup Assistance, Video Tutorials, Advanced Setup Available
+*   * *
 *   **Gunthy Username:** [Krypto](https://gunthy.org/forum/index.php?action=profile;u=2586)
 *   **Referral Code:** KryptoGB
 *   **Telegram Username:** [@KryptoGB](https://telegram.me/KryptoGB)
