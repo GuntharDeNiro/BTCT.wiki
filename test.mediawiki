@@ -1,4 +1,4 @@
-[[test#anker]]
+[[test#header]]
 
 
 
@@ -20,7 +20,7 @@ fda
 
 
 {| style="color: black; background-color: #ffffcc; width: 85%;"
-| colspan="2" | <span id="anker">some text</span>
+| colspan="2" | ===== header =====
 |-
 | style="width: 30%; background-color: white;"|
 '''This column is 30% counted from 85% of the screen width'''
