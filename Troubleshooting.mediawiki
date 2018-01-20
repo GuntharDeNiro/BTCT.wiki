@@ -82,7 +82,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 |-
 | colspan="2" |
 |-
-| colspan="2" | === Binance: error 418 ===
+| colspan="2" | === Binance: error 418 / 429 ===
 |-
 | style="width: 30%" | '''Cause'''
 | style="width: 70%" | '''Solution'''
