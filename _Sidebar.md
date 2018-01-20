@@ -12,6 +12,7 @@
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
   - [[ARM installation|ARM installation]]
+* **Troubleshooting**
   - [[Troubleshooting|Troubleshooting]]
 * **Gunthy GUI**
   - [[Using Gunthy GUI|Using Gunthy GUI]]  
