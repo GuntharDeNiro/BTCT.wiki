@@ -103,7 +103,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | 
 * Stop using the bot for a little while
 * Increase BOT_DELAY
-* If the problem persists, ask your reseller to register a new API key for Poloniex
+* If the problem persists, ask your reseller to register a new API key for Poloniex and use that key on a single device only
 |-
 | colspan="2" |
 |-
