@@ -68,7 +68,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 |-
 | colspan="2" |
 |-
-| colspan="2" | === Binance: error 400 ===
+| colspan="2" | === Binance: error 400 / 401 ===
 |-
 | style="width: 30%" | '''Cause'''
 | style="width: 70%" | '''Common solutions'''
