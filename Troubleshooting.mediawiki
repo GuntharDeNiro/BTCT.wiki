@@ -27,7 +27,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | Master key is wrong or not registered
 | 
 * Double check if your API key and secret are correct and do not start or end with a blank space
-* If the problem persists: contact [[https://t.me/exquitas|@Exquitas]], [[https://t.me/narkotix|@Narkotix]] or Gunthar
+* If the problem persists: contact @Exquitas, @Narkotix or Gunthar
 |-
 | colspan="2" |
 |-
