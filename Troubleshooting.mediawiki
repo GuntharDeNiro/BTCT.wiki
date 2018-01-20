@@ -1,0 +1,169 @@
+== Troubleshooting ==
+
+When you run Gunbot using the official GUI, the logs are saved as out.log in the Gunbot folder, error messages are saved in err.log. Always use these when evaluating your issues.
+
+For all common solutions it is strongly recommended to stop running your bot first!
+
+'''Contents:'''
+* [[Troubleshooting:Bot isuses|Bot issues]]
+* [[Troubleshooting:GUI isuses|GUI issues]]
+
+
+=== Bot issues ===
+
+
+{| class="wikitable"
+! colspan="2" | 
+|-
+
+|-
+| colspan="2" |
+|-
+| colspan="2" | === INVALID LICENSE (...) Please contact Gunthar! ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solutions'''
+|-
+| Master key is wrong or not registered
+| 
+* Double check if your API key and secret are correct and do not start or end with a blank space
+* If the problem persists: contact [[https://t.me/exquitas|@Exquitas]], [[https://t.me/narkotix|@Narkotix]] or Gunthar
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Continuous messages about loading exchanges and configs ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solution'''
+|-
+| Problem with one or your pairs
+| 
+* Check the syntax of your trading pairs. Pair syntax is case sensitive
+* Verify that the trading pair actually exists on the exchange
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Continuous heartbeat messages ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solutions'''
+|-
+| Can't retrieve indicator data
+| 
+* Make sure you run the latest stable release, including the latest config.js or GUI
+* Check your API key and secret, especially for blank spaces
+* Verify your internet connectivity
+* Change PERIOD to a supported period that's available on the charts of your exchange
+* Check for abnormalities in your config.js file (when not using the GUI). Even a missing comma can cause errors
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Binance: error 1021 ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solution'''
+|-
+| Time sync issue
+| Check if your systems clock is correct and synced, preferably with nist.time.gov
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Binance: error 400 ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solutions'''
+|-
+| Malformed  request
+| 
+* Check if your systems clock is correct and synced with nist.time.gov
+* Make sure your pairs actually exist on Binance
+* Try to remove the trading permission for your api key repeatedly at binance, then enable it back again
+* If all else fails: restart your router and/or flush your DNS cache
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Binance: error 418 ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solution'''
+|-
+| API rate limits
+| 
+* Stop using the bot for a little while
+* Increase BOT_DELAY
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Poloniex: error 422 ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solution'''
+|-
+| API rate limits
+| 
+* Stop using the bot for a little while
+* Increase BOT_DELAY
+|-
+| colspan="2" |
+|-
+| colspan="2" | === TypeError: Cannot read property askprice of undefined ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solution'''
+|-
+| Problem with one or your pairs 
+| Check if all of the pairs in your setup actually exist on your exchange, and that you've properly entered them to Gunbot
+|-
+| colspan="2" |
+|-
+| colspan="2" | === WARNING: we couldnt get a BOUGHT PRICE ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solution'''
+|-
+| Bought price unknown 
+| Add BOUGHT_PRICE as an override for your pair. Can be done over the GUI on the edit setup page, or manually in config.js when you don't use the GUI
+|}
+
+
+=== GUI issues ===
+
+{| class="wikitable"
+! colspan="2" | 
+|-
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Console screen flashes repeatedly after starting a setup. Error: read ECONNRESET ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solution'''
+|-
+| Firewall issue
+| Add rules to your local firewall to accept incoming and outgoing traffic on port 5000
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Error: bind EADDRINUSE null:5000 ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Solution'''
+|-
+| Port in use
+| Another process blocks port 5000. Force close all running gunthy processes, or reboot your computer
+|-
+| colspan="2" |
+|-
+| colspan="2" | === Setups won't start. No error message is registered ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solutions'''
+|-
+| Gunbot can't be started
+| 
+* For Mac: make sure that you've started gunthy-gui-macos from a terminal window, and not by double clicking the file
+* Verify that both the gunthy and gunthy-gui executables are allowed to be executed by your current user
+* Remove or rename err.log and out.log
+|}
+
+
