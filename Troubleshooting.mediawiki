@@ -99,10 +99,11 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | style="width: 30%" | '''Cause'''
 | style="width: 70%" | '''Solution'''
 |-
-| API rate limits
+| API rate limits or nonce
 | 
 * Stop using the bot for a little while
 * Increase BOT_DELAY
+* If the problem persists, ask your reseller to register a new API key for Poloniex
 |-
 | colspan="2" |
 |-
