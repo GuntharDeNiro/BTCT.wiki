@@ -5,8 +5,8 @@ When you run Gunbot using the official GUI, the logs are saved as out.log in the
 For all common solutions it is strongly recommended to stop running your bot first!
 
 '''Contents:'''
-* [[Troubleshooting#Bot isuses|Bot issues]]
-* [[Troubleshooting#GUI isuses|GUI issues]]
+* [[Troubleshooting#bot-issues|Bot issues]]
+* [[Troubleshooting#gui-issues|GUI issues]]
 
 
 === Bot issues ===
