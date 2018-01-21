@@ -15,8 +15,7 @@ You have three options to get a Licence of Gunbot :
 
 ## What's the cost?
 
-The normal price of Gunbot is `0.1BTC` but you can get your licence from Gunthar at `0.09BTC` or from all the resellers (which have referral code) that give you the same price. This price include only `one` trading platform. Offers can vary according some resellers.
-
+The normal price of Gunbot is `0.1BTC`. Sometimes special discounts are offered, check the resellers websites for this, or ask Gunthar about it.
 
 
 
@@ -26,9 +25,9 @@ The normal price of Gunbot is `0.1BTC` but you can get your licence from Gunthar
 
 ### For the first two options (Contact Gunthar / Resellers)
 
-Follow the process they ask you to follow. Process will involve the creation of an `API Key` from the chosen trading platform (Poloniex / Bittrex / Kraken / Cryptopia) that will be linked to your Gunbot licence.
+Follow the process they ask you to follow. Process will involve the creation of an `API Key` from the chosen trading platform (Poloniex / Bittrex / Kraken / Cryptopia/Binance/Bitfinex) that will be linked to your Gunbot licence.
 
-<kbd>Warning: </kbd> Please take care of being confirmed on the required trading platform(s); it can take some time ... or a lot longer time (eg. Poloniex). Consider registering yourself completely at first before ordering Gunbot.
+<kbd>Warning: </kbd> Please take care of being confirmed on the required trading platform(s); it can take some time ... or a lot longer time. Consider registering yourself completely at first before ordering Gunbot.
 
 
 
@@ -51,5 +50,5 @@ Please read for more details :
 
 ## What after you have your licence?
 
-- Follow the [Quickstart](https://github.com/GuntharDeNiro/BTCT/wiki/Overview) and run your bot
+- Follow the [Quickstart](https://github.com/GuntharDeNiro/BTCT/wiki/Quickstart) and run your bot
 - You will be invited to 2 telegram groups
