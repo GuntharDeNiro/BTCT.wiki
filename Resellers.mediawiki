@@ -451,7 +451,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 * '''Referral code:''' awesome-gunbot
 * '''Thread/Website:''' [https://www.awesome-gunbot.com/ awesome-gunbot.com]
 * '''Languages:''' English, German, Dutch
-* '''Other:''' Wiki admin / lead GUI dev / premium support group / altcoin payments
+* '''Other:''' Wiki admin / lead GUI dev / free premium support, support admins in UTC+12, UTC+1 and UTC-5  / altcoin payments
 |-
 | colspan="3" |
 |-
