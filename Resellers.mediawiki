@@ -434,7 +434,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 * '''Referral code:''' okkies
 * '''Thread/Website:''' N/A
 * '''Languages:''' English, Dutch
-* '''Other:''' Various support/assistance
+* '''Other:''' Free premium support / dutch support channel / VPS and teamviewer support
 |-
 | colspan="3" |
 |-
