@@ -129,6 +129,8 @@ For all common solutions it is strongly recommended to stop running your bot fir
 
 === GUI issues ===
 
+Please reboot your computer first when troubleshooting any of the problems below.
+
 {| class="wikitable"
 ! colspan="2" | 
 |-
