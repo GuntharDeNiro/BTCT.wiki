@@ -1,6 +1,6 @@
 ## Welcome to the Gunbot wiki! 
 
-> ####Latest stable version: Gunbot XT Edition v8.0.3  ####
+> **Latest stable version: Gunbot XT Edition v8.0.3**
 >
 > **Includes CEX.io support, Telegram notifications, can run multiple instances from the GUI and much more!**
 >
