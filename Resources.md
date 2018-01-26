@@ -73,9 +73,9 @@
 
 > I STRONGLY recommend that everyone have a seperate trading account that you use for testing purposes.  When you want to try different settings or a new version of Gunbot comes out, having a small seperate pool of money to test with can be invaluable before making changes to your main Gunbot accounts.  -Krypto
 
-> When figuring out how much to set your "BTC_TRADING_LIMIT" to a good rule of thumb is Base Pair Amount / (2x Number of Pairs)  This way when the bear markets come (and they will!) You won't eat up all your available base currency and will have options for bagging and/or averaging.
+> When figuring out how much to set your "TRADING_LIMIT" to a good rule of thumb is Base Pair Amount / (2x Number of Pairs)  This way when the bear markets come (and they will!) You won't eat up all your available base currency and will have options for bagging and/or averaging.
 
-> Turn Double_Up false until you know what that setting does and when/how to use it properly.
+> Turn DOUBLE_UP false until you know what that setting does and when/how to use it properly.
 
 
 
@@ -94,3 +94,6 @@
 [We Need To Talk's Youtube Channel](https://www.youtube.com/channel/UCnHWfRsg8JTlTCeJ6Gd50Tw/videos) Gunbot and other crypto videos.
 
 [dobcrypto's Youtube Channel](http://www.youtube.com/dobcryptocurrency) Gunbot and other crypto videos.
+
+[Xonline's Youtube Channel](https://www.youtube.com/user/Xonlinecompany/) Gunbot tutorial videos.
+

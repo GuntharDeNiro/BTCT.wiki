@@ -1,12 +1,12 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot XT Edition (v7.0.2) - **
+> ####Latest stable version: Gunbot XT Edition v8.0.3  ####
 >
-> **-- Includes Binance support, the new Emotionless strategy and much more!**
+> **Includes CEX.io support, Telegram notifications, can run multiple instances from the GUI and much more!**
 >
 > This wiki is written for the latest stable release. 
 >
-> [[Changes in v7.0.2|New in 702]]
+> [[Changes in v8.0.3|New in 803]]
 
 
 

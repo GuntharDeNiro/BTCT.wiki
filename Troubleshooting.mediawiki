@@ -64,7 +64,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | style="width: 70%" | '''Common solution'''
 |-
 | Time sync issue
-| Check if your systems clock is correct and synced, preferably with time.nist.gov
+| Check if your systems clock is correct and synced, preferably with time.nist.gov or another proper time server.
 |-
 | colspan="2" |
 |-
@@ -75,7 +75,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 |-
 | Malformed  request
 | 
-* Check if your systems clock is correct and synced with time.nist.gov
+* Check if your systems clock is correct and synced with time.nist.gov or another proper time server.
 * Make sure your pairs actually exist on Binance
 * Try to remove the trading permission for your api key repeatedly at binance, then enable it back again
 * If all else fails: restart your router and/or flush your DNS cache

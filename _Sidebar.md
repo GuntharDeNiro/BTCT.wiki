@@ -7,7 +7,7 @@
   - [[Resellers|Resellers]]
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in v7.0.2?|New in 702]]
+  - [[What's new in v8.0.3?|New in 803]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
