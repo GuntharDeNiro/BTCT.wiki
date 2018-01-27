@@ -67,17 +67,34 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=2056 br41nbug]
+[https://gunthy.org/forum/index.php?action=profile;u=3543 alexchu]
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/br41nbug @br41nbug]
+[https://telegram.me/AlexChu85 @AlexChu85]
 | style="width: 50%" | 
 * '''Direct purchase:''' Yes
 * '''Referral code:''' N/A
-* '''Thread/Website:''' [http://www.tradingbot.org/ tradingbot.org]
-* '''Languages:''' English, Spanish
-* '''Other:''' Free support, setup assistance, online chat, fast response and license activation. Alternative payment with altcoins available
+* '''Thread/Website:''' [https://t.me/joinchat/GAC1wVJDFl16hjB2g5ttsw Telegram group]
+* '''Languages:''' English, Vietnamese
+* '''Other:''' N/A
+|-
+| colspan="3" |
+|-
+| style="width: 25%" | '''Gunthy username'''
+<br>
+
+[https://gunthy.org/forum/index.php?action=profile;u=4580 altGear]
+| style="width: 25%" | '''Telegram username'''
+<br>
+
+[https://telegram.me/altGear @altGear]
+| style="width: 50%" | 
+* '''Direct purchase:''' Yes
+* '''Referral code:''' N/A
+* '''Thread/Website:''' N/A
+* '''Languages:''' English
+* '''Other:''' N/A
 |-
 | colspan="3" |
 |-
