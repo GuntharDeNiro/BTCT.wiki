@@ -13,11 +13,11 @@
 
    `chmod +x gunthy-macos`
 
-   `chmod +x gunthy-gui-macos`
+   `chmod +x gunthy-gui`
 
 2. Start running Gunthy GUI with the following command. Keep this terminal window open.
 
-   `./gunthy-gui-macos`
+   `./gunthy-gui`
 
 3. Open `localhost:5000`  in a browser on the same system. (modern browsers recommended, preferably Chrome or Firefox)
 
