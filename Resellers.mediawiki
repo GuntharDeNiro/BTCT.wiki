@@ -260,7 +260,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 
 [https://telegram.me/dobcrypto @dobcrypto]
 | style="width: 50%" | 
-* '''Direct purchase:''' No
+* '''Direct purchase:''' Yes
 * '''Referral code:''' dobygun
 * '''Thread/Website:''' [https://gunthy.org/forum/index.php/board,21.0.html Thread] / [http://www.youtube.com/dobcryptocurrency youtube.com/dobcryptocurrency]
 * '''Languages:''' Russian - native language, English(in some places)
