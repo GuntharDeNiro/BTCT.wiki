@@ -42,8 +42,8 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 * '''Direct purchase:''' Yes
 * '''Referral code:''' Aitor
 * '''Thread/Website:''' [https://gunbot.shop/ gunbot.shop]
-* '''Languages:''' Español, English, Portuguese
-* '''Other:''' Various support/assistance
+* '''Languages:''' Español, English, Portuguese, Vietnamese
+* '''Other:''' Premium support, installation and configuration via Teamviewer. Access to Vip zone. BTC, ETH, LTC and DASH payments accepted
 |-
 | colspan="3" |
 |-
@@ -67,20 +67,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=3543 alexchu]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/AlexChu85 @AlexChu85]
-| style="width: 50%" | 
-* '''Direct purchase:''' Yes
-* '''Referral code:''' N/A
-* '''Thread/Website:''' [https://t.me/joinchat/GAC1wVJDFl16hjB2g5ttsw Telegram group]
-* '''Languages:''' English, Vietnamese
-* '''Other:''' N/A
-|-
-| colspan="3" |
-|-
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
