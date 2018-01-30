@@ -47,6 +47,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 |-
 | colspan="3" |
 |-
+
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
@@ -64,9 +65,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 |-
 | colspan="3" |
 |-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
