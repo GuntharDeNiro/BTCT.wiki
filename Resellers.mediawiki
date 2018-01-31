@@ -594,6 +594,25 @@ N/A
 |-
 | colspan="3" |
 |-
+
+| style="width: 25%" | '''Gunthy username'''
+<br>
+
+[https://gunthy.org/forum/index.php?action=profile;u=3389 vlmm]
+| style="width: 25%" | '''Telegram username'''
+<br>
+
+[https://telegram.me/gwitte @gwitte]
+| style="width: 50%" | 
+* '''Direct purchase:''' Yes
+* '''Referral code:''' vlom
+* '''Thread/Website:''' N/A
+* '''Languages:''' German, English
+* '''Other:''' OSX, Linux, Raspberry Pi
+|-
+| colspan="3" |
+|-
+
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
