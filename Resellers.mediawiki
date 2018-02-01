@@ -384,9 +384,9 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 50%" | 
 * '''Direct purchase:''' Yes
 * '''Referral code:''' KryptoGB
-* '''Thread/Website:''' N/A
+* '''Thread/Website:''' [http://bitcoingunbot.com/ bitcoingunbot.com] / [https://gunthy.org/forum/index.php/topic,2425.0.html Thread]
 * '''Languages:''' English
-* '''Other:''' Various support/assistance
+* '''Other:''' Free support, alternative cryptocurrency payments accepted
 |-
 | colspan="3" |
 |-
