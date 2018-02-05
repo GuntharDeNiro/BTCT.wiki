@@ -518,7 +518,7 @@ N/A
 
 [https://telegram.me/Cryptoplanet_venan @Cryptoplanet_venan]
 | style="width: 50%" | 
-* '''Thread/Website:''' [https://github.com/cryptoplanet.pro/gunbot/ cryptoplanet.pro/gunbot]
+* '''Thread/Website:''' [https://www.cryptoplanet.pro/gunbot cryptoplanet.pro/gunbot]
 * '''Languages:''' Bulgarian, English, Greek, Russian
 |-
 | colspan="3" |
