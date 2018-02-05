@@ -165,7 +165,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 * '''Referral code:''' coinrebels
 * '''Thread/Website:''' [http://www.coinrebels.com/ coinrebels.com] / [http://www.gunbot.com/ gunbot.com] 
 * '''Languages:''' English
-* '''Other:''' Premium support, setup assistance, 1 on 1 training, online chat, payments with BTC, LTC & ETH, affiliate program
+* '''Other:''' Free Premium Support, setup and installation assistance via Teamviewer, free membership of Gunbot community (talk about coins, strategies and Gunbot config), 1 on 1 training, payments with BTC, LTC & ETH and affiliate program
 |-
 | colspan="3" |
 |-
