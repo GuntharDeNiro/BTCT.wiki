@@ -253,20 +253,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 |-
 | colspan="3" |
 |-
-| style="width: 25%" | '''Gunthy username'''
-<br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=1366 dragonsfire1981]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/stevemcmahon @stevemcmahon]
-| style="width: 50%" | 
-* '''Thread/Website:''' N/A
-* '''Languages:''' English
-|-
-| colspan="3" |
-|-
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
@@ -464,20 +451,7 @@ N/A
 |-
 | colspan="3" |
 |-
-| style="width: 25%" | '''Gunthy username'''
-<br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=33 soyab0007]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/@Soyab007 @Soyab007]
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://www.tradingbotpro.com/ tradingbotpro.com]
-* '''Languages:''' English, Hindi
-|-
-| colspan="3" |
-|-
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
@@ -553,20 +527,7 @@ N/A
 | colspan="3" |
 |-
 
-| style="width: 25%" | '''Gunthy username'''
-<br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=3754 ViperBots]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/viperbots @ViperBots]
-| style="width: 50%" | 
-* '''Thread/Website:''' [http://www.viperbots.com/ viperbots.com]
-* '''Languages:''' Any
-|-
-| colspan="3" |
-|-
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
