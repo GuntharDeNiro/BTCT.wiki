@@ -1,5 +1,7 @@
 # ACTIVATING YOUR CRYPTOSIGHT LICENSE
 
+>[Cryptosight support group](https://t.me/joinchat/CLw9AA44PVlST_S3iztuOw)
+
 ## Introduction:
 CryptoSight is a trade and profitability tracker built to work within Telegram. It works to show your profits, track and alert you to trades as they are made, as well as provide a platform for creating trades. This guide will walk you through the steps required to get you going.
 
