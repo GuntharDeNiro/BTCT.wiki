@@ -214,7 +214,7 @@ Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set i
 
 `"BTC-DASH": { "strategy": "bb", "override": {"DOUBLE_UP": true}}`
 
-f you want to override settings for pairs using the GUI, you can do this on the edit setup page too like shown below:
+If you want to override settings for pairs using the GUI, you can do this on the edit setup page too like shown below:
 
 ![gui-override](https://user-images.githubusercontent.com/2372008/32993701-2b77d718-cd5c-11e7-9c5a-833a0b329974.gif)
 
