@@ -46,13 +46,17 @@ To start Gunthy GUI , run the gunthy-gui executable and open the following addre
 
 [[Getting started with Gunthy UI|Using Gunthy GUI]]
 
+[[Read about how trading pairs work in Gunbot|Configuring-Gunbot#pairs]]
+
 
 
 ## Optional: manually setup the JSON configuration file
 
 If you prefer running Gunbot without GUI, you need to edit the `config.js`  file with a text editor to get started. This is the only configuration file for Gunbot, it is where you add your exchange keys, edit your bot settings & strategies and add trading pairs. 
 
+
 [[Detailed information about all configuration options|Configuring Gunbot]]
+
 
 
 
