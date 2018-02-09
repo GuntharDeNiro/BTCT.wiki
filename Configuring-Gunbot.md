@@ -37,7 +37,7 @@ It is recommended to use the default values unless you know what you are doing.
 | Parameter                | Default value | Description                              |
 | ------------------------ | ------------- | ---------------------------------------- |
 | `debug`                  | false         | Used to show debug messages in the bot, when set to true. Only use this if you really need to debug something.  |
-| `BOT_DELAY`              | 1             | *Values: numerical – represents a multiplier value used in the formula to delay the bot.* Bot will delay processing a new pair for a random amount of milliseconds. Useful for when Poloniex complains about sending to many requests. Formula: random value between 200 an 400 ms * BOT_DELAY. Recommended mimimums: Bittrex: 1, Binance: 3, Cex: 2, Bitfinex: 8   |
+| `BOT_DELAY`              | 1             | *Values: numerical – represents a multiplier value used in the formula to delay the bot.* Bot will delay processing a new pair for a random amount of milliseconds. Useful for when Poloniex complains about sending to many requests. Formula: random value between 200 an 400 ms * BOT_DELAY. Recommended mimimums: Bittrex: 1, Binance: 3, Cex: 2, Bitfinex: 8.   |
 | `BOT_CCLEAN`             | 2           | *Values: numerical – represents time in hours.* This parameter forces the Gunbot cache to be cleaned by restarting the bot every x hours. This setting does not trigger `TRADES_TIMEOUT`. Only set this to a low value when your bot actually has problems not trading after a longer period of use. |
 | `CANCEL_ORDERS_ENABLED`  | true          | *Values: true or false.* When set to true, the bot will remove unfulfilled orders when the price has moved away from the buy or sell price for unfulfilled orders. Set this to false if you trade manually on pairs you also run with Gunbot. |
 | `CANCEL_ORDERS_CYCLE_CAP`  | 1          | *Values: numerical – represents a number of cycles.* Defines the number of cycles to wait before the bot is allowed to cancel open orders.  |
@@ -108,7 +108,7 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 | `user`               | YOUR_EMAIL_HERE               | Set your own email address here. This address listens for mails from Tradingview. |
 | `password`           | YOUR_PASSWORD_HERE            | Input the password for your own email address. |
 | `host`               | imap.gmail.com                | The address of the IMAP server that the plugin needs to connect to. |
-| `port`               | 993                           | The port number for the IMAP server      |
+| `port`               | 993                           | The port number for the IMAP server.      |
 | `tls`                | true                          | Defines if TLS encryption is used for the IMAP connection. |
 | `rejectUnauthorized` | false                         |                                          |
 
@@ -150,7 +150,7 @@ The following options exist for each Exchange. Only fill in those that you actua
 | Parameter    | Default value       | Description                              |
 | ------------ | ------------------- | ---------------------------------------- |
 | masterkey    | YOURMASTERAPIKEY    | The exchange key used for your Gunbot purchase (or the last key support swapped). Used for authentication with the Gunbot license server. Not necessarily used for trading, key needs to exist at the exchange. |
-| mastersecret | YOURMASTERSECRETKEY | The secret belonging to the key used for your Gunbot purchase (or the last key support swapped) |
+| mastersecret | YOURMASTERSECRETKEY | The secret belonging to the key used for your Gunbot purchase (or the last key support swapped).  |
 | key          | YOURAPIKEY          | The exchange API key you want to use for trading with Gunbot. Needs to be on the same exchange account as the masterkey. You can also enter the master key here again to trade with this key. |
 | secret       | YOURSECRETKEY       | Change this value to the secret belonging to your API key that you want to use for trading.  |
 | clientId       | YOURCLIENTID       | Enter your CEX client ID. Only relevant for CEX.  |
