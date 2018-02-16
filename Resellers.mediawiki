@@ -433,7 +433,7 @@ N/A
 
 [https://telegram.me/PetervdR  @PetervdR ]
 | style="width: 50%" | 
-* '''Thread/Website:''' N/A
+* '''Thread/Website:''' [https://www.cryptogunbot.shop/ cryptogunbot.shop]
 * '''Languages:''' English, Dutch
 |-
 | colspan="3" |
