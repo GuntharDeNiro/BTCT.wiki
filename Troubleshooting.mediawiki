@@ -31,6 +31,19 @@ For all common solutions it is strongly recommended to stop running your bot fir
 |-
 | colspan="2" |
 |-
+| colspan="2" | === Unable to check master key ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solution'''
+|-
+| Problem with one or your pairs
+| 
+* Check if your system clock is synced with an internet time server, preferably time.nist.gov <br>[http://www.timesynctool.com/ Tool for Windows] / [https://www.howtogeek.com/tips/how-to-sync-your-linux-server-time-with-network-time-servers-ntp/ Info for Linux]
+* Make sure both a valid master key and key are present in your config
+* Make sure your pairs actually exist on Binance
+|-
+| colspan="2" |
+|-
 | colspan="2" | === Continuous messages about loading exchanges and configs ===
 |-
 | style="width: 30%" | '''Cause'''
