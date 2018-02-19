@@ -36,7 +36,7 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | style="width: 30%" | '''Cause'''
 | style="width: 70%" | '''Common solution'''
 |-
-| Problem with one or your pairs
+| Malformed request
 | 
 * Check if your system clock is synced with an internet time server, preferably time.nist.gov <br>[http://www.timesynctool.com/ Tool for Windows] / [https://www.howtogeek.com/tips/how-to-sync-your-linux-server-time-with-network-time-servers-ntp/ Info for Linux]
 * Make sure both a valid master key and key are present in your config
@@ -53,6 +53,20 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | 
 * Check the syntax of your trading pairs. Pair syntax is case sensitive
 * Verify that the trading pair actually exists on the exchange
+|-
+| colspan="2" |
+|-
+|-
+| colspan="2" | === ...Safety Switch is on... ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Explanation'''
+|-
+| Bot is not allowed to trade
+| 
+* TRADES_TIMEOUT is active due to a recent (re)start of the bot or a recent trade
+* OKKIES_MODE prevents an order because of high pressure on BTC-USD
+* WATCH_MODE is enabled
 |-
 | colspan="2" |
 |-
@@ -150,7 +164,7 @@ Please reboot your computer first when troubleshooting any of the problems below
 |-
 | colspan="2" |
 |-
-| colspan="2" | === Console screen flashes repeatedly after starting a setup. Error: read ECONNRESET ===
+| colspan="2" | === Console screen flashes repeatedly after starting a setup ===
 |-
 | style="width: 30%" | '''Cause'''
 | style="width: 70%" | '''Solution'''
@@ -167,6 +181,16 @@ Please reboot your computer first when troubleshooting any of the problems below
 |-
 | Port in use
 | Another process blocks port 5000. Force close all running gunthy processes, or reboot your computer
+|-
+| colspan="2" |
+|-
+| colspan="2" | === events.js:183 - Error: read ECONNRESET ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Explanation'''
+|-
+| GUI can't retrieve data from bot
+| The GUI temporarily can't connect to Gunbot to retrieve pair statistics. This does not affect trading.
 |-
 | colspan="2" |
 |-
