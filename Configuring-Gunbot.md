@@ -210,13 +210,13 @@ QASH = **QSH**
 
 
 
-Configuring a pair to use bb as strategy, and override the DOUBLE_UP value set in the bb strategy would look like this in config.js:
+Configuring a pair to use bb as strategy, and override the MIN_VOLUME_TO_SELL value set in the bb strategy would look like this in config.js:
 
-`"BTC-DASH": { "strategy": "bb", "override": {"DOUBLE_UP": true}}`
+`"BTC-DASH": { "strategy": "bb", "override": {"MIN_VOLUME_TO_SELL": 0.01}}`
 
 If you want to override settings for pairs using the GUI, you can do this on the edit setup page too like shown below:
 
-![gui-override](https://user-images.githubusercontent.com/2372008/32993701-2b77d718-cd5c-11e7-9c5a-833a0b329974.gif)
+![override](https://user-images.githubusercontent.com/2372008/36449655-b4fc264c-168b-11e8-8eb8-10d3f05ca7ba.gif)
 
 
 
