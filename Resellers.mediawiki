@@ -302,21 +302,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=4193 duckman]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/DuckmanG @DuckmanG]
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://gunthy.org/forum/index.php/topic,2894.0.html Thread] / [https://www.invest-richmans.com/ invest-richmans.com]
-* '''Languages:''' English
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
 [https://gunthy.org/forum/index.php?action=profile;u=1659 Exquitas]
 | style="width: 25%" | '''Telegram username'''
 <br>
@@ -546,12 +531,20 @@ N/A
 <br>
 
 [https://gunthy.org/forum/index.php?action=profile;u=4014 TheRichMan ]
+<br>
+[https://gunthy.org/forum/index.php?action=profile;u=4193 duckman ]
+<br>
+[https://gunthy.org/forum/index.php?action=profile;u=5352 Dark_Nova  ]
 | style="width: 25%" | '''Telegram username'''
 <br>
 
 [https://telegram.me/TheTimRichMan  @TheTimRichMan ]
+<br>
+[https://telegram.me/DuckmanG  @DuckmanG ]
+<br>
+[https://telegram.me/Nova_tec  @Nova_tec ]
 | style="width: 50%" | 
-* '''Thread/Website:''' [https://www.invest-richmans.com/ invest-richmans.com]
+* '''Thread/Website:''' [https://gunthy.org/forum/index.php/topic,2894.0.html Thread] / [https://www.invest-richmans.com/ invest-richmans.com] 
 * '''Languages:''' Russian, English
 |-
 | colspan="3" |
