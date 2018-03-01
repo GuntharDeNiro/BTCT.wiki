@@ -124,7 +124,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 
 [https://telegram.me/CaptainCorporate @CaptainCorporate]
 | style="width: 50%" | 
-* '''Thread/Website:''' N/A
+* '''Thread/Website:''' [https://captaingunbot.com]
 * '''Languages:''' English, Turkish
 |-
 | colspan="3" |
@@ -642,5 +642,4 @@ N/A
 | colspan="3" |
 |-
 |}
-
 
