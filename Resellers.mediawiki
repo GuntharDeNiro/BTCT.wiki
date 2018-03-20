@@ -65,7 +65,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 
 [https://telegram.me/BitcoinDatabaseNL @BitcoinDatabaseNL]
 | style="width: 50%" | 
-* '''Thread/Website:''' [https://tradingbotshop.nl/ tradingbotshop.nl]
+* '''Thread/Website:''' [https://tradingbotshop.nl/ tradingbotshop.nl] / [https://t.me/joinchat/GunbotNL Telegram group]
 * '''Languages:''' Dutch (Nederlands), English
 |-
 | colspan="3" |
