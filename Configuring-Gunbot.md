@@ -11,8 +11,6 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 
 
 > **Contents:**
->
-
 > 1. [Bot](#bot-settings)
 > 2. [Telegram](#telegram-settings-part-of-bot-section)
 > 3. [TradingView](#tradingview-settings-part-of-bot-section)
@@ -22,6 +20,7 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 > 7. [Pairs](#pairs)
 > 8. [Strategies](#strategy-settings)
 > 9. [Double Up](#double-up-part-of-strategy-section)
+> 10. [Reversal trading](#reversal-trading-part-of-strategy-section)
 
 
 
@@ -50,8 +49,8 @@ It is recommended to use the default values unless you know what you are doing.
 | `WATCH_MODE`             | false         | *Values: true or false.* When set to true, Gunbot will process the configured pairs, but will not place actual buy or sell orders. Good for testing. |
 | `withdraw_address`             | YOURBTCADDRESSHERE         |  Set a valid BTC wallet address to enable automatic withdraws each time the threshold is reached.  |
 | `withdraw_threshold`             | 0.5         |  *Values: numerical - represents an amount of BTC.*  Set the amount of BTC to be accumulated with `RESERVE_PILE_UP` before an automatic withdraw will be executed.  |
-
-
+| `MINIMUM_VOLUME_GOOD_CURRENCY`             | 200         |  *Values: numerical - represents 24h volume in base currency.*  Set the trading volume threshold for pair suggestions.  |
+| `MINIMUM_VARIATION_SUGGEST_TRADE`             | 1         |  *Values: numerical - represents an amount of BTC.*  Set the minimum 24h variance for pair suggestions. Volatility is calculated by the distance from current price to the lowest and highest prices. |
 
 
 ### Telegram settings (part of bot section)
@@ -89,9 +88,9 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 | `TV_PROTECTION`          | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
 | `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
 | `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents a price in BTC value.* The maximum amount of BTC to be accumulated for a pair. |
+| `RETRY_TV_ORDER`   | false           | *Values: true or false.*  Enable this when you have problems receiving multiple alerts. Gunbot will retry processing orders for 15 minutes until the order expires. |
 
-
-
+RETRY_TV_ORDER
 
 
 
@@ -173,7 +172,7 @@ The set base coin is the one you want to accumulate. You use the base coin to bu
 
 Gunbot normalizes pair notation, so all pairs for all exchanges follow the same logic:
 
-**BASECOIN-MARKETCOIN**
+**BASECOIN-QUOTECOIN**
 
 
 
@@ -224,7 +223,10 @@ If you want to override settings for pairs using the GUI, you can do this on the
 
 ## Strategy settings
 
-Strategies use a generic set of parameters, which are mostly the same for each strategy. Only the relevant parameters are being used to process the strategy. 
+This is an overview of all available strategy settings. Look at the individual strategy pages to see which are relevant for each strategy.
+You can change the strategy for a trading pair anytime. In case the bot previously bought an asset, it will sell it using the new strategy.
+
+See the overview of [[supported periods per exchange|Candlestick-period#supported-period-values]] for correctly setting `PERIOD`.
 
 Below you'll find details on every parameter. At the pages for strategy descriptions you can find details on how to use these exactly, and which parameters are relevant for each strategy.
 
@@ -232,17 +234,18 @@ Below you'll find details on every parameter. At the pages for strategy descript
 
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
-| `TRADING_LIMIT`      | Strategy dependent      | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
+| `TRADING_LIMIT`      | Strategy dependent      | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. A value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
 | `FUNDS_RESERVE`      | Strategy dependent         | *Values: numerical – represent an amount in primary trading currency.* Sets an amount of base currency that will not be traded with. For a BTC_x pair, funds in BTC would be reserved, for an ETH_x pair the bot will keep the amount in ETH reserved, etc. It is recommended to use the same value for all pairs you run in this base currency. |
-| `PERIOD`             | Strategy dependent         | *Values: 1 / 5 / 15 / 30 / 60* – represents candlestick size in minutes. Only use periods that are available on the charts on your exchange. |
+| `PERIOD`            | Strategy dependent         | *Values: numerical* – represents candlestick size in minutes. Only use supported values, see the overview linked above this table. |
 | `BUY_LEVEL`          | Strategy dependent       | *Values: numerical – represent a percentage.* Relevant: when gain is used as buying strategy – also acts as global protection against buying above EMA for other strategies. This setting can be used as protection against buying above EMA. The default value of 0.1% will prevent the bot from buying when the price is not at least >0.1 % under the lowest EMA. |
 | `GAIN`               | Strategy dependent        | *Values: numerical – represents a percentage.* Relevant: when gain is used as selling strategy. This sets the target for selling with Gain as selling strategy. The bot will sell when the set percentage above last buying price is reached. Also used as a security setting in other strategies, defining the minimum gain of all your trades. |
+| `TRADING_FEES` | 0.25 | *Values: numerical - represents a percentage.* This sets the amount of trading fees that needs to be considered for each trade. |
 | `EMA1`               | Strategy dependent      | *Values: numerical – represents an amount of candlesticks.* Set this to the amount of candlesticks you want to use for your long EMA calculation. The closing price for each candle is used in the EMA calculation. For example: when you set PERIOD to 5, and want to have 2h for long EMA – you need to set EMA1 to 24 (24 * 5 mins). |
 | `EMA2`               | Strategy dependent      | *Values: numerical – represents an amount of candlesticks.* Set this to the amount of candlesticks you want to use for your short EMA calculation. The closing price for each candle is used in the EMA calculation. For example: when you set PERIOD to 5, and want to have 1h for short EMA – you need to set EMA2 to 12 (12 * 5 mins). |
-| `HIGH_BB`            | Strategy dependent      | *Values: numerical – represents a percentage.* Relevant: when bb is used as selling strategy & when DOUBLE_UP is activated. This sets the target for selling with bb as selling strategy. The bot will sell when the price hits a point 45% from HIGH_BB. |
-| `LOW_BB`             | Strategy dependent     | *Values: numerical – represents a percentage.* Relevant: only when bb is used as buying strategy. This sets the target for buying with bb as buying strategy. The bot will buy when the price hits a point 45% from LOW_BB. |
+| `HIGH_BB`            | Strategy dependent      | *Values: numerical – represents a percentage.* Relevant: when bb is used as selling strategy & when DOUBLE_UP is activated. This sets the target for selling with bb as selling strategy. The bot will sell when the price hits a point x% from the upper Bollinger Band. Do not use 0. |
+| `LOW_BB`             | Strategy dependent     | *Values: numerical – represents a percentage.* Relevant: only when bb is used as buying strategy. This sets the target for buying with bb as buying strategy. The bot will buy when the price hits a point x% from the lower Bollinger Band. Do not use 0. |
 | `STDV`               | Strategy dependent       | *Values: numerical (recommended: between 1.9 and 2.1)* – represents a multiplier value used in the bollinger bands calculation. Relevant: when using bb as buying or selling strategy & when DOUBLE_UP is activated. This value defines the multiplier used for calculation of the lower and upper bollinger bands. |
-| `SMAPERIOD`          | Strategy dependent      | *Values: numerical – represents a number of candlesticks.* This parameter defines the amount of periods to be used for the simple moving average calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 20 on the exchange charts, set this value to 20. Also used for configuring the trend watcher in stepgain strategies. |
+| `SMAPERIOD`          | Strategy dependent      | *Values: numerical – represents a number of candlesticks.*  This parameter defines the amount of periods to be used for the simple moving average (SMA) calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 20 on the exchange charts, set this value to 20. SMA is only used for calculating Bollinger Bands. |
 | `BUYLVL1`            | Strategy dependent      | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as buying strategy. This sets the level 1 target for buying with stepgain as buying strategy. |
 | `BUYLVL2`            | Strategy dependent       | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as buying strategy. This sets the level 2 target for buying with stepgain as buying strategy. |
 | `BUYLVL3`            | Strategy dependent       | *Values: numerical – represents a percentage.* Relevant: only when stepgain is used as buying strategy. This sets the level 3 target for buying with stepgain as buying strategy. |
@@ -254,25 +257,37 @@ Below you'll find details on every parameter. At the pages for strategy descript
 | `PP_BUY`             | Strategy dependent    | *Values: numerical – represents a price*. Relevant: only when pp Is used as buying strategy. Set the exact price you want Gunbot buying for when using pp as buying strategy. A buy order will be placed as soon as this price point has been hit, or an even better price is available. Only use whole numbers for fiat pairs. |
 | `PP_SELL`            | Strategy dependent    | *Values: numerical – represents a price.* Relevant: only when pp Is used as selling strategy. Set the excact price you want Gunbot buying for when using pp as selling strategy. A sell order will be placed as soon as this price point has been hit, or an even better price is available. Only use whole numbers for fiat pairs. |
 | `PANIC_SELL`         | Strategy dependent      | *Values: true or false.* When set to true, all coins will be sold at market value. This can incur losses! |
-| `STOP_LIMIT`         | Strategy dependent          | *Values: numerical – represents a percentage.* Sets a stop limit to sell a coin at a calculated loss. Setting a stop limit at 60 would cause that all balance for a coin are sold when the current price is >60% lower than bought price. After a stop limit sell order has been placed, the bot will go into buying mode after `TRADES_TIMEOUT` has passed and will buy again when market conditions meet your buying strategy. |
+| `STOP_LIMIT`         | Strategy dependent          | *Values: numerical – represents a percentage.* Sets a stop limit to sell a coin at a calculated loss. Setting a stop limit at 60 would cause that all balance for a coin are sold when the current price is >60% lower than averaged bought price. After a stop limit sell order has been placed, the bot will go into buying mode after `TRADES_TIMEOUT` has passed and will buy again when market conditions meet your buying strategy. |
 | `BUY_ENABLED`        | Strategy dependent        | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. |
-| `SELL_ENABLED`        | Strategy dependent       | *Values: true or false.* Set this to false to accumulate altcoins. Use `TRADES_TIMEOUT` to prevent fast consecutive buy orders.  |
+| `SELL_ENABLED`        | Strategy dependent       | *Values: true or false.* Set this to false to prevent Gunbot from placing sell orders.  |
 | `MIN_VOLUME_TO_BUY`  | Strategy dependent       | *Values: numerical – represents the total value of a coins holdings in base currency.* Sets a threshold for buy orders. If you own less than the set amount, buy orders will still be placed. This prevents owning very small quantities (dust) blocking buy orders. Only use whole numbers for fiat pairs. |
-| `MIN_VOLUME_TO_SELL` | Strategy dependent        | *Values: numerical – represents the total value of a coins holdings in market currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. Only use whole numbers for fiat pairs. |
-| `TSSL_TARGET_ONLY`   | Strategy dependent       | *Values: true or false.* Setting this to true protects you from sell orders at loss when using tssl as strategy. When set to false, hitting the lower boundary of the range set directly after buying leads to a sell at loss. |
-| `RSI_BUY_ENABLED`   | Strategy dependent      | *Values: true or false.* Setting this to true will make sure Gunbot only buys when both strategy buying conditions and `RSI_BUY_LEVEL` are met.  |
-| `RSI_SELL_ENABLED`   | Strategy dependent        | *Values: true or false.* Setting this to true will make sure Gunbot only sells when both strategy selling conditions and `RSI_SELL_LEVEL` are met. |
-| `RSI_BUY_LEVEL`      | Strategy dependent         | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to allow the strategy to buy at. Additionally used as RSI level for Double Up buy orders. |
-| `RSI_SELL_LEVEL`     | Strategy dependent         | *Values: numerical, ranging between 0 and 100.* Set the RSI to the level you want to allow the strategy to sell at. Only acts as an added confirmation.  |
+| `MIN_VOLUME_TO_SELL` | Strategy dependent        | *Values: numerical – represents the total value of a coins holdings in base currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. |
+| `TSSL_TARGET_ONLY`   | Strategy dependent       | *Values: true or false.* Setting this to true protects you from sell orders below gain when using tssl as strategy. When set to false, hitting the lower boundary of the range set directly after buying leads to a sell at loss. |
+| `RSI_BUY_ENABLED`    | false         | *Values: true or false.* Setting this to true will make sure Gunbot only buys when both strategy buying conditions and `RSI_BUY_LEVEL` are met. |
+| `RSI_SELL_ENABLED`   | false         | *Values: true or false.* Setting this to true will make sure Gunbot only sells when both strategy selling conditions and `RSI_SELL_LEVEL` are met. |
+| `RSI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set RSI to the maximum level you want to allow the strategy to buy at. |
+| `RSI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set RSI to the minimum level you want to allow the strategy to sell at. |
+| `STOCH_ENABLED`    | false         | *Values: true or false.* Setting this to true will make sure Gunbot only trades when both strategy buying conditions and `STOCH_BUY_LEVEL`/`STOCH_SELL_LEVEL` are met. |
+| `STOCH_BUY_LEVEL`      | 20            | *Values: numerical, ranging between 0 and 100.* Set Stochastic to the maximum level you want to allow the strategy to buy at. |
+| `STOCH_SELL_LEVEL`      | 80            | *Values: numerical, ranging between 0 and 100.* Set Stochastic to the minimum level you want to allow the strategy to sell at. |
+| `STOCH_K`      | 14            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Stochastic %K. |
+| `SLOW_STOCH_K`      | 3            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Slow Stochastic %K. |
+| `STOCH_D`      | 3            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Stochastic %D. |
+| `MFI_ENABLED`   | false         | *Values: true or false.* Setting this to true will make sure Gunbot only sells when both strategy selling conditions and `MFI_BUY_LEVEL`/`MFI_SELL_LEVEL` are met. |
+| `MFI_BUY_LEVEL`      | 20            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the maximum level you want to allow the strategy to buy at. |
+| `MFI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the minimum level you want to allow the strategy to sell at. |
 | `BUY_RANGE`          | Strategy dependent       | *Values: numerical – represent a percentage.* This sets the buy range for tssl. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. Only used in tssl strategy. |
 | `SELL_RANGE`         | Strategy dependent       | *Values: numerical – represent a percentage.* This sets the sell range for tssl. Setting a range of 0.5% at a bought price of 0.1 would set a range between 0.0995 and 0.1005. Only used in tssl strategy. |
 | `BOUGHT_PRICE`       | Strategy dependent         | *Values: numerical – represent a price.* Only to be used as override for pairs, use this to manually enter the last (or average) bought price when Gunbot can no longer retrieve it from the exchange |
 | `TRADES_TIMEOUT`     | Strategy dependent       | *Values: numerical – represent time in seconds.* This sets a timeout preventing any trades to be placed for a pair after the last order, after starting the bot or after applying config changes. Use this to prevent double buys or fast consecutive buy orders when averaging down. Affects buy and sell orders. When the timeout is active you will see `Waiting to Trade - Safety Switch is on` in the logs. |
 | `OKKIES_MODE`        | Strategy dependent       | *Values: true or false.* Setting this to true disables buy orders when there is too much price and volume pressure on BTC. Configurable with `BTC_MONEY_FLOW`. Only use this if BTC pumps have a significant effect on your trading pair. |
 | `BTC_MONEY_FLOW`     | Strategy dependent         | *Values: numerical, ranging between 0 and 100.* Sets the value on the Money Flow Index (MFI) you want `OKKIES_MODE` to disable buy orders. As soon as MFI hits the set value or drops below it, `OKKIES_MODE` will be enabled. |
-| `TA_ALWAYS_ON`     | Strategy dependent         | *Values: true or false.*  When set to true, all indicators are updated each cycle. When set to false, indicators will get updated once every period. Only set this to true if you have unmetered data available.  |
-
-
+| `TRAIL_ME_BUY`     | false        | *Values: true or false.*  Use this to enable tssl-style trailing after the normal strategy buy criteria are met.  |
+| `TRAIL_ME_SELL`     | false        | *Values: true or false.*  Use this to enable tssl-style trailing after the normal strategy sell criteria are met.  |
+| `TRAIL_ME_DU`     | false         | *Values: true or false.*  Use this to enable tssl-style trailing for double up orders.  |
+| `TRAIL_ME_RT`     | false         | *Values: true or false.*  Use this to enable tssl-style trailing for RT_BUY orders.  |
+| `TRAIL_ME_BUY_RANGE`     | 0.5         | *Values: numerical – represent a percentage.* This sets the buy range for trail me. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. |
+| `TRAIL_ME_SELL_RANGE`     | 0.5        | *Values: numerical – represent a percentage.* This sets the sell range for trail me. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. |
 
 
 ## Double Up (part of strategy section) 
@@ -283,8 +298,30 @@ These settings are used for averaging down with Double Up. They are part of the 
 | Parameter       | Default value | Description                              |
 | --------------- | ------------- | ---------------------------------------- |
 | `DOUBLE_UP`     | Strategy dependent         | *Values: true or false.* When set to true, DOUBLE_UP will try to get rid of bags by averaging down. Works on all strategies. Averaging down can use up a lot of balance, make sure you have enough of your base currency available. Gunbot will start averaging down a bag according to your setting for `DU_METHOD`. |
-| `DU_METHOD`     | Strategy dependent        | *Values: HIGHBB or RSI*. This sets the trigger for placing buy orders with Double Up. When set to **HIGH_BB** Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in `HIGH_BB`), and will then buy again when the upper Bollinger Band drops below the average buy price and the price is below last buy price, as set in `DU_BUYDOWN`. When set to **RSI** buy orders will only be placed when the set `RSI_BUY_LEVEL` is reached and the price is below last buy price, as set in `DU_BUYDOWN`. |
+| `DU_METHOD`     | Strategy dependent        | *Values: HIGHBB or RSI*. This sets the trigger for placing buy orders with Double Up. When set to **HIGHBB** Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in `HIGH_BB`), and will then buy again when the upper Bollinger Band drops below the average buy price and the price is below last buy price, as set in `DU_BUYDOWN`. When set to **RSI** buy orders will only be placed when the set `RSI_BUY_LEVEL` is reached and the price is below last buy price, as set in `DU_BUYDOWN`. |
 | `DOUBLE_UP_CAP` | Strategy dependent             | *Values: numerical - represents a ratio.* This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC. |
 | `DU_CAP_COUNT`  | Strategy dependent             | *Values: numerical - represents a number.* Limits the amount of times a Double Up order can be placed for a pair. The default setting of 1 would limit Double Up to only 1 buy before it waits to sell. When you set this higher, the bot will invest more and will get a lower average bought price to get rid of your bags faster. |
 | `DU_BUYDOWN`    | Strategy dependent             | *Values: numerical, ranging between 0 and 100 - represents a percentage.* The minimum price drop compared to last bought price that needs to occur for Double Up buys to be placed. |
 | `RSI_DU_BUY `     | Strategy dependent         | *Values: numerical, ranging between 0 and 100.* Use this to specify the RSI level for buying when `DU_METHOD` is set to RSI.  |
+
+
+
+
+## Reversal trading (part of strategy section) 
+
+These settings are used for reversal trading. They are part of the strategy section, but do not apply to the normal buying and selling part of the strategy.
+
+Reversal trading uses the capital already invested in a bag to accumulate more of the quote currency while prices drop.
+
+> [[Reversal trading|Reversal trading]]
+
+
+| Parameter       | Default value | Description                              |
+| --------------- | ------------- | ---------------------------------------- |
+| `RT_ENABLED`     | false         | *Values: true or false.* When set to true and prices drop, reversal trading will try to use the assets originally invested in your bag to accumulate a bigger bag, which can be sold for profit earlier than the original bag. When double up is enabled, RT will start when `DU_CAP_COUNT` is reached. |
+| `RT_SELL_BUYDOWN` | 1      | *Values: numerical - represents a percentage.* Defines the percentage drop after initial buy or RT_BUY to trigger RT_SELL. Make sure to set this higher then the spread between bid and ask to prevent unwanted buybacks. |
+| `RT_BUY_BUYDOWN` | 2            | *Values: numerical - represents a percentage.* This defines the percentage the price has to drop after RT_SELL to trigger RT_BUY. |
+| `AIRDROP` | false             | *Values: true or false.* Set this to true to enable airdrop and automatically cash out accumulated quote currency during reversal trading. The initial bag size will be kept, surplus bigger than `MIN_VOLUME_TO_SELL` will be airdropped. |
+| `RT_MAXBAG_PROTECTION` | 10            | *Values: numerical - represents a percentage.* Sets the maximum difference between the average bought price and current price for starting RT. When the difference is bigger, RT won't start. This is used as a protection against starting reversal trading on bags that already dropped too much for the process to work effectively. |
+| `IGNORE_TRADES_BEFORE` | 0             | *Values: unix timestamp in milliseconds (in GMT)* Optional parameter to force reversal trading to ignore trades before a set time. Use https://currentmillis.com/ to convert human readable time in GMT to unix timestamps, make sure to use the timestamp in milliseconds. |
+

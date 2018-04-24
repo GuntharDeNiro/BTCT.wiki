@@ -66,6 +66,8 @@ Read up on the different strategies you can use to automatically trade with Gunb
 
 You can use the provided presets for strategies, or decide to customize every aspect of the strategies.
 
+You can change the strategy for a trading pair anytime. In case the bot previously bought an asset, it will sell it using the new strategy.
+
 [[Detailed information about Gunbot strategies|About Gunbot strategies]]
 
 

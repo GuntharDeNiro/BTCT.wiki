@@ -6,6 +6,12 @@ There are several things you can do to prevent this from happening, or to deal w
 
 
 
+## Reversal trading
+
+With reversal trading Gunbot automatically accumulates quote currency while prices drop. It does this by first selling your assets at a lower price, then buying back more units when prices dropped further. This enables you to sell the bag profitably at a lower price than you initially bought it for.
+
+
+
 ## Wait it out
 
 Not the most appealing option, but a common way to deal with bags is to just wait it out for the market to reach a profitable price level again. This of course won't always work, but it often does.  Try to always keep enough base currency balance, to be able to keep on trading while you wait for one or more bags to recover.

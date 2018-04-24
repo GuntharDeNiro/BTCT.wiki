@@ -7,6 +7,7 @@ Gunbot currently supports trading at the following exchanges:
 - Bitfinex
 - CEX
 - Cryptopia
+- GDAX
 - Kraken
 - Poloniex
 

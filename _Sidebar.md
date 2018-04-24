@@ -4,25 +4,21 @@
 
 * **How to get Gunbot**
   - [[Purchasing Gunbot|Purchasing Gunbot]]
-  - [[Resellers|Resellers]]
+  - [[Resellers|https://github.com/GuntharDeNiro/BTCT/wiki/Resellers]]
+* **Exchanges**  
+  - [[Supported exchanges|Supported exchanges]] ​
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in v8.0.3?|New in 803]]
+  - [[What's new in v9.4.3?|New in 943]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
   - [[ARM installation|ARM installation]]
-* **Troubleshooting**
-  - [[Troubleshooting|Troubleshooting]]
-* **Gunthy GUI**
-  - [[Using Gunthy GUI|Using Gunthy GUI]]  
-  - [[Example of using setups|Example of using setups]]  
 * **Configuration**
+  - [[Using Gunthy GUI|Using Gunthy GUI]] 
   - [[Configuring Gunbot|Configuring Gunbot]] 
-  - [[Configuring older versions|Configuring older versions]]
+  - [[Example of using setups|Example of using setups]]  
   - [[Advanced usage|Advanced usage]]
-* **Exchanges**  
-  - [[Supported exchanges|Supported exchanges]] ​
 * **Trading strategies**
   - [[About Gunbot strategies|About Gunbot strategies]]
   - [[Bollinger Bands|Bollinger Bands]]
@@ -32,12 +28,16 @@
   - [[PingPong|PingPong]]
   - [[StepGain|StepGain]]
   - [[Trailing stop - stop limit|TSSL]]
+  - [[Custom strategies (beta)|custom-strategies]]
+* **Various**  
+  - [[Candlestick period|Candlestick period]]
+  - [[Reversal trading|Reversal trading]]
+  - [[Handling bags|Handling bags]]
 * **Add-ons**
   - [[TradingView|TradingView]]
   - [[Cryptosight|Cryptosight]]
-* **Various**  
-  - [[Candlestick period|Candlestick period]]
-  - [[Handling bags|Handling bags]]
+* **Troubleshooting**
+  - [[Troubleshooting|Troubleshooting]]
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 

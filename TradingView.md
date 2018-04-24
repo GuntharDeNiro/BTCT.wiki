@@ -38,16 +38,21 @@ To run Gunbot with the TradingView add-on, the following are the only relevant s
 
 
 
+Orders placed by the TradingView add-on are placed as market orders.
+
+
+
 | Parameter                | Default Value | Description                              |
 | ------------------------ | ------------- | ---------------------------------------- |
 | `TV_GAIN`                | 0.6           | *Values: numerical – represent a percentage.* Set a minimum gain in % that trades initiated by Tradingview must comply to. When sell orders are being placed by Tradingview that would have a lower gain than this value, Gunbot will not place the order. Use this to prevent selling at loss. |
-| `TV_TRADING_LIMIT_BUY`   | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `TV_PYRAMID`             | true         | *Values: true or false.* Setting this value to true enables the use of pyramid contracts for selling through Tradingview, allowing for stacked sell orders. Be sure to have checked your strategy and balances before trying this. Selling respects TV_TRADING_LIMIT_SELL, making it possible to sell an asset in multiple steps. |
-| `PYRAMID_BUY`             | true         | *Values: true or false.* Setting this value to true enables the use of pyramid contracts for buying through Tradingview, allowing for stacked buy orders. This might possibly trigger a large amount of trades. Be sure to have checked your strategy and balances before trying this. Selling respects TV_TRADING_LIMIT_BUY, making it possible to buy an asset in multiple steps. |
-| `TV_TRADING_LIMIT_SELL`  | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit sell orders placed through Tradingview, only applies when `TV_PYRAMID` is set to true. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
+| `TV_TRADING_LIMIT_BUY`   | 0.001         | *Values: numerical – represent an amount in base currency..* This value defines the trading limit for buy orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
+| `TV_PYRAMID`             | true         | *Values: true or false.* Setting this value to true enables pyramid selling, the amount for each pyramid sell order is defined by `TV_TRADING_LIMIT_SELL`.  |
+| `PYRAMID_BUY`             | true         | *Values: true or false.* Setting this value to true enables pyramid buying, the amount for each pyramid buy order is defined by `TV_TRADING_LIMIT_BUY`.  |
+| `TV_TRADING_LIMIT_SELL`  | 0.001         | *Values: numerical – represent an amount in base currency.* This value defines the trading limit for sell orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
 | `TV_PROTECTION`          | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
 | `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
-| `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents a price in BTC worth.* The maximum amount of BTC to be accumulated for a pair. |
+| `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents an amount in base currency.* The maximum amount of base currency to be invested in a pair. |
+| `RETRY_TV_ORDER`   | false           | *Values: true or false.*  Enable this when you have problems receiving multiple alerts. Gunbot will retry processing orders for 15 minutes until the order expires. |
 
 
 
@@ -76,30 +81,28 @@ The alerts messages have to be in the following format in order for Gunbot act o
 
 ### **For Poloniex**
 
-BUY_POLONIEX_BASEPAIR-TRADINGPAIR
+BUY_POLONIEX_BASE_QUOTE
 
 Examples:
 
 - BUY_POLONIEX_BTC-ETH would buy ETH using BTC		
 - SELL_POLONIEX_USDT-BTC would sell BTC for USDT
-- STOPLOSS_BITTREX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered.
-
+- STOPLOSS_POLONIEX_BTC-PIVX would sell PIVX for BTC if stoploss is triggered
+- SHORT_POLONIEX_BTC-PIVX would send a short order for BTC-PIVX (margin trading only works on Poloniex)
+- LONG_POLONIEX_BTC-PIVX would send a long order for BTC-PIVX (margin trading only works on Poloniex)
 
 
 
 
 ### **For Bittrex**
 
-BUY_BITTREX_MAINPAIR-TRADINGPAIR
+BUY_BITTREX_BASE_QUOTE
 
 Examples:
 
 - BUY_BITTREX_ETH-MYST would buy MYST using ETH
-
 - BUY_BITTREX_BTC-XLM would buy XLM using BTC
-
 - SELL_BITTREX_BTC-ETH would sell ETH for BTC
-
 - BUY_BITTREX_USDT-NEO would buy NEO using USDT
 
   ​
@@ -107,26 +110,26 @@ Examples:
 
 ### **For Bitfinex**
 
-BUY_BITFINEX_MAINPAIR-TRADINGPAIR
+BUY_BITFINEX_BASE_QUOTE
 
 Examples:
 
 - BUY_BITFINEX_BTC-ETH would buy ETH using BTC	
 - SELL_BITFINEX_BTC-ETH would sell ETH for BTC
-- STOPLOSS_BITFINEX_BTC-ETH would sell ETH for BTC if stoploss is triggered.
+- STOPLOSS_BITFINEX_BTC-ETH would sell ETH for BTC if stoploss is triggered
 
 
 
 
 ### **For Binance**
 
-BUY_BITFINEX_MAINPAIR-TRADINGPAIR
+BUY_BITFINEX_BASE_QUOTE
 
 Examples:
 
 - BUY_BINANCE_BTC-ETH would buy ETH using BTC	
 - SELL_BINANCE_BTC-ETH would sell ETH for BTC
-- STOPLOSS_BINANCE_BTC-ETH would sell ETH for BTC if stoploss is triggered.
+- STOPLOSS_BINANCE_BTC-ETH would sell ETH for BTC if stoploss is triggered
 
 
 
@@ -137,11 +140,3 @@ Examples:
 * SELL_KRAKEN_BTC-LTC would buy LTC using BTC
 
 
-
-
-
-More examples and syntax for exchanges available for Gunbot:
-* BUY_POLONIEX_BTC-ETH
-* SELL_POLONIEX_USDT-BTC
-* STOPLOSS_BITTREX_BTC-PIVX 
-* STOPLOSS_POLONIEX_BTC-XLM 

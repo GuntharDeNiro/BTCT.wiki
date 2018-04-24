@@ -52,7 +52,8 @@ For all common solutions it is strongly recommended to stop running your bot fir
 | Problem with one or your pairs
 | 
 * Check the syntax of your trading pairs. Pair syntax is case sensitive
-* Verify that the trading pair actually exists on the exchange
+* Verify that the trading pairs actually exist on the exchange
+* Check if your system clock is synced with an internet time server, preferably time.nist.gov <br>[http://www.timesynctool.com/ Tool for Windows] / [https://www.howtogeek.com/tips/how-to-sync-your-linux-server-time-with-network-time-servers-ntp/ Info for Linux]
 |-
 | colspan="2" |
 |-
@@ -191,6 +192,18 @@ Please reboot your computer first when troubleshooting any of the problems below
 |-
 | GUI can't retrieve data from bot
 | The GUI temporarily can't connect to Gunbot to retrieve pair statistics. This does not affect trading.
+|-
+| colspan="2" |
+|-
+| colspan="2" | === "Empty logs" message ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Explanation'''
+|-
+| Logfile can't be read
+| 
+* Delete or rename the out.log file, it might a filesize to large to process.
+* On Mac systems: make sure the GUI process is started correctly from a terminal window, instead of opening it by double clicking the file.
 |-
 | colspan="2" |
 |-

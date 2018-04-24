@@ -1,9 +1,21 @@
 # How to Buy Gunbot?
 
-Gunbot is sold through a number of approved [resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers), who have their own support channels to make sure you are helped when you have questions about using the software.
+You have three options to get a Licence of Gunbot : 
+
+1. Directly ask [Gunthar](https://gunthy.org/forum/index.php?action=pm;sa=send;u=1) by sending him a PM, then he will guide you through the process
+
+2. Contact one of the [Resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers)
+
+3. Use the forum [marketplace](https://gunthy.org/forum/index.php/board,4.0.html) to get a "used" licence from other users.
+
+   ​
 
 
-The list of approved [resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers) is continuously kept up to date.
+
+
+## What's the cost?
+
+The normal price of Gunbot is `0.1BTC`. Sometimes special discounts are offered, check the resellers websites for this, or ask Gunthar about it.
 
 
 
@@ -11,14 +23,32 @@ The list of approved [resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Rese
 ## How does it work?
 
 
-Follow the process resellers ask you to follow. This will involve sending your API Key from the chosen trading platform that will be linked to your Gunbot licence.
-Please save the corresponding API secret for your own administration.
+### For the first two options (Contact Gunthar / Resellers)
 
+Follow the process they ask you to follow. Process will involve the creation of an `API Key` from the chosen trading platform (Poloniex / Bittrex / Kraken / Cryptopia/Binance/Bitfinex) that will be linked to your Gunbot licence.
+
+<kbd>Warning: </kbd> Please take care of being confirmed on the required trading platform(s); it can take some time ... or a lot longer time. Consider registering yourself completely at first before ordering Gunbot.
+
+
+
+
+### For the third one (from GB forums marketplace)
+
+- It is now mandatory to use an escrow service!
+- Licence validity have to be confirmed by Gunthar (prior by Gunthar himself with a reply on the concerned thread, or directly by the escrow service guy).
+
+<kbd>Attention: </kbd> **Beware of scammers! GB team will not be responsible if you don't care to follow the recommended process!**
+
+You'll find escrow service offers of trusted peoples on this [forum](https://gunthy.org/forum/index.php/board,8.0.html).
+
+Please read for more details : 
+- [Rules for second hand licences](https://gunthy.org/forum/index.php/topic,1211.msg5792.html#msg5792)
+
+- [Beware of scammers](https://gunthy.org/forum/index.php/topic,865.0.html)
 
   ​
 
 ## What after you have your licence?
 
-- Your reseller will inform you about their support channels, and will let you know when your API key is registered to be used with Gunbot
 - Follow the [Quickstart](https://github.com/GuntharDeNiro/BTCT/wiki/Quickstart) and run your bot
-- You will be invited to a Telegram group to get in touch with other Gunbot users
+- You will be invited to 2 telegram groups
