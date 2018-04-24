@@ -18,7 +18,7 @@ Trading fees paid while in reversal trading are all accounted for.
 
 Reversal trading starts when the current price is a set percentage lower than the average bought price (or last bought price, when using RT together with DU), this is defined with `RT_SELL_BUYDOWN`. The initial bag gets sold for base currency (RT_SELL) and the invested amount is reserved for buying back more units when prices drop further. When the price then drops by a percentage defined with `RT_BUY_BUYDOWN`, quote currency gets bought (RT_BUY). You now own more quote currency than you initially bought, at a lower price per unit. 
 
-This process will repeat when prices keep dropping, enabling you to keep accumulating quote currency without investing additional assets.
+This process will repeat when prices keep dropping, enabling you to keep accumulating quote currency without investing additional assets. Required funds are locked for the pair in reversal trading, and can't be used by other pairs.
 
 When prices rise again, your normal trading strategy will sell the assets for profit. 
 
