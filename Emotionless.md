@@ -66,7 +66,7 @@ See the overview of [[supported periods per exchange|Candlestick-period#supporte
 
 ### Not relevant
 
-These settings have no function in `gain` and act as placeholders.
+These settings have no function in `emotionless` and act as placeholders.
 
 | Parameter            | Default value | Description                              |
 | -------------------- | ------------- | ---------------------------------------- |
