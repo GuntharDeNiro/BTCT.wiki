@@ -138,7 +138,7 @@ It is recommended to use the default values unless you know what you are doing.
 In this section you insert your API key and secret for the exchanges you want to trade on. 
 You don’t need to remove the exchanges you do not want to trade on.
 
-> It is recommended to run only one exchange per Gunbot instance. Run a second instance for your second exchange, by copying your Gunbot folder and making sure that the `port` (in the ws section) is set differently for each instance. Gunthy GUI can only run once on the same computer. 
+> It is recommended to run only one exchange per Gunbot instance. When using the GUI, a new Gunbot instance is automatically launched for each setup you run. When running without GUI: create a second instance for your second exchange by copying your Gunbot folder and making sure that the `port` (in the ws section) is set differently for each instance.
 
 If you want to use a different API key for trading than the one you initially registered with us, no problem! You can just use a new key without contacting support. Do make sure you keep the initially registered key active.
 
