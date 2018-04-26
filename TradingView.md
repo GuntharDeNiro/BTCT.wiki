@@ -53,6 +53,7 @@ Orders placed by the TradingView add-on are placed as market orders.
 | `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
 | `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents an amount in base currency.* The maximum amount of base currency to be invested in a pair. |
 | `RETRY_TV_ORDER`   | false           | *Values: true or false.*  Enable this when you have problems receiving multiple alerts. Gunbot will retry processing orders for 15 minutes until the order expires. |
+| `TV_TRADING_LIMIT_ALLIN`   | false           | *Values: true or false.*  When set to true, each buy order will use all available base currency balance. |
 
 
 
