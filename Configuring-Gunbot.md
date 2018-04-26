@@ -49,6 +49,7 @@ It is recommended to use the default values unless you know what you are doing.
 | `WATCH_MODE`             | false         | *Values: true or false.* When set to true, Gunbot will process the configured pairs, but will not place actual buy or sell orders. Good for testing. |
 | `withdraw_address`             | YOURBTCADDRESSHERE         |  Set a valid BTC wallet address to enable automatic withdraws each time the threshold is reached.  |
 | `withdraw_threshold`             | 0.5         |  *Values: numerical - represents an amount of BTC.*  Set the amount of BTC to be accumulated with `RESERVE_PILE_UP` before an automatic withdraw will be executed.  |
+| `BEST_CURRENCIES`             | false        |  *Values: true or false.*  Enable suggestions for good pairs to trade on. Suggestions show in your Gunbot logs and can be configured by `MINIMUM_VOLUME_GOOD_CURRENCY` and `MINIMUM_VARIATION_SUGGEST_TRADE`. |
 | `MINIMUM_VOLUME_GOOD_CURRENCY`             | 200         |  *Values: numerical - represents 24h volume in base currency.*  Set the trading volume threshold for pair suggestions.  |
 | `MINIMUM_VARIATION_SUGGEST_TRADE`             | 1         |  *Values: numerical - represents an amount of BTC.*  Set the minimum 24h variance for pair suggestions. Volatility is calculated by the distance from current price to the lowest and highest prices. |
 
