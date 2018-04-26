@@ -90,6 +90,7 @@ These are only relevant if you’ve bought the Tradingview plugin, just leave it
 | `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
 | `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents a price in BTC value.* The maximum amount of BTC to be accumulated for a pair. |
 | `RETRY_TV_ORDER`   | false           | *Values: true or false.*  Enable this when you have problems receiving multiple alerts. Gunbot will retry processing orders for 15 minutes until the order expires. |
+| `TV_TRADING_LIMIT_ALLIN`   | false           | *Values: true or false.*  When set to true, each buy order will use all available base currency balance. |
 
 RETRY_TV_ORDER
 
