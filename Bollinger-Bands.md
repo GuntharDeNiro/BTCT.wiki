@@ -182,7 +182,7 @@ Settings for using double up.
 
 ### Not relevant
 
-These settings have no function in `gain` and act as placeholders.
+These settings have no function in `bb` and act as placeholders.
 
 | Parameter | Default value | Description  |
 | --------- | ------------- | ------------ |
