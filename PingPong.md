@@ -68,7 +68,7 @@ Parameters to configure additional indicators as confirmation for buying or sell
 | `SLOW_STOCH_K`      | 3            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Slow Stochastic %K. |
 | `STOCH_D`      | 3            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Stochastic %D. |
 | `MFI_ENABLED`   | false         | *Values: true or false.* Setting this to true will make sure Gunbot only sells when both strategy selling conditions and `MFI_BUY_LEVEL`/`MFI_SELL_LEVEL` are met. |
-| `MFI_BUY_LEVEL`      | 20            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the maximum level you want to allow the strategy to buy at. |
+| `MFI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the maximum level you want to allow the strategy to buy at. |
 | `MFI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the minimum level you want to allow the strategy to sell at. |
 
 

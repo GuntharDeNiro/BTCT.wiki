@@ -12,11 +12,11 @@ Check the growing list of community resources for Gunbot
 
 ## Load external config.js 
 
-You can load config.js from an external location by starting Gunbot manually, and set the external location in an extra parameter. 
+You can load config.js from a URL by starting Gunbot manually, and set the external location in an extra parameter. 
 
 Example:
 
-> ./gunthy-linx64 -config=https://gunthy.org/config.js
+> ./gunthy-linx64 config=https://gunthy.org/config.js
 
 
 
