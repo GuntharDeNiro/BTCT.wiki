@@ -190,12 +190,14 @@ Gunbot Originals
 <br>
 
 [https://gunthy.org/forum/index.php?action=profile;u=1068 NarKotix]<br>
-[https://gunthy.org/forum/index.php?action=profile;u=1821 cryptosticks]
+[https://gunthy.org/forum/index.php?action=profile;u=1821 cryptosticks]<br>
+[https://gunthy.org/forum/index.php?action=profile;u=21 Swordfish85]
 | style="width: 25%" | '''Telegram username'''
 <br>
 
 [https://telegram.me/NarKotix @NarKotix]<br>
-[https://telegram.me/cryptosticks @cryptosticks]
+[https://telegram.me/cryptosticks @cryptosticks]<br>
+[https://telegram.me/Sword_Fish @Sword_Fish]
 | style="width: 50%" | 
 * '''Thread/Website:''' [http://www.gunbotreseller.com/ gunbotreseller.com] 
 * '''Languages:''' English
