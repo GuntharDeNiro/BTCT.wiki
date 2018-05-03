@@ -67,8 +67,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <br>
 
 [https://telegram.me/BitcoinDatabaseNL @BitcoinDatabaseNL]<br>
-[https://telegram.me/SontaxNL @SontaxNL]<br>
-[https://telegram.me/JvK_Tradingbotshop @JvK_Tradingbotshop]<br>
+
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://tradingbotshop.com/ tradingbotshop.com (EN)] / [https://tradingbotshop.nl/ tradingbotshop.nl (NL)] / [https://t.me/GunbotNL Telegram group]
 * '''Languages:''' Dutch (Nederlands), English
@@ -135,7 +134,7 @@ Gunbot Originals
 [https://telegram.me/VCMen @VCMen]<br>
 [https://telegram.me/Soyab007 @Soyab007]<br>
 [https://telegram.me/fuathanOfficialGunBotSeller @fuathanOfficialGunBotSeller]<br>
-[https://telegram.me/TruthBlitz @TruthBlitz]<br>
+[https://telegram.me/TruthBlitz @TruthBlitz]
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://discord.gg/ue8eCyD Gunbot Originals Discord]
 * '''Languages:''' English, Turkish, Spanish
@@ -145,12 +144,15 @@ Gunbot Originals
 
 | style="width: 25%" | '''Gunthy username'''
 <br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=171 cw]
+Gunbot University<br>
+[https://gunthy.org/forum/index.php?action=profile;u=171 cw]<br>
+[https://gunthy.org/forum/index.php?action=profile;u=1757 x-online]
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/Cryptowally @Cryptowally]
+[https://telegram.me/Cryptowally @Cryptowally]<br>
+[https://telegram.me/PoyTB @PoyTB]
+
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://gunbotuniversity.com/ Gunbot University]
 * '''Languages:''' English
@@ -214,7 +216,7 @@ Gunbot Originals
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/boekenbox @boekenbox] <br> [https://telegram.me/medeeiros @medeeiros] <br>
+[https://telegram.me/boekenbox @boekenbox] <br> [https://telegram.me/medeeiros @medeeiros]
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://www.awesome-gunbot.com/ awesome-gunbot.com]
 * '''Languages:''' English, German, Dutch
