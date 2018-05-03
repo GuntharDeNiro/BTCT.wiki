@@ -107,13 +107,13 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=5369 Cryptodailytrading]
-<br>
-[https://gunthy.org/forum/index.php?action=profile;u=1814 Fresh Money]
+[https://gunthy.org/forum/index.php?action=profile;u=5369 Cryptodailytrading]<br>
+[https://gunthy.org/forum/index.php?action=profile;u=1814 Fresh Money]<br>
+[https://gunthy.org/forum/index.php?action=profile;u=5 dobcrypto]
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/Cryptodailytradingofficial @Cryptodaily<br>tradingofficial]
+[https://telegram.me/Cryptodailytradingofficial @Cryptodaily<br>tradingofficial]<br>[https://telegram.me/dobcrypto @dobcrypto]
 | style="width: 50%" | 
 * '''Thread/Website:''' [http://www.cryptodailytrading.com/ cryptodailytrading.com] / [https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w Telegram group]
 * '''Languages:''' French, English, Dutch
@@ -189,13 +189,15 @@ Gunbot Originals
 | style="width: 25%" | '''Gunthy username'''
 <br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=1068 NarKotix]
+[https://gunthy.org/forum/index.php?action=profile;u=1068 NarKotix]<br>
+[https://gunthy.org/forum/index.php?action=profile;u=1821 cryptosticks]
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/NarKotix @NarKotix]
+[https://telegram.me/NarKotix @NarKotix]<br>
+[https://telegram.me/cryptosticks @cryptosticks]
 | style="width: 50%" | 
-* '''Thread/Website:''' [http://www.gunbotreseller.com/ gunbotreseller.com]
+* '''Thread/Website:''' [http://www.gunbotreseller.com/ gunbotreseller.com] 
 * '''Languages:''' English
 |-
 | colspan="3" |
@@ -208,7 +210,7 @@ Gunbot Originals
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/boekenbox @boekenbox] <br> [https://telegram.me/medeeiros @medeeiros] <br>(reseller duo)
+[https://telegram.me/boekenbox @boekenbox] <br> [https://telegram.me/medeeiros @medeeiros] <br>
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://www.awesome-gunbot.com/ awesome-gunbot.com]
 * '''Languages:''' English, German, Dutch
