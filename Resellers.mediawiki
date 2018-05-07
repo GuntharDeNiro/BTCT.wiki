@@ -82,7 +82,8 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/coinrebels @coinrebels]
+[https://telegram.me/coinrebels @coinrebels]<br>
+[https://telegram.me/gunbotcom @gunbotcom]
 | style="width: 50%" | 
 * '''Thread/Website:''' [http://www.coinrebels.com/ coinrebels.com] / [http://www.gunbot.com/ gunbot.com] 
 * '''Languages:''' English
