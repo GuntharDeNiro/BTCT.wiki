@@ -9,7 +9,7 @@
   - [[Supported exchanges|Supported exchanges]] ​
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in v9.4.3?|New in 943]]
+  - [[What's new in v9?|New in 943]]
   - [[Windows installation|Windows installation]]
   - [[Mac OSX installation|Max OSX installation]]
   - [[Linux installation|Linux installation]]
