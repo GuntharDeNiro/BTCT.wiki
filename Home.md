@@ -1,6 +1,6 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot XT Edition v9.4.3**
+> **Latest stable version: Gunbot XT Edition v9.5.1**
 >
 > **Includes GDAX support, reversal trading, new indicators (MACD, Stochastic, MFI), custom strategies, TrailMe!, a new GUI and more!**
 >
