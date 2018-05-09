@@ -6,7 +6,7 @@
 >
 > This wiki is written for the latest stable release. 
 >
-> [[Changes in v9.4.3|New in 943]]
+> [[Changes in v9|New in 943]]
 
 
 
