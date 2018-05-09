@@ -47,7 +47,7 @@ It is recommended to use the default values unless you know what you are doing.
 | `timeout_sell`           | 60000         | *Values: numerical – represent time in milliseconds.* This is an internal timeout that prevents the bot from selling again within the set amount of milliseconds after a sell order has been placed. |
 | `VERBOSE`                | true          | *Values: true or false*. Setting this to true will lead to more detailed information being shown in the console. |
 | `WATCH_MODE`             | false         | *Values: true or false.* When set to true, Gunbot will process the configured pairs, but will not place actual buy or sell orders. Good for testing. |
-| `withdraw_address`             | YOURBTCADDRESSHERE         |  Set a valid BTC wallet address to enable automatic withdraws each time the threshold is reached.  |
+| `withdraw_address`             |          |  Set a valid BTC wallet address to enable automatic withdraws each time the threshold is reached.  |
 | `withdraw_threshold`             | 0.5         |  *Values: numerical - represents an amount of BTC.*  Set the amount of BTC to be accumulated with `RESERVE_PILE_UP` before an automatic withdraw will be executed.  |
 | `BEST_CURRENCIES`             | false        |  *Values: true or false.*  Enable suggestions for good pairs to trade on. Suggestions show in your Gunbot logs and can be configured by `MINIMUM_VOLUME_GOOD_CURRENCY` and `MINIMUM_VARIATION_SUGGEST_TRADE`. |
 | `MINIMUM_VOLUME_GOOD_CURRENCY`             | 200         |  *Values: numerical - represents 24h volume in base currency.*  Set the trading volume threshold for pair suggestions.  |
