@@ -80,6 +80,7 @@ Parameters to configure additional indicators as confirmation for buying or sell
 | `MFI_ENABLED`   | false         | *Values: true or false.* Setting this to true will make sure Gunbot only sells when both strategy selling conditions and `MFI_BUY_LEVEL`/`MFI_SELL_LEVEL` are met. |
 | `MFI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the maximum level you want to allow the strategy to buy at. |
 | `MFI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set pair MFI to the minimum level you want to allow the strategy to sell at. |
+| `SMAPERIOD`          | 50            | **Values: numerical – represents a number of candlesticks.*  This parameter defines the amount of periods to be used for the simple moving average SMA calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 50 on the exchange charts, set this value to 50. SMA is used for calculating all indicators except MFI. |
 
 
 ### TrailMe!
@@ -124,7 +125,7 @@ Settings for using double up.
 | `DU_BUYDOWN`         | 2             | *Values: numerical, ranging between 0 and 100 - represents a percentage.* The minimum price drop compared to last bought price that needs to occur for Double Up buys to be placed. |
 | `RSI_DU_BUY `     | 30         | *Values: numerical, ranging between 0 and 100.* Use this to specify the RSI level for buying when `DU_METHOD` is set to RSI.  |
 | `STDV`               | 2             | *Values: numerical (recommended: between 1.9 and 2.1)* – represents a multiplier value used in the bollinger bands calculation.  This value defines the multiplier used for calculation of the lower and upper bollinger bands. |
-| `SMAPERIOD`          | 50            | **Values: numerical – represents a number of candlesticks.*  This parameter defines the amount of periods to be used for the simple moving average SMA calculation. Set this value to the value used to chart on the exchange. If you want to use SMA 50 on the exchange charts, set this value to 50. SMA is only used for calculating Bollinger Bands. |
+
 
 
 
