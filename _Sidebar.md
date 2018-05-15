@@ -32,6 +32,7 @@
 * **Various**  
   - [[Candlestick period|Candlestick period]]
   - [[Reversal trading|Reversal trading]]
+  - [[Logs|logs]]
   - [[Handling bags|Handling bags]]
 * **Add-ons**
   - [[TradingView|TradingView]]
