@@ -62,7 +62,7 @@ These parameters are relevant for providing buying and selling signals in custom
 | `MACD_LONG`  | 20            | The amount of periods to be used for calculating the long-term moving average for MACD. |
 | `MACD_SIGNAL`  | 10            | The amount of periods used to calculate the MACD signal line. |
 | `TRADING_LIMIT`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
-| `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. |
+| `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. Also affects double up orders. |
 | `SELL_ENABLED`        | true       | *Values: true or false.* Set this to false to prevent Gunbot from placing sell orders.  |
 
 

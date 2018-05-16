@@ -28,7 +28,7 @@ These parameters control the execution of buy orders when using `gain` as buying
 | -------------------- | ------------- | ---------------------------------------- |
 | `TRADING_LIMIT`      | 0.002         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
 | `BUY_LEVEL`          | 0.1          | *Values: numerical – represent a percentage.* This sets the target for buying with gain as buying strategy, at a percentage below the lowest EMA at that moment. |
-| `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. |
+| `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. Also affects double up orders. |
 
 
 ### Selling

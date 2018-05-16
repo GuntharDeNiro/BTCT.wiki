@@ -77,7 +77,7 @@ These parameters control the execution of buy orders when using `bb` as buying s
 | `TRADING_LIMIT` | 0.002         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for buy orders placed by Gunbot. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
 | `BUY_LEVEL`     | 0.1           | *Values: numerical – represent a percentage.* This setting can be used as protection against buying above EMA. The default value of 0.6% will prevent the bot from buying when the price is not at least 0.6 % under the lowest EMA. |
 | `LOW_BB`        | 45            | *Values: numerical – represents a percentage.* This sets the target for buying with bb as buying strategy. The bot will buy when the price hits a point x% from the lower Bollinger Band. Do not use 0. |
-| `BUY_ENABLED`   | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. |
+| `BUY_ENABLED`   | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. Also affects double up orders. |
 
 
 ### Selling
