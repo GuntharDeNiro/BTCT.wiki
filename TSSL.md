@@ -110,8 +110,8 @@ Parameters to configure additional indicators as confirmation for buying or sell
 | `RSI_BUY_LEVEL`      | 30            | *Values: numerical, ranging between 0 and 100.* Set RSI to the maximum level you want to allow the strategy to buy at. |
 | `RSI_SELL_LEVEL`     | 70            | *Values: numerical, ranging between 0 and 100.* Set RSI to the minimum level you want to allow the strategy to sell at. |
 | `STOCH_ENABLED`    | false         | *Values: true or false.* Setting this to true will make sure Gunbot only trades when both strategy buying conditions and `STOCH_BUY_LEVEL`/`STOCH_SELL_LEVEL` are met. |
-| `STOCH_BUY_LEVEL`      | 20            | *Values: numerical, ranging between 0 and 100.* Set Stochastic to the maximum level you want to allow the strategy to buy at. |
-| `STOCH_SELL_LEVEL`      | 80            | *Values: numerical, ranging between 0 and 100.* Set Stochastic to the minimum level you want to allow the strategy to sell at. |
+| `STOCH_BUY_LEVEL`      | 20            | *Values: numerical, ranging between 0 and 100.* Set Stochastic to the maximum level you want to allow the strategy to buy at. A buy signal occurs when both Stoch %K and %D are below the set buy level, additionally %K must cross over %D. |
+| `STOCH_SELL_LEVEL`      | 80            | *Values: numerical, ranging between 0 and 100.* Set Stochastic to the minimum level you want to allow the strategy to sell at. A sell signal orrurs when both Stoch %K and %D are above the set sell level, additionally %K must cross down %D. |
 | `STOCH_K`      | 14            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Stochastic %K. |
 | `SLOW_STOCH_K`      | 3            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Slow Stochastic %K. |
 | `STOCH_D`      | 3            | *Values: numerical, represents a number of periods.* The number of periods used for calculating Stochastic %D. |
