@@ -57,6 +57,19 @@ For all common solutions it is strongly recommended to stop running your bot fir
 |-
 | colspan="2" |
 |-
+| colspan="2" | === toLowerCase of undefined ===
+|-
+| style="width: 30%" | '''Cause'''
+| style="width: 70%" | '''Common solution'''
+|-
+| API key issue
+| 
+* Verify you downloaded the correct Gunbot edition (Lite or RT)
+* Make sure your API key is activated on CEX
+* Make sure you filled in your CEX ClientID
+|-
+| colspan="2" |
+|-
 |-
 | colspan="2" | === ...Safety Switch is on... ===
 |-
