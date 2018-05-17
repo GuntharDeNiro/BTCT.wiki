@@ -4,30 +4,25 @@
 
 Set a range for trailing lower buy prices and getting even better sell prices without risking much potential profit.
 
-![photo5467403371519518836](https://user-images.githubusercontent.com/2372008/32368726-09fbe2d2-c087-11e7-95b5-385c2913aabf.jpg)
-*Example of selling with TSSL with a 0,5% range. Notice how ever higher ranges are set until the price finally hits the lower boundary and a sell order is placed.*
+
+
+![buy-trailing](https://user-images.githubusercontent.com/2372008/40184468-a60875ac-59f0-11e8-84b7-578ea91fa2a4.PNG)
+
+![sell-trailing](https://user-images.githubusercontent.com/2372008/40184469-a62a8ad4-59f0-11e8-857e-187ce8084ff1.png)
 
 
 
-For selling it works like this: you define a range around your last bought price, say you bought at 0.1000 and set a range of 0.5%, Gunbot will now wait until price reaches either 0.0995 or 0.1005. When the lower value is reached, a sell order will be placed. When the higher value is reached, the range trails up and would now be set from 0.1000 to 0.1010. This could go on forever, as long as the price keeps going up and does not hit the lower boundary of the range at any moment (at which a sell order would be placed). When not using TSSL_TARGET_ONLY, trailing first starts when gain and/or rsi are met.
-
-You can select an option to only sell at profit, to avoid the risk of a stop limit sell at loss while you're still in the initial range around bought price.
-
-For buying, it works the other way around, ever looking for a better buy price. Starting point for buying is the lowest EMA.
+You can select an option to only sell at profit, to avoid the risk of a stop limit sell at loss while you're still in the initial range around bought price. This is called `TSSL_TARGET_ONLY`.
 
 
 > Minimum profit = `GAIN` - `SELL_RANGE` - Exchange fees
 
-You can optionally use RSI as confirmation for entry and exit points while trading. Making sure you only buy or sell when trailing meets your conditions and the market is either oversold or overbought.
+You can optionally use additional indicators like RSI for extra confirmation on entry and exit points.
 
 
 >[TSSL tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
 
-
-## Relevant indicators
-
-![gain-strategy-detail](https://user-images.githubusercontent.com/2372008/33532461-3e59d7c0-d89a-11e7-8010-bfe1dce777bb.png)
 
 
 
