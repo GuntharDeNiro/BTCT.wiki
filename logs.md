@@ -37,10 +37,10 @@ When the logs state that the price is in range, that means the current price is 
 
 | Entry                | Description                                                  |
 | -------------------- | ------------------------------------------------------------ |
-| `TrailingStop limit` | The lower limit for trailing, as defined by the set sell range. This value is updated every cycle, following price movement for `Last price`. |
+| `TrailingStop limit` | The upper limit for trailing, as defined by the set sell range. This value is updated every cycle, following price movement for `Last price`. |
 | `Last price`         | Current highest bid price.                                   |
 | `Target to sell`     | Starting point for sell trailing, a percentage from the averaged bought price as defined with `GAIN`. |
-| `StopLoss limit`     | The upper limit for trailing, as defined by the set sell range. This value is updated every cycle, following price movement for `Last price`. |
+| `StopLoss limit`     | The lower limit for trailing, as defined by the set sell range. This value is updated every cycle, following price movement for `Last price`. |
 
 A sell order will occur when `Last price` crosses down `StopLoss limit` after it was in range and respects `GAIN`.
 
