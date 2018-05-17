@@ -2,7 +2,7 @@
 
 [Info on EMA]: https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average
 
-Set a range for trailing lower buy prices and getting even better sell prices without risking much potential profit.
+Set a range to trail for better entry or exit points, by following prices while they are moving down- or upwards. This way Gunbot won't trade while prices are still moving in the same direction.
 
 
 
