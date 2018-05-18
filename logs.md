@@ -90,7 +90,7 @@ The indicators section shows all indicators as calculated by Gunbot.
 | `Base Balance`        | Total available balance of base currency.                    |
 | `Quote Balance`       | Total available balance of quote currency.                   |
 | `Quote On Orders`     | Amount of quote currency currently in open orders.           |
-| `Avg bought price`    | The average bought price.                                    |
+| `Avg bought price`    | The average bought price. Paid trading fees are considered in how the average bought price is calculated.                                    |
 | `Strategy`            | Strategy used for this pair.                                 |
 | `ENTRY POINT`         | The price to buy, according to your strategy settings. For example with a pure Bollinger Bands strategy, you'd see a price x% above the lower Bollinger Band. For strategies without a clear entry point, for example when additional confirming indicators are used, the price to buy according to `BUY_LEVEL` is shown here. |
 | `EXIT POINT`          | The price to sell, according to your strategy settings. For example with a pure Bollinger Bands strategy, you'd see a price x% below the upper Bollinger Band. For strategies without a clear exit point, for example when additional confirming indicators are used, the price to sell according to `GAIN` is shown here. |
