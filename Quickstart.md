@@ -13,7 +13,8 @@
 
 ## 1. Download Gunbot
 
-Download your copy of Gunbot XT Edition: https://github.com/GuntharDeNiro/BTCT/releases
+Download your copy of Gunbot: https://github.com/GuntharDeNiro/BTCT/releases
+In case you have a license for Gunbot Lite edition: use the software package as provided by your reseller - there is no public download link for Lite.
 
 
 
