@@ -3,7 +3,7 @@
 CryptoSight is a trade and profitability tracker built for Gunbot. It works to show your profits, track and alert you to trades as they are made, as well as provide a platform for creating trades. This guide will walk you through the steps required to get you going.
 
 ## Step 1.
-Join the [Cryptosight support group](https://t.me/joinchat/CLw9AA44PVlST_S3iztuOw)
+Join the CryptoSight support group. Your reseller will send you an invite link.
 
 ## Step 2.
 Contact [@gunthy_bot](https://t.me/gunthy_bot) and type /start to start the bot.
