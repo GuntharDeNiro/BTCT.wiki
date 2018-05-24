@@ -30,7 +30,7 @@ Currently the following periods are supported:
 
 
 
-![supported-periods](https://user-images.githubusercontent.com/2372008/39126253-24505206-4702-11e8-8417-7a1abd3479f0.PNG)
+![supported-periods](https://user-images.githubusercontent.com/2372008/40494763-ed45509a-5f75-11e8-9725-1c037ae42510.PNG)
 
 
 
