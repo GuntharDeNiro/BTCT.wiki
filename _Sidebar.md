@@ -1,5 +1,3 @@
-![logo-home](https://user-images.githubusercontent.com/2372008/32150659-0afdc89a-bd16-11e7-8d62-0ecb7cf0c90d.png)
-
 **[[Home|Home]]**
 
 * **How to get Gunbot**
