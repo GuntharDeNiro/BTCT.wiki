@@ -20,5 +20,4 @@ Type /start again in [@gunthy_bot](https://t.me/gunthy_bot) and click **Get Agen
 
 
 
-> If you have any more questions contact [@orolob](https://t.me/orolob) or ask in the [@CryptoSightSupport](https://web.telegram.org/#/im?p=%40CryptoSightSupport) group
-
+> If you have any more questions contact [@orolob](https://t.me/orolob), [@exquitas](https://t.me/exquitas) or  [@narkotix](https://t.me/narkotix).
