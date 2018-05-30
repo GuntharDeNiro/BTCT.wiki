@@ -44,20 +44,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | colspan="3" |
 |-
 
-| style="width: 25%" | '''Gunthy username'''
-<br>
 
-[https://gunthy.org/forum/index.php?action=profile;u=3543 alexchu]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/AlexChu85 @AlexChu85]
-| style="width: 50%" | 
-* '''Thread/Website:''' [http://gunbotstore.com gunbotstore.com] / [https://t.me/Gunbot_Store Telegram group] / [https://www.youtube.com/channel/UCCCB1gwfESvkQAPbaQuqJDQ Youtube] / [https://www.facebook.com/gunbotstore Facebook]
-* '''Languages:''' English, Vietnamese
-|-
-| colspan="3" |
-|-
 
 | style="width: 25%" | '''Gunthy username'''
 <br>
