@@ -20,9 +20,4 @@ Type /start again in [@gunthy_bot](https://t.me/gunthy_bot) and click **Get Agen
 
 
 
-<<<<<<< HEAD
 > If you have any more questions contact [@orolob](https://t.me/orolob), [@exquitas](https://t.me/exquitas) or  [@narkotix](https://t.me/narkotix).
-=======
-> If you have any more questions contact [@orolob](https://t.me/orolob).
-
->>>>>>> 191267578fc10df222fbbd0d39c84e74d9369d8b
