@@ -57,7 +57,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://gunbot.app/ gunbot.app (EN)] / [https://tradingbotshop.nl/ tradingbotshop.nl (NL)] / [https://t.me/GunbotNL Telegram group]
-* '''Languages:''' Dutch (Nederlands), English
+* '''Languages:''' Dutch (Nederlands), English, German
 |-
 | colspan="3" |
 |-
