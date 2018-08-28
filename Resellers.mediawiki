@@ -115,18 +115,13 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 Gunbot Originals
 | style="width: 25%" | '''Telegram username'''
 <br>
-[https://telegram.me/CaptainCorporate @CaptainCorporate]<br>
-[https://telegram.me/okkies @okkies]<br>
 [https://telegram.me/KryptoGB @KryptoGB]<br>
-[https://telegram.me/GuyTheGuy @GuyTheGuy]<br>
-[https://telegram.me/VCMen @VCMen]<br>
 [https://telegram.me/Soyab007 @Soyab007]<br>
-[https://telegram.me/fuathanOfficialGunBotSeller @fuathanOfficial<br>GunBotSeller]<br>
 [https://telegram.me/TruthBlitz @TruthBlitz]
-[https://telegram.me/AlexChu85 @AlexChu85]
+
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://discord.gg/ue8eCyD Gunbot Originals Discord]
-* '''Languages:''' English, Turkish, Spanish, Vietnamese
+* '''Languages:''' English, Vietnamese
 |-
 | colspan="3" |
 |-
@@ -191,11 +186,17 @@ Gunbot University<br>
 <br>
 
 [https://telegram.me/NarKotix @NarKotix]<br>
-[https://telegram.me/cryptosticks @cryptosticks]
+[https://telegram.me/cryptosticks @cryptosticks]<br>
+[https://telegram.me/CaptainCorporate @CaptainCorporate]<br>
+[https://telegram.me/okkies @okkies]<br>
+[https://telegram.me/GuyTheGuy @GuyTheGuy]<br>
+[https://telegram.me/VCMen @VCMen]<br>
+[https://telegram.me/fuathanOfficialGunBotSeller @fuathanOfficial<br>GunBotSeller]<br>
+[https://telegram.me/AlexChu85 @AlexChu85]
 
 | style="width: 50%" | 
 * '''Thread/Website:''' [http://www.gunbotreseller.com/ gunbotreseller.com] 
-* '''Languages:''' English
+* '''Languages:''' English, Turkish, Spanish
 |-
 | colspan="3" |
 |-
