@@ -1,52 +1,59 @@
 # Advanced Gunbot usage
 
-Thanks to community feedback, Gunbot is extendable with tools from many third party devs.
+> **Contents:**
+> 1. [Run the GUI on https with a self-signed certificate](#run-the-gui-on-https-with-a-self-signed-certificate)
+> 2. [Run multiple Gunbot instances (including GUI)](#run-multiple-gunbot-instances-including-gui)
+> 3. [Load external config.js](#load-external-configjs)
 
-Such tools will usually either interact with Gunbot over websockets, or by providing a config.js for Gunbot to load. When config.js is being overwritten, Gunbot will automatically pick up the changes, without restarting Gunbot manually.
 
-You can also run multiple instances of Gunbot on the same machine. Automation of running Gunbot instances can be done with pm2.
+## Run the GUI on https with a self-signed certificate
 
-Check the growing list of community resources for Gunbot
+To run the GUI on https, you'll need a certificate. Below are instructions to generate a self-signed certificate on Windows, Mac and Linux. 
+
+Make sure to set the <code>https</code> parameter in <code>config.js</code> to <code>true</code> to actually enable https after creating a certificate. 
+
+When connecting to the GUI for the first time, you'll probably encounter a browser warning due to the use of a self-signed certificate. Create a permanent exception to not get warned again on the same browser.
+
+
+#### Windows
+
+1. [Download](https://slproweb.com/download/Win32OpenSSL_Light-1_1_0h.exe) and install OpenSSL for windows
+2. Go to the following folder: C:\OpenSSL-Win64\bin\
+3. Right click "openssl" and run as administrator, a cmd window opens
+4. Run the following command: <code>req -newkey rsa:2048 -nodes -keyout localhost.key -x509 -days 365 -out localhost.crt</code> (you'll be asked to fill in some details, you can do this or leave the fields blank by hitting enter several times)
+5. Copy the <code>localhost.key</code> and <code>localhost.crt</code> from C:\OpenSSL-Win64\bin\ to your Gunbot folder
+
+
+#### Mac
+
+1. Open a terminal window and navigate to your Gunbot folder
+2. Run the following command <code>openssl req -newkey rsa:2048 -nodes -keyout localhost.key -x509 -days 365 -out localhost.crt</code> and make sure to enter the country code field. The rest can be left blank
+
+
+#### Linux
+
+1. Open a terminal window and navigate to your Gunbot folder. Possibly you'll need to install openssl through your package manager first.
+2. Run the following command <code>openssl req -newkey rsa:2048 -nodes -keyout localhost.key -x509 -days 365 -out localhost.crt</code> and make sure to enter the country code field. The rest can be left blank.
+
+
+
+
+
+## Run multiple Gunbot instances (including GUI)
+
+To run multiple instances of Gunbot, just make a copy of its folder for each instance and make sure the following settings parameters are unique for each instance:
+
+- <code>port</code> - both in the GUI and ws section
+- <code>clientport</code> - in the ws section
+- <code>TOKEN</code> & <code>chat_id</code> in the bot section
 
 
 
 ## Load external config.js 
 
-You can load config.js from a URL by starting Gunbot manually, and set the external location in an extra parameter. 
+You can load config.js from a URL by starting Gunbot manually from a terminal and set the external location in an extra parameter. 
 
 Example:
 
 > ./gunthy-linx64 config=https://gunthy.org/config.js
-
-
-
-## Change the port of Gunthy GUI
-
-By default Gunthy GUI works on port 5000, but you can change this to whatever port you want, by opening command prompt in your Gunbot folder and following these steps:
-
-
-
-**Windows:**
-
-> set PORT=9000
->
-> gunthy-gui.exe
-
-
-
-**Linux:**
-
-> PORT=9000 ./gunthy-gui-linx64
-
-
-
-**Mac:**
-
-> PORT=9000 ./gunthy-gui-mac
-
-
-
-**ARM:**
-
-> PORT=9000 ./gunthy-gui-arm
 

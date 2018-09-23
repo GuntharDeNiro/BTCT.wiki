@@ -1,4 +1,4 @@
-# How to Buy Gunbot?
+# How to buy Gunbot?
 
 Gunbot is sold through a number of approved [resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Resellers), who have their own support channels to make sure you are helped when you have questions about using the software.
 
@@ -11,7 +11,8 @@ The list of approved [resellers](https://github.com/GuntharDeNiro/BTCT/wiki/Rese
 ## How does it work?
 
 
-Follow the process resellers ask you to follow. This will involve sending your API Key from the chosen trading platform that will be linked to your Gunbot licence.
+Follow the process resellers ask you to follow. This will involve sending your [[API key|api]] from the chosen trading platform that will be linked to your Gunbot licence.
+
 Please save the corresponding API secret for your own administration.
 
 

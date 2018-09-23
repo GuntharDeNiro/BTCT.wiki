@@ -1,0 +1,30 @@
+# Período de Candlesticks
+
+> [Informações sobre padrões de velas](https://en.wikipedia.org/wiki/Candlestick_pattern)
+
+Conteúdo:
+
+> 1. [[Escolhendo o período certo|Período-de-Candlesticks_pt#escolhendo-o-per%C3%ADodo-certo]]
+> 2. [[Valores de período suportados|Período-de-Candlesticks_pt#valores-de-per%C3%ADodo-suportados]]
+
+## Escolhendo o período certo
+
+O `PERIOD` que você definiu para os candelabros em sua estratégia é muito importante, já que tem um grande efeito sobre `EMA1` e `EMA2`. Este artigo fornece uma visão geral realmente rápida sobre o impacto de `PERIOD`.
+
+Uma única vela é uma visualização dos preços de abertura, fechamento, alta e baixa dentro de um determinado período de tempo. Os valores mais usados ​​para esse período de tempo (`PERIOD`) são 5 minutos e 15 minutos. O preço de fechamento de cada castiçal é usado para calcular `EMA1` e `EMA2`.
+
+Usar castiçais mais curtos resulta em mais movimento de preço em torno de EMA, isso pode ser ótimo para negociação, mas também pode ser arriscado porque você está fixado apenas em tendências de curto prazo.
+
+Na imagem abaixo, você pode ver o efeito no EMA (as linhas verde e vermelha) ao usar diferentes tamanhos de velas, mantendo as outras variáveis ​​iguais.
+
+![](https://user-images.githubusercontent.com/2372008/32069470-900b0cd0-ba89-11e7-93f1-fbdfa80b3001.png)
+
+> tl: dr: Defina um `PERIOD` baixo para negociar em tendências curtas, configure-o maior para negociar em tendências mais longas.
+
+## Valores de período suportados
+Gunbot suporta diferentes valores diferentes de `PERIOD` para cada exchange.
+
+Atualmente, os seguintes períodos são suportados:
+![](https://user-images.githubusercontent.com/2372008/44311695-4d57a900-a3ec-11e8-81b0-7f979c91940e.PNG)
+
+[Imagem maior](https://user-images.githubusercontent.com/2372008/44311695-4d57a900-a3ec-11e8-81b0-7f979c91940e.PNG)

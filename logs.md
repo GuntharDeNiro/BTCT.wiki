@@ -4,21 +4,22 @@ Gunbot logs contain most of the information it works with. This article provides
 
 This article applies to all strategies except Emotionless, which has intentionally limited log output.
 
+Log files per trading pair are automatically saved in the /logs folder and automatically rotated to zipped backups after reaching a filesize of 25MB. Up to three backup logfiles are kept per trading pair.
 
 
 ## Trailing
 
-When you are using a strategy that contains trailing, the first section of a pairs log cycle will contain all information related to trailing. Let's have a look at the log output for a pair running TSSL as strategy.
+When you are using a strategy that contains trailing, a few sections of a log cycle contain all information related to trailing. 
 
-*Log entries for TrailMe! trailing look almost identical and follow the same logic as described below, only the starting points for trailing are different.*
-
-
-
-![logs-trailing](https://user-images.githubusercontent.com/2372008/40058145-8bb2da9a-5850-11e8-96fc-c2b9d8203d1d.png)
+*Log entries for TrailMe trailing and TSSL look almost identical and follow the same logic, only the starting points for trailing are different.*
 
 
 
-#### Buy trailing (red dashed lines)
+![image](https://user-images.githubusercontent.com/2372008/41924015-3d28d2e6-7969-11e8-8cab-4637c23f70fb.png)
+
+
+
+#### Buy trailing
 
 | Entry               | Description                                                  |
 | ------------------- | ------------------------------------------------------------ |
@@ -33,7 +34,7 @@ When the logs state that the price is in range, that means the current price is 
 
 
 
-#### Sell trailing (green dashed lines)
+#### Sell trailing
 
 | Entry                | Description                                                  |
 | -------------------- | ------------------------------------------------------------ |
@@ -46,7 +47,7 @@ A sell order will occur when `Last price` crosses down `StopLoss limit` after it
 
 When the logs state that the price is in range, that means the current price is between `StopLoss limit` and `TrailingStop limit`.
 
-If you've set `TSSL_TARGET_ONLY` to false, sell orders would also be placed without respecting `GAIN`. This can only be used for TSSL, not for TrailMe!
+If you've set `TSSL_TARGET_ONLY` to false, sell orders would also be placed without respecting `GAIN`. This can only be used for TSSL, not for TrailMe
 
 
 
@@ -54,11 +55,11 @@ If you've set `TSSL_TARGET_ONLY` to false, sell orders would also be placed with
 
 ## The "grid"
 
-The so called grid area contains all information about core checks, indicators and trading checks. This section should always show for cycles processed correctly.
+The so called grid area contains all information about core checks, indicators and trading checks. This section should always show for cycles processed correctly (except for `emotionless`, no grid is shown for this strategy).
 
 
 
-![logs-grid](https://user-images.githubusercontent.com/2372008/40058143-8b78baa4-5850-11e8-9b03-54795686dff5.png)
+![image](https://user-images.githubusercontent.com/2372008/41924087-5e62f810-7969-11e8-9967-6b6299c1bba3.png)
 
 
 
@@ -67,8 +68,8 @@ The so called grid area contains all information about core checks, indicators a
 | Entry            | Description                                                  |
 | ---------------- | ------------------------------------------------------------ |
 | `Stop limit hit` | Indicates if current prices hit or exceeded the set `STOP_LIMIT`. |
-| `Can we buy`     | Shows YES when you don't own quote currency and market conditions meet the strategy buying criteria. |
-| `Can we sell`    | Shows YES when you own quote currency and market conditions meet the strategy selling criteria. |
+| `Can we buy`     | Shows YES when you don't own quote currency and market conditions meet one or more of the strategy buying criteria. |
+| `Can we sell`    | Shows YES when you own quote currency and market conditions meet one or more of the strategy selling criteria. |
 | `Panic sell`     | Indicates if `PANIC_SELL` is enabled or not.                 |
 | `Can average`    | When `DOUBLE_UP` is enabled, this shows YES when doubling up is possible according to `DU_METHOD` and `DU_CAP_COUNT`. |
 | `REVERSAL TRADE` | Indicated if a pair is in reversal trading. Shows YES when `REVERSAL_TRADING` is enabled and an `RT_BUY` has been performed and no buyback order took place yet. |
@@ -90,28 +91,36 @@ The indicators section shows all indicators as calculated by Gunbot.
 | `Base Balance`        | Total available balance of base currency.                    |
 | `Quote Balance`       | Total available balance of quote currency.                   |
 | `Quote On Orders`     | Amount of quote currency currently in open orders.           |
-| `Avg bought price`    | The average bought price. Paid trading fees are considered in how the average bought price is calculated.                                    |
-| `Strategy`            | Strategy used for this pair.                                 |
+| `BreakEven point`    | The break-even point, including trading fees paid.                                    |
 | `ENTRY POINT`         | The price to buy, according to your strategy settings. For example with a pure Bollinger Bands strategy, you'd see a price x% above the lower Bollinger Band. For strategies without a clear entry point, for example when additional confirming indicators are used, the price to buy according to `BUY_LEVEL` is shown here. |
 | `EXIT POINT`          | The price to sell, according to your strategy settings. For example with a pure Bollinger Bands strategy, you'd see a price x% below the upper Bollinger Band. For strategies without a clear exit point, for example when additional confirming indicators are used, the price to sell according to `GAIN` is shown here. |
+| `RT BUY`         | The price to buy for the next RT_BUY. When trailing is enabled this price is the starting point for trailing. |
+| `RT SELL`         | The price to buy for the next RT_SELL. When trailing is enabled this price is the starting point for trailing. |
+| `BUYBACK`         | The break-even point where reversal trading will buy back a bag to continue regular trading. |
 | `STOP LIMIT`          | The stop limit calculated as average bought price minus `STOP_LIMIT`. |
 | `XTREND`              | Shows the trend as measured by XTREND. Only used for Stepgain. |
-| `LAST TRADE P/L`      | Percentage of gain of the last strategy sell order, taking into account average bought price and `TRADING_FEES`. |
-| `BASE LAST TRADE P/L` | Absolute gain of the last strategy sell order, taking into account average bought price and `TRADING_FEES`. |
+| `LAST TRADE P/L`      | Percentage of profit or loss of the last strategy sell order. |
+| `BASE LAST TRADE P/L` | Absolute profit or loss of the last strategy sell order. |
 
 
 
-## Opportunities
+#### Profit/Loss
 
-The last section contains information about the current buy or sell cycle. 
+This section shows accurate profit/loss statistics per trading pair. Fees are already deducted.
+
+All trades fetched from the exchange are analysed, using `IGNORE_TRADES_BEFORE` can cause that only trades from a certain time and date are fetched and analysed.
+
+| Entry                 | Description                                                  |
+| --------------------- | ------------------------------------------------------------ |
+| `Pair P/L`                 | The sum of all proceeds for a pair (buy orders have negative proceeds). Only realized P/L. |
+| `Normal Trading`                 | Profit/Loss for all trades except trades made during reversal trading. Buy orders without a sell order following are counted as unrealized profit, the full sum of the buy order is considered a loss.                                  |
+| `Reversal Trading`                 | Profiti/Loss for trades made during reversal trading only. Buy orders without a sell order following are counted as unrealized profit, the full sum of the buy order is considered a loss.                                |
+| `Last 24h`                 | Same as `Pair P/L`, but filtered for trades made in the last 24 hours. Note that this can be wrong when multiple buy orders happened before selling and one or more of these fall outside the filtered time frame.                                   |
+| `Last week`                 | Same as `Pair P/L`, but filtered for trades made in the last 7 days.  Note that this can be wrong when multiple buy orders happened before selling and one or more of these fall outside the filtered time frame.                                    |
+| `Last month`                 | Same as `Pair P/L`, but filtered for trades made in the last 30 days.  Note that this can be wrong when multiple buy orders happened before selling and one or more of these fall outside the filtered time frame.                                    |
 
 
 
-![logs-opportunities](https://user-images.githubusercontent.com/2372008/40058144-8b9451ec-5850-11e8-9fe6-02e82af4fa41.png)
-
-
-
-Often this table will be almost blank, showing that no new opportunities could be found. This is normal and just means the bot is waiting for strategy buying or selling conditions to appear.
 
 
 

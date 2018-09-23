@@ -6,83 +6,942 @@ The Emotionless strategy is fully tuned and ready to use, even for novice trader
 
 With this strategy, you don't need to think about setting the right or best parameters: it's all there already. You only need to set the basics like your trading limit and choose on which pairs you want to trade. Optionally, you can increase `GAIN` slightly.
 
-Behind the scenes, an advanced algorithm based on the Ichimoku cloud indicator does the hard work. The specifics will not be disclosed.
+The specifics for how this trading strategy exactly works will not be disclosed.
+
+**Some extra features are available for users of Gunbot Standard edition and higher. These are marked below.**
+
+
+![emotionless-trades](https://user-images.githubusercontent.com/2372008/44547052-27971080-a71a-11e8-8919-c47ecbfc54ef.png)
+
+*Chart showing actual trades by Emotionless. Each sell order gained ~0.6%*
+
+
+> **Contents:**
+> 1. [Strategy parameters](#strategy-parameters)
+> 2. [Buy settings](#buy-settings)
+> 3. [Sell settings](#sell-settings)
+> 4. [Balance settings](#balance-settings)
+> 5. [Indicator settings](#indicator-settings)
+> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 7. [Reversal trading settings](#reversal-trading-settings)
+> 8. [TrailMe settings](#trailme-settings)
+> 9. [Misc settings](#misc-settings)
 
 
 
-![emotionless-trades](https://user-images.githubusercontent.com/2372008/39172683-c6f6bd10-47a2-11e8-8860-bf22b47854a7.png)
+## Strategy parameters
 
-*Chart showing actual trades by Emotionless with default settings. Each sell order gained ~0.6%*
-
-
+Following settings options are available for `emotionless` and can be set in the strategy configurator of the GUI or the strategies section of the config.js file.
 
 
-## Strategy settings
-
-Following settings options are available for `emotionless`
+These settings are global and apply to all pairs running this strategy. When you want a specific parameter to be different for one or more pairs, use an [[override|Gunbot-settings#overrides]] at the pair level.
 
 
-### Buying
-
-These parameters control the execution of buy orders when using `emotionless`.
-
-| Parameter            | Default value | Description                              |
-| -------------------- | ------------- | ---------------------------------------- |
-| `TRADING_LIMIT`      | 0.002         | *Values: numerical – represent an amount in primary trading currency.* This value defines the trading limit for limit buy orders placed by Gunbot. The default value of 0.01 would place maximum orders of 0.001 BTC when used on a BTC_x pair. Only use whole numbers for fiat pairs. |
-| `BUY_ENABLED`        | true          | *Values: true or false.* Set this to false to prevent Gunbot from placing buy orders. Also affects double up orders. |
+Using the `BUY_METHOD` and `SELL_METHOD` parameters you can combine different methods for buying and selling. This strategy page assumes both `BUY_METHOD` and `SELL_METHOD` are set to `emotionless`. Accepted values are all strategy names as listed [[here|About-Gunbot-strategies]] (case sensitive). As Gunbot Lite only supports trading with Emotionless, this is not relevant for Gunbot Lite users.
 
 
-### Selling
+### Buy settings
 
-These parameters control the execution of sell orders when using `emotionless`.
-
-| Parameter            | Default value | Description                              |
-| -------------------- | ------------- | ---------------------------------------- |
-| `GAIN`               | 0.6           | *Values: numerical – represents a percentage.* This sets the minimum gain target for selling. |
-| `SELL_ENABLED`        | true       | *Values: true or false.* Set this to false to prevent Gunbot from placing sell orders.  |
+Buy settings are the primary trigger for buy orders.
+These parameters control the execution of buy orders when using `emotionless` as buy method.
 
 
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>BUY_LEVEL</code></h5></td>
+<td>1</td>
+<td><em><strong>Values: numerical – represent a percentage.</strong></em>
 
-### General
+<br>This sets the target for buying at a percentage below the lowest EMA.
 
-General settings for `emotionless` including the relevant indicators for this strategy.
+When you set this to 1, the target for buy orders is 1% below the currently lowest EMA. Due to trailing, it is possible Gunbot will buy slightly higher than the target.
+</td>
+</tr>
+<tr>
+<td><h5><code>BUY_ENABLED</code></h5></td>
+<td>true</td>
+<td><em><strong>Values: true or false.</strong></em>
 
-See the overview of [[supported periods per exchange|Candlestick-period#supported-period-values]] for correctly setting `PERIOD`.
-
-| Parameter            | Default value | Description                              |
-| -------------------- | ------------- | ---------------------------------------- |
-| `PERIOD`             | 15             | *Values: numerical* – represents candlestick size in minutes. Only use supported values, see the overview linked above this table. |
-| `TRADING_FEES` | 0.25 | *Values: numerical - represents a percentage.* This sets the amount of trading fees that needs to be considered for each trade. |
-| `MIN_VOLUME_TO_BUY`  | 0.001        | *Values: numerical – represents the total value of a coins holdings in base currency.* Sets a threshold for buy orders. If you own less than the set amount, buy orders will still be placed. This prevents owning very small quantities (dust) blocking buy orders. Only use whole numbers for fiat pairs. |
-| `MIN_VOLUME_TO_SELL` | 0.001       | *Values: numerical – represents the total value of a coins holdings in base currency.* Sets a threshold for sell orders. If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again. |
-| `TRADES_TIMEOUT`     | 0           | *Values: numerical – represent time in seconds.* This sets a timeout preventing any trades to be placed for a pair after the last order and after starting the bot. Use this to prevent double buys or fast consecutive buy orders when averaging down. Affects buy and sell orders. When the timeout is active you will see `Waiting to Trade - Safety Switch is on` in the logs. |
-| `FUNDS_RESERVE`      | 0.001         | *Values: numerical – represent an amount in primary trading currency.* Sets an amount of base currency that will not be traded with. For a BTC_x pair, funds in BTC would be reserved, for an ETH_x pair the bot will keep the amount in ETH reserved, etc. It is recommended to use the same value for all pairs you run in this base currency. |
-| `PANIC_SELL`         | false         | *Values: true or false.* When set to true, all coins will be sold at market value. This can incur losses! |
-| `STOP_LIMIT`         | 60            | *Values: numerical – represents a percentage.* Sets a stop limit to sell a coin at a calculated loss. Setting a stop limit at 60 would cause that all balance for a coin are sold when the current price is >60% lower than averaged bought price. After a stop limit sell order has been placed, the bot will go into buying mode after `TRADES_TIMEOUT` has passed and will buy again when market conditions meet your buying strategy. |
-| `OKKIES_MODE`        | true          | *Values: true or false.* Setting this to true disables buy orders when there is too much price and volume pressure on BTC. Configurable with `BTC_MONEY_FLOW`. Only use this if BTC pumps have a significant effect on your trading pair. |
-| `BTC_MONEY_FLOW`     | 35            | *Values: numerical, ranging between 0 and 100.* Sets the value on the Money Flow Index (MFI) you want `OKKIES_MODE` to disable buy orders. As soon as MFI hits the set value or drops below it, `OKKIES_MODE` will be enabled. |
-| `BOUGHT_PRICE`       | Strategy dependent         | *Values: numerical – represent a price.* Only to be used as override for pairs, use this to manually enter the last (or average) bought price when Gunbot can no longer retrieve it from the exchange |
-
-
-### Not relevant
-
-These settings have no function in `emotionless` and act as placeholders.
-
-| Parameter            | Default value | Description                              |
-| -------------------- | ------------- | ---------------------------------------- |
-| `BUY_LEVEL`          | 0.1           | Placeholder. |
-| `EMA1`               | 16            | Placeholder. |
-| `EMA2`               | 8             | Placeholder. |
+<br>Set this to false to prevent Gunbot from placing buy orders. Affects all types of buy orders.
+</td>
+</tr>
+</tbody>
+</table>
 
 
+These settings have no function for buying with `emotionless` and act as placeholders. Do not remove them.
+
+| Parameter | Description |
+| --------- | ------------ |
+| `PP_BUY` | Placeholder. |
+| `BUYLVL1` | Placeholder. |
+| `BUYLVL2` | Placeholder. |
+| `BUYLVL3` | Placeholder. |
+| `BUYLVL` | Placeholder. |
+| `BUY_RANGE` | Placeholder. |
+| `TAKE_BUY` | Placeholder. |
+| `TBUY_RANGE` | Placeholder. |
+
+
+### Sell settings
+
+Sell settings are the primary trigger for sell orders.
+These parameters control the execution of sell orders when using `emotionless` as sell method.
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>GAIN</code></h5></td>
+<td>0.5</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>This sets the target for selling. Gunbot will attempt to sell when prices reaches the set percentage above the break-even point.
+
+If you want to have 2% profit per trade, set this to 2. Due to trailing, it is possible Gunbot will sell slightly under the target.
+</td>
+</tr>
+<tr>
+<td><h5><code>SELL_ENABLED</code></h5></td>
+<td>true</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Set this to false to prevent Gunbot from placing sell orders. Affects all types of sell orders.</td>
+</tr>
+</tbody>
+</table>
+
+
+These settings have no function for selling with `emotionless` and act as placeholders. Do not remove them.
+
+| Parameter | Description |
+| --------- | ------------ |
+| `PP_SELL` | Placeholder. |
+| `SELLLVL1` | Placeholder. |
+| `SELLLVL2` | Placeholder. |
+| `SELLLVL3` | Placeholder. |
+| `SELLLVL` | Placeholder. |
+| `SELL_RANGE` | Placeholder. |
+| `TSSL_TARGET_ONLY` | Placeholder. |
+| `TAKE_PROFIT` | Placeholder. |
+| `TP_RANGE` | Placeholder. |
+| `TP_PROFIT_ONLY` | Placeholder. |
+
+
+### Balance settings
+
+Configure balance related settings for your strategy. 
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>TRADING_LIMIT</code></h5></td>
+<td>0.002</td>
+<td><em><strong>Values: numerical – represent an amount in base currency.</strong></em>
+
+<br>This value defines the trading limit for each buy order. Make sure to always set this higher than <code>MIN_VOLUME_TO_BUY</code> & <code>MIN_VOLUME_TO_SELL</code>.
+
+When you set this to 0.1 and trade BTC-x pairs, Gunbot will place a buy order worth 0.1 BTC each time it buys.
+When trading a fiat pair like USDT-x, set a whole number like 100 as <code>TRADING_LIMIT</code>.
+</td>
+</tr>
+<tr>
+<td><h5><code>TL_PERC</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical – represent a percentage of available base currency.</strong></em>
+
+<br>Alternative method for setting the investment per buy order as a percentage of the available base currency at the time the trade takes place.
+
+Any value above 0 makes Gunbot ignore <code>TRADING_LIMIT</code> and uses the set percentage instead.
+For example: when set to 10, trading BTC-ALT and you have 1 BTC available at the time Gunbot places a buy order, an order of 0.1 BTC is placed.
+</td>
+</tr>
+<tr>
+<td><h5><code>TL_ALLIN</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Alternative method for setting the investment per buy order to use all available base currency at the time the trade takes place.
+</td>
+</tr>
+<tr>
+<td><h5><code>TRADING_FEES</code></h5></td>
+<td>0.25</td>
+<td><em><strong>Values: numerical - represents a percentage.</strong></em>
+
+<br>This sets the trading fees paid to the exchange. Gunbot uses this data to calculate the break-even point.
+
+Does your exchange charge 0.25% fees per trade? Then set this to 0.25. When your exchange has different fees for different types of trades, set the average fees per trade.
+
+Trading fees are reflected in the average bought price. Exchanges only calculate fees after the trade comes in, Gunbot needs to know about fees before the trade is sent to the exchange.
+</td>
+</tr>
+<tr>
+<td><h5><code>FUNDS_RESERVE</code></h5></td>
+<td>0.0001</td>
+<td><em><strong>Values: numerical – represent an amount in base currency.</strong></em>
+
+<br>Sets an amount of base currency that will not be traded. For a BTC-x pair, funds in BTC would be reserved according to this setting. For ETH- pairs ETH would be reserved, etc. It is recommended to use the same value for all pairs of the same base currency you run.
+
+For example: when <code>FUNDS_RESERVE</code> is set to 0.5 for trading BTC-x pairs then 0.5 BTC will not be used by Gunbot.</td>
+</tr>
+<tr>
+<td><h5><code>KEEP_QUOTE</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical – represent an amount in quote currency.</strong></em>
+
+<br>Sets an amount of quote currency that will not be traded. For a BTC-x pair, a set amount of x will not be sold.
+
+For example: when <code>KEEP_QUOTE</code> is set to 10 for trading BTC-BNB, then Gunbot will leave 10 BNB in your account when placing a sell order, any balance above 10 will get sold.
+
+To make sure trading continues after a sell order where an amount of quote is kept, make sure to set <code>MIN_VOLUME_TO_SELL</code> roughly equal to the amount of quote kept.</td>
+</tr>
+</tbody>
+</table>
+
+
+### Indicator settings
+
+#### Relevant indicators for buying with `emotionless`
+
+These settings have a direct effect on buying with `emotionless`, because `BUY_LEVEL` is dependant on EMA.
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>PERIOD</code></h5></td>
+<td>15</td>
+<td><em><strong>Values: numerical– represents candlestick size in minutes.</strong></em> 
+
+<br>This sets the candlestick period used for trading, this affects all indicators within the strategy and the <code>BUY_LEVEL</code>. Only use [[supported values|Candlestick-period#supported-period-values]].
+
+Setting a short period allows you to trade on shorter trends, but be aware that these will be noisier than longer periods. 
+</td>
+</tr>
+<tr>
+<td><h5><code>EMA1</code></h5></td>
+<td>16</td>
+<td><em><strong>Values: numerical – represents a number of candlesticks.</strong></em>
+
+<br>Set this to the amount of candlesticks you want to use for your slow EMA. The closing price for each candle is used in the slow EMA calculation. 
+
+For example: when you set <code>PERIOD</code> to 5, and want to use 2h for slow EMA – you need to set <code>EMA1</code> to 24 (24 * 5 mins).
+</td>
+</tr>
+<tr>
+<td><h5><code>EMA2</code></h5></td>
+<td>8</td>
+<td><em><strong>Values: numerical – represents a number of candlesticks.</strong></em>
+
+<br>Set this to the amount of candlesticks you want to use for your fast EMA. The closing price for each candle is used in the fast EMA calculation. 
+
+For example: when you set <code>PERIOD</code> to 5, and want to use 1h for fast EMA – you need to set <code>EMA2</code> to 12 (12 * 5 mins).</td>
+</tr>
+</tbody>
+</table>
 
 
 
+#### Confirming indicators + advanced indicator settings
+
+**This is not available for Gunbot Starter.**
+
+These settings can be used, but they are not tested and not intended for use with `emotionless`. Use at your own risk.
+
+Settings to configure additional indicators as confirmation for buying or selling. These do not apply to reversal trading, for double up orders only the selected indicator for <code>DU_METHOD</code> applies.
+
+Orders are placed when both the main strategy settings and confirming indicators meet the market situation. When TrailMe is used too, it must finish trailing while other conditions meet. All these conditions must occur in the same cycle.
+
+Especially when TrailMe is used together with confirming indicators, it makes sense to not set the indicators too strict as all order criteria must happen in the same cycle for an order to be placed (strategy conditions + indicator conditions + hitting trailing stop).
+
+Indicators in Gunbot are calculated with live data. For example for a 14 period RSI calculation, that means that the period close values for the past 13 completed candles are used, plus the live data for the current cycle.
+
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>RSI_BUY_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will make sure Gunbot only buys when both strategy buying conditions and <code>RSI_BUY_LEVEL</code> are met.</td>
+</tr>
+<tr>
+<td><h5><code>RSI_SELL_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will make sure Gunbot only sells when both strategy selling conditions and <code>RSI_SELL_LEVEL</code> are met.</td>
+</tr>
+<tr>
+<td><h5><code>RSI_METHOD</code></h5></td>
+<td>oscillator</td>
+<td><em><strong>Values: oscillator or cross.</strong></em>
+
+<br>Sets the method for using RSI. See <code>RSI_BUY_LEVEL</code> and <code>RSI_SELL_LEVEL</code> for detailed describtions of both methods.</td>
+</tr>
+<tr>
+<td><h5><code>RSI_BUY_LEVEL</code></h5></td>
+<td>30</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Set this to the [RSI](https://www.investopedia.com/terms/r/rsi.asp) level you want to allow buy orders at.
+
+<code>RSI_METHOD</code> = oscillator: when set to 40, buy orders will only be placed when RSI is 40 or lower.
+
+<code>RSI_METHOD</code> = cross: when set to 40, buy orders will only be placed when RSI crosses over 40.</td>
+</tr>
+<tr>
+<td><h5><code>RSI_SELL_LEVEL</code></h5></td>
+<td>70</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Set this to the [RSI](https://www.investopedia.com/terms/r/rsi.asp) level you want to allow sell orders at.
+
+<code>RSI_METHOD</code> = oscillator: when set to 60, sell orders will only be placed when RSI is 60 or higher.
+
+<code>RSI_METHOD</code> = cross: when set to 60, sell orders will only be placed when RSI crosses under 60.</td>
+</tr>
+<tr>
+<td><h5><code>RSI_LENGTH</code></h5></td>
+<td>14</td>
+<td><em><strong>Values: numerical, represents a number of candlestick periods.</strong></em>
+
+<br>Set this to the number of candlestick periods you want to use for calculating RSI.
+</td>
+</tr>
+<tr>
+<td><h5><code>STOCH_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will make sure Gunbot only trades when both strategy trade conditions and <code>STOCH_BUY_LEVEL</code>/<code>STOCH_SELL_LEVEL</code> are met.</td>
+</tr>
+<tr>
+<td><h5><code>STOCH_METHOD</code></h5></td>
+<td>oscillator</td>
+<td><em><strong>Values: oscillator or cross.</strong></em>
+
+<br>Sets the method for using Stochastic. See <code>STOCH_BUY_LEVEL</code> and <code>STOCH_SELL_LEVEL</code> for detailed describtions of both methods.</td>
+</tr>
+<tr>
+<td><h5><code>STOCH_BUY_LEVEL</code></h5></td>
+<td>20</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Set this to the maximum [Stochastic](https://www.investopedia.com/terms/s/stochasticoscillator.asp) level you want to allow buy orders at. 
+
+When set to 30, buy orders will only be placed when Stochastic is between 0 and 30.
+
+<code>STOCH_METHOD</code> = oscillator: a buy signal occurs when both Stoch %K and %D are below the set buy level.
+
+<code>STOCH_METHOD</code> = cross: a buy signal occurs when both Stoch %K and %D are below the set buy level, additionally %K must cross over %D.
+</td>
+</tr>
+<tr>
+<td><h5><code>STOCH_SELL_LEVEL</code></h5></td>
+<td>80</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Set this to the minimum [Stochastic](https://www.investopedia.com/terms/s/stochasticoscillator.asp) level you want to allow sell orders at. 
+
+When set to 70, sell orders will only be placed when Stochastic is between 70 and 100.
+
+<code>STOCH_METHOD</code> = oscillator: a sell signal occurs when both Stoch %K and %D are above the set sell level.
+
+<code>STOCH_METHOD</code> = cross: a sell signal occurs when both Stoch %K and %D are above the set sell level, additionally %K must cross down %D.
+</td>
+</tr>
+<tr>
+<td><h5><code>STOCH_K</code></h5></td>
+<td>14</td>
+<td><em><strong>Values: numerical, represents a number of periods.</strong></em>
+
+<br>The number of periods used for calculating Stochastic %K.</td>
+</tr>
+<tr>
+<td><h5><code>SLOW_STOCH_K</code></h5></td>
+<td>3</td>
+<td><em><strong>Values: numerical, represents a number of periods.</strong></em>
+
+<br>The number of periods used for calculating Slow Stochastic %K.</td>
+</tr>
+<tr>
+<td><h5><code>STOCH_D</code></h5></td>
+<td>3</td>
+<td><em><strong>Values: numerical, represents a number of periods.</strong></em>
+
+<br>The number of periods used for calculating Stochastic %D.</td>
+</tr>
+<tr>
+<td><h5><code>STOCHRSI_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will make sure Gunbot only trades when both strategy trade conditions and <code>STOCHRSI_BUY_LEVEL</code>/<code>STOCHRSI_SELL_LEVEL</code> are met.</td>
+</tr>
+<tr>
+<td><h5><code>STOCHRSI_METHOD</code></h5></td>
+<td>oscillator</td>
+<td><em><strong>Values: oscillator or cross.</strong></em>
+
+<br>Sets the method for using StochRSI. See <code>STOCHRSI_BUY_LEVEL</code> and <code>STOCHRSI_SELL_LEVEL</code> for detailed describtions of both methods.</td>
+</tr>
+<tr>
+<td><h5><code>STOCHRSI_BUY_LEVEL</code></h5></td>
+<td>0.2</td>
+<td><em><strong>Values: numerical, ranging between 0 and 1.</strong></em>
+
+<br>Set this to the [StochRSI](https://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochrsi) level you want to allow buy orders at.
+
+<code>STOCHRSI_METHOD</code> = oscillator: when set to 0.2, buy orders will only be placed when StochRSI is 0.2 or lower.
+
+<code>STOCHRSI_METHOD</code> = cross: when set to 0.2, buy orders will only be placed when StochRSI crosses over 0.2.</td>
+</tr>
+<tr>
+<td><h5><code>STOCHRSI_SELL_LEVEL</code></h5></td>
+<td>0.8</td>
+<td><em><strong>Values: numerical, ranging between 0 and 1.</strong></em>
+
+<br>Set this to the [StochRSI](https://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochrsi) level you want to allow sell orders at.
+
+<code>RSI_METHOD</code> = oscillator: when set to 0.8, sell orders will only be placed when StochRSI is 0.8 or higher.
+
+<code>RSI_METHOD</code> = cross: when set to 0.8, sell orders will only be placed when StochRSI crosses under 0.8.</td>
+</tr>
+<tr>
+<td><h5><code>STOCHRSI_LENGTH</code></h5></td>
+<td>14</td>
+<td><em><strong>Values: numerical, represents a number of candlestick periods.</strong></em>
+
+<br>Set this to the number of candlestick periods you want to use for calculating StochRSI.
+</td>
+</tr>
+<tr>
+<td><h5><code>MFI_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will make sure Gunbot only sells when both strategy selling conditions and <code>MFI_BUY_LEVEL</code>/<code>MFI_SELL_LEVEL</code> are met.</td>
+</tr>
+<tr>
+<td><h5><code>MFI_BUY_LEVEL</code></h5></td>
+<td>30</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Defines the maximum [MFI](https://www.investopedia.com/terms/m/mfi.asp) level you want to allow buy orders at.
+
+When set to 30, buy orders will only be placed when MFI is between 0 and 30.</td>
+</tr>
+<tr>
+<td><h5><code>MFI_SELL_LEVEL</code></h5></td>
+<td>70</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Set this to the minimum [MFI](https://www.investopedia.com/terms/m/mfi.asp) level you want to allow sell orders at.
+
+For example: when set to 70, sell orders will only be placed when MFI is between 70 and 100.</td>
+</tr>
+<tr>
+<td><h5><code>MFI_LENGTH</code></h5></td>
+<td>14</td>
+<td><em><strong>Values: numerical, represents a number of candlestick periods.</strong></em>
+
+<br>Set this to the number of candlestick periods you want to use for calculating MFI.
+
+MFI is calculated using an array of the period close prices of <code>MFI_LENGTH</code>-1 candles and the last price.
+</td>
+</tr>
+<tr>
+<td><h5><code>ADX_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will enable [ADX](https://www.investopedia.com/terms/a/adx.asp) as a confirming indicator, only allowing trades when the trend strong enough to meet or exceeds the set <code>ADX_LEVEL</code>. 
+
+ADX measures both up- and downtrends, when DI + is lower than DI - prices are moving up (these values are visible in the logs). When DI - is lower than DI +, prices are moving down. The ADX value indicates the strength of the current up- or downtrend.</td>
+</tr>
+<tr>
+<td><h5><code>ADX_LEVEL</code></h5></td>
+<td>25</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Sets the minimum trend level that needs to be reached for orders to be allowed. This affects both buy and sell orders.
+
+When set to 25, trades will only be placed when ADX is between 25 and 100.</td>
+</tr>
+<tr>
+<td><h5><code>DI_PERIOD</code></h5></td>
+<td>14</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Sets the number of candles used to calculate ADX.</td>
+</tr>
+<tr>
+<td><h5><code>EMASPREAD</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Setting this to true will enable EMASPREAD as a confirming indicator for both buy and sell orders. The spread is calculated each cycle by subtracting the lowest EMA value from the highest EMA. 
+
+A buy signal occurs when EMA1 (slow EMA) is at least <code>EMAx</code> higher than EMA2 (fast EMA) and the EMASPREAD value starts to decrease (after having increased first). A sell signal occurs when EMA1 (slow EMA) is at least <code>EMAx</code> lower than EMA2 (fast EMA) and the EMASPREAD value starts to increase (after having decreased first).</td>
+</tr>
+<tr>
+<td><h5><code>EMAx</code></h5></td>
+<td>0.5</td>
+<td><em><strong>Values: numerical, represents a percentage.</strong></em>
+
+<br>Sets the minimum percentage difference between EMA1 and EMA2 for <code>EMASPREAD</code>.
+
+When set to 1, the spread must reach at least 1% before <code>EMASPREAD</code> can trigger a buy or sell.</td>
+</tr>
+<tr>
+<td><h5><code>EMA_LENGTH</code></h5></td>
+<td>50</td>
+<td><em><strong>Values: numerical, represents a number of candlestick periods.</strong></em>
+
+<br>Set this to the number of candlestick periods you want be available for calculating EMA1 and EMA2.
+</td>
+</tr>
+<tr>
+<td><h5><code>BTC_PND_PROTECTION</code></h5></td>
+<td>true</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+Setting this to true disables buy orders when there is too much price and volume pressure on BTC. This setting is dependent on <code>BTC_MONEY_FLOW</code>. Only use this if BTC pumps have a significant effect on your trading pair.</td>
+</tr>
+<tr>
+<td><h5><code>BTC_MONEY_FLOW</code></h5></td>
+<td>35</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Sets the value on the Money Flow Index (MFI) for BTC-USD that <code>BTC_PND_PROTECTION</code> disables orders for. As soon as MFI hits the set value or drops below it, <code>BTC_PND_PROTECTION</code> will be active.
+
+The default value of 35 indicates that the BTC-USD market is moving into oversold territory and might start pumping soon, no buy orders would be placed while BTC-USD MFI is between 35 and 0. As long as BTC-USD is the defined oversold territory, no orders will be placed.</tr>
+</tr>
+<tr>
+<td><h5><code>BTC_PND_PERIOD</code></h5></td>
+<td>14</td>
+<td><em><strong>Values: numerical, represents a number of candlestick periods.</strong></em>
+
+<br>Set this to the number of candlestick periods you want to use for calculating MFI for <code>BTC_PND_PROTECTION</code>.
+</td>
+</tr>
+<tr>
+<td><h5><code>SMAPERIOD</code></h5></td>
+<td>50</td>
+<td><em><strong>Values: numerical – represents a number of candlesticks.</strong></em>
+
+<br>This defines the number of periods used for calculating Bollinger Bands.</td>
+</tr>
+<tr>
+<td><h5><code>STDV</code></h5></td>
+<td>2</td>
+<td><em><strong>Values: numerical (recommended: between 1.9 and 2.1) - represents a multiplier value used in the Bollinger Bands calculation.</strong></em>
+
+<br>This value defines the multiplier used for calculating the lower and upper Bollinger Bands.</td>
+</tr>
+<tr>
+<td><h5><code>CANDLES_LENGTH</code></h5></td>
+<td>99</td>
+<td><em><strong>Values: numerical, represents a number of candlestick periods.</strong></em>
+
+<br>Set this to the number of candlestick periods you want Gunbot to pull from the exchange, which are available for calculating other indicators. Always make sure that this setting is high enough for other indicators to be properly calculated. Please be aware that exchanges won't always provide the number of specified candles, often it is less.
+</td>
+</tr>
+</tbody>
+</table>
+
+
+These indicator settings have no function for `emotionless` and act as placeholders. Do not remove them.
+
+| Parameter | Description |
+| --------- | ------------ |
+| `HIGH_BB` | Placeholder. |
+| `LOW_BB` | Placeholder. |
+| `SLOW_SMA` | Placeholder. |
+| `FAST_SMA` | Placeholder. |
+| `MACD_SHORT` | Placeholder. |
+| `MACD_LONG` | Placeholder. |
+| `MACD_SIGNAL` | Placeholder. |
+| `ATRX` | Placeholder. |
+| `ATR_PERIOD` | Placeholder. |
+| `KUMO_SENTIMENTS` | Placeholder. |
+| `TENKAN_PERIOD` | Placeholder. |
+| `KIJUN_PERIOD` | Placeholder. |
+| `SENKOUSPAN_PERIOD` | Placeholder. |
 
 
 
+### Dollar cost avg settings
+
+**This is not available for Gunbot Starter.**
+
+These settings can be used, but they are not tested and not intended for use with `emotionless`. Use at your own risk.
+
+Settings for using [[Double Up|Double up]].
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>DOUBLE_UP</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>When set to true, <code>DOUBLE_UP</code> will try to get rid of bags by averaging down. Works on all strategies. Averaging down can use up a lot of balance, make sure you have enough of your base currency available to cover each double up buy. Gunbot will start averaging down a bag according to your setting for <code>DU_METHOD</code>.
+
+Averaging down means that you buy more units at a lower price, bringing down the average price per unit.</td>
+</tr>
+<tr>
+<td><h5><code>DU_METHOD</code></h5></td>
+<td>HIGHBB</td>
+<td><em><strong>Values: HIGHBB or RSI</em>. 
+
+<br>This sets the trigger for placing buy orders with double up. 
+When set to <strong>HIGHBB</strong> Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in <code>HIGH_BB</code>) and the current price is a percentage below last bought price, as set in <code>DU_BUYDOWN</code>.
+
+<br>When set to <strong>RSI</strong>, buy orders will only be placed when the set <code>RSI_BUY_LEVEL</code> is reached and the current price is a percentage below last bought price, as set in <code>DU_BUYDOWN</code>.</td>
+</tr>
+<tr>
+<td><h5><code>DOUBLE_UP_CAP</code></h5></td>
+<td>1</td>
+<td><em><strong>Values: numerical - represents a ratio.</strong></em>
+
+<br>This defines the ratio to the pairs balance to be used for each consecutive buy when doubling up. Setting it to 0.5 would mean it uses a 0.5:1 ratio for averaging down. It is recommended to set this as high as you can afford, to increase your chance to actually average down and sell at profit. 
+
+Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 100 LTC, second will be 200 LTC, then 400 LTC, etc. Example with 0.5 ratio: initial buy of 100 LTC, first double up buy order is 50 LTC, then 75 LTC, then 112.5 LTC.</td>
+</tr>
+<tr>
+<td><h5><code>DU_CAP_COUNT</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical - represents a number.</strong></em>
+
+<br>Limits the amount of times a double up order can be placed for a pair. The default setting of 1 would limit double up to only 1 buy before it waits to sell. When you set this higher, the bot will invest more and will get a lower average bought price to get rid of your bags faster.</td>
+</tr>
+<tr>
+<td><h5><code>DU_BUYDOWN</code></h5></td>
+<td>2</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99 - represents a percentage.</strong></em>
+
+<br>The minimum price drop compared to the last bought price that needs to occur for double up buys to be placed.</td>
+</tr>
+<tr>
+<td><h5><code>RSI_DU_BUY</code></h5></td>
+<td>30</td>
+<td><em><strong>Values: numerical, ranging between 1 and 99.</strong></em>
+
+<br>Use this to specify the maximum RSI level for buying when <code>DU_METHOD</code> is set to RSI.</td>
+</tr>
+</tbody>
+</table>
 
 
+### Reversal trading settings
+
+**This is not available for Gunbot Starter.**
+These settings can be used, but they are not tested and not intended for use with `emotionless`. Use at your own risk.
+
+Relevant settings for [[reversal trading|Reversal-trading]] when using `emotionless` as buy or sell method.
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>RT_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>When set to true and prices drop, reversal trading will try to use the assets originally invested in your bag to accumulate more units, which can be sold for profit earlier than the original bag. When double up is enabled, RT will start when <code>DU_CAP_COUNT</code> is reached.</td>
+</tr>
+<tr>
+<td><h5><code>RT_GAIN</code></h5></td>
+<td>1.5</td>
+<td><em><strong>Values: numerical - represents a percentage.</strong></em>
+
+<br>Defines the percentage drop after initial buy or RT_BUY to trigger an RT_SELL. Make sure to set this higher then the spread between bid and ask to prevent unwanted buybacks.
+
+When set to 2 and the last buy had a price of 100, an RT_SELL occurs when price is 98 or lower. Reversal trading will then wait for prices to drop by <code>RT_BUY_LEVEL</code> and buy more units back. 
+
+When prices move upwards instead of downwards it can happen that the bag gets bought back at the break-even price.</td>
+</tr>
+<tr>
+<td><h5><code>RT_BUY_LEVEL</code></h5></td>
+<td>2</td>
+<td><em><strong>Values: numerical - represents a percentage.</strong></em>
+
+<br>This defines the percentage the price has to drop after RT_SELL to trigger RT_BUY.
+
+When set to 2 and the last RT_SELL happened at a price of 100, an RT_BUY occurs when price is 98 or lower. Reversal trading will then wait to sell for profit, or for another RT_SELL when prices keep dropping.</td>
+</tr>
+<tr>
+<td><h5><code>RT_SELL_UP</code></h5></td>
+<td>0.3</td>
+<td><em><strong>Values: numerical - represents a percentage above the last buy price.</strong></em>
+
+<br>This sets the starting point for trailing up an RT_SELL. Only works when <code>TM_RT_SELL</code> is enabled.
+
+When you set this to 1 and price increases 1% after an RT_BUY, sell trailing gets activated to place the next RT_SELL as high as possible. The sell range is configurable with <code>TRAIL_ME_RT_SELL_RANGE</code>.
+
+Optionally, you can use <code>RT_TREND_ENABLED</code> to only proceed with RT_SELL_UP when forecast trend indicates a strong uptrend.
+</td>
+</tr>
+<tr>
+<td><h5><code>RT_TREND_ENABLED</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Enables the use of trend forecast for placing RT_BUY or RT_SELL orders when using <code>TM_RT_SELL</code> and/or <code>TRAIL_ME_BUY</code>.
+
+The forecast trend indicator combines smacross, xtrend and the time series forecast to provide an indication of the strength of a trend. This can be used to only place RT_BUY or RT_SELL orders when there is respectively a strong down- or uptrend.
+</td>
+</tr>
+<tr>
+<td><h5><code>RT_ONCE</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false</strong></em>
+
+<br>Set this to true to only allow one full RT cycle (until final profit sell), after that the pair is set to not cycle again.
+
+At the end of the RT cycle, the pair <code>enabled</code> setting will be set to false.</td>
+</tr>
+<tr>
+<td><h5><code>RT_ONCE_AND_CONTINUE</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false</strong></em>
+
+<br>Set this to true to only allow one full RT cycle (until final profit sell), after that RT will be disabled to continue normal trading.
+
+At the end of the RT cycle, the <code>RT_ENABLED</code> setting will be set to false for the pair.</td>
+</tr>
+<tr>
+
+<td><h5><code>RT_MAXBAG_PROTECTION</code></h5></td>
+<td>10</td>
+<td><em><strong>Values: numerical - represents a percentage.</strong></em>
+
+<br>Sets the maximum difference between the average bought price and current price for starting RT. When the difference is bigger, RT orders won't be placed. This is used as a protection against starting reversal trading on bags that already dropped too much for the process to work effectively.</td>
+</tr>
+</tbody>
+</table>
 
 
+These reversal trading settings have no function for `emotionless` and act as placeholders. Do not remove them.
 
+| Parameter | Description |
+| --------- | ------------ |
+| `RT_BUYLVL1` | Placeholder. |
+| `RT_BUYLVL2` | Placeholder. |
+| `RT_BUYLVL3` | Placeholder. |
+| `RT_BUYLVL` | Placeholder. |
+| `RT_SELLLVL1` | Placeholder. |
+| `RT_SELLLVL2` | Placeholder. |
+| `RT_SELLLVL3` | Placeholder. |
+| `RT_SELLLVL` | Placeholder. |
+
+
+### TrailMe settings
+
+**This is not available for Gunbot Starter.**
+
+These settings can be used, but they are not tested and not intended for use with `emotionless`. Use at your own risk.
+
+Parameters to configure additional trailing for various types of orders.
+Trailing works just like it does for the [[TSSL strategy|TSSL]], the difference being the starting point of trailing. 
+
+Orders resulting from trailing are only placed when the main strategy criteria are met, and confirming indicators (if any) allow the order. All these conditions must occur in the same cycle.
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>TRAIL_ME_BUY</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Use this to enable tssl-style trailing after the normal strategy buy criteria are met.</td>
+</tr>
+<tr>
+<td><h5><code>TRAIL_ME_SELL</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Use this to enable tssl-style trailing after the normal strategy sell criteria are met.</td>
+</tr>
+<tr>
+<td><h5><code>TRAIL_ME_DU</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Use this to enable tssl-style trailing for double up orders.</td>
+</tr>
+<tr>
+<td><h5><code>TRAIL_ME_RT</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Use this to enable tssl-style trailing for RT_BUY orders.</td>
+</tr>
+<tr>
+<td><h5><code>TM_RT_SELL</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Use this to enable tssl-style trailing for RT_SELL orders above the last RT_BUY rate.</td>
+</tr>
+<tr>
+<td><h5><code>TRAIL_ME_BUY_RANGE</code></h5></td>
+<td>0.5</td>
+<td><em><strong>Values: numerical – represent a percentage.</strong></em>
+
+<br>This sets the buy range for TrailMe. Setting a range of 0.5% at a starting price of 0.1 would set a range between 0.0995 and 0.1005. As long as prices keep moving downwards, the range moves down along with the price. As soon as prices start going upward, the range freezes and a buy order is placed when the price crosses the upper boundary of the range. </td>
+</tr>
+<tr>
+<td><h5><code>TRAIL_ME_SELL_RANGE</code></h5></td>
+<td>0.5</td>
+<td><em><strong>Values: numerical – represent a percentage.</strong></em>
+
+<br>This sets the sell range for TrailMe. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. As long as prices keep moving upwards, the range moves up along with the price. As soon as prices start going downward, the range freezes and a sell order is placed when the prices crosses the lower boundary of the range.</td>
+</tr>
+<tr>
+<td><h5><code>TRAIL_ME_RT_SELL_RANGE</code></h5></td>
+<td>0.5</td>
+<td><em><strong>Values: numerical – represent a percentage.</strong></em>
+
+<br>This sets the sell range for TrailMe. Setting a range of 0.5% at a current price of 0.1 would set a range between 0.0995 and 0.1005. As long as prices keep moving upwards, the range moves up along with the price. As soon as prices start going downward, the range freezes and a sell order is placed when the prices crosses the lower boundary of the range.</td>
+</tr>
+</tbody>
+</table>
+
+
+### Misc settings
+
+
+Miscellaneous settings. 
+
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><h5><code>STOP_LIMIT</code></h5></td>
+<td>60</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Sets a stop limit to sell a coin at a calculated loss. After a stop limit sell order has been placed, the bot will go into buying mode after <code>TRADES_TIMEOUT</code> has passed and will buy again when market conditions meet your buying strategy.
+
+Setting a stop limit at 60 would make sure that all holdings for a coin are sold when 60% value is lost, compared to the averaged bought price. E.g. average bought price is 100, stop limit is executed at 40 and all assets are sold.</td>
+</tr>
+<tr>
+<td><h5><code>PANIC_SELL</code></h5></td>
+<td>false</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>When set to true, all coins will be sold at market value as soon as possible. This may incur losses!
+
+You should only enable this when you want to sell your current holdings immediately.</td>
+</tr>
+<tr>
+<td><h5><code>TRADES_TIMEOUT</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical – represent time in seconds.</strong></em>
+
+<br>This sets a timeout preventing any trades being placed for a pair after the last order. <code>TRADES_TIMEOUT</code> is also in effect after starting the bot. This setting affects both buy and sell orders. While the timeout is active trades will not be placed and you will see <code>Waiting to Trade - Safety Switch is on</code> in the logs.
+
+It is generally safe to maintain a timeout of 0 seconds, however you could increase the timeout when you want to force more time in between orders. </td>
+</tr>
+<tr>
+<td><h5><code>MIN_VOLUME_TO_BUY</code></h5></td>
+<td>0.001</td>
+<td><em><strong>Values: numerical – represents the total value of a coins holdings in base currency.</strong></em>
+
+<br>Sets a threshold for buy orders. Prevents orders from being placed when <code>TRADING_LIMIT</code> is lower than this value. Set this at least to the minimum trade size of your exchange.
+</td>
+</tr>
+<tr>
+<td><h5><code>MIN_VOLUME_TO_SELL</code></h5></td>
+<td>0.001</td>
+<td><em><strong>Values: numerical – represents the total value of a coins holdings in base currency.</strong></em>
+
+<br>Sets a threshold for sell orders lower than the exchange minimum trade size. If you own less than the set amount, sell orders will not be placed and Gunbot goes into buying mode. Set this at least to the minimum trade size of your exchange.
+
+When you hold 0.006 (in base currency) of a coin and have set <code>MIN_VOLUME_TO_SELL</code> to 0.01, Gunbot will not try to sell your current 0.006 balance because it is below the set threshold of 0.01, instead it will place another buy order first as soon as buying are met.</td>
+</tr>
+<tr>
+<td><h5><code>IGNORE_TRADES_BEFORE</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: unix timestamp in milliseconds (in GMT)</strong></em>
+
+<br>Optional parameter to force Gunbot to not consider any trades before the set timestamp. Only ever use this when you know what you are doing, and for example want to prevent RT from being started on a pair where the last sell order resulted in a loss.
+
+Use <a href="https://currentmillis.com/" class="uri">https://currentmillis.com/</a> to convert human readable time in GMT to unix timestamps, make sure to use the timestamp in milliseconds.</td>
+</tr>
+<tr>
+<td><h5><code>BOUGHT_PRICE</code></h5></td>
+<td>none</td>
+<td><em><strong>Values: numerical – represent a price in base currency.</strong></em>
+
+<br>Only to be used as an override for pairs. Use this to manually enter the last (or average) bought price when Gunbot can no longer retrieve it from the exchange, remove the override after a sell occured. Usually Gunbot will notify you in its logs when it could not retrieve a bought price and you need to override it. 
+
+There can be several reasons for the need to override: you deposited coins, you bought coins in a different base currency than you are currently trading, or previous buy orders happened so long ago that the exchange does not provide the order information anymore. Many exchanges don't provide order information on trades more than 30 days ago. </td>
+</tr>
+</tbody>
+</table>

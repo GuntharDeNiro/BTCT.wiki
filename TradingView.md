@@ -42,19 +42,121 @@ Orders placed by the TradingView add-on are placed as market orders.
 
 
 
-| Parameter                | Default Value | Description                                                  |
-| ------------------------ | ------------- | ------------------------------------------------------------ |
-| `TV_GAIN`                | 0.6           | *Values: numerical – represent a percentage.* Set a minimum gain in % that trades initiated by Tradingview must comply to. When sell orders are being placed by Tradingview that would have a lower gain than this value, Gunbot will not place the order. Use this to prevent selling at loss. |
-| `TV_TRADING_LIMIT_BUY`   | 0.001         | *Values: numerical – represent an amount in base currency..* This value defines the trading limit for buy orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `TV_TRADING_LIMIT_BUY_PYRAMID`   | 0.001         | *Values: numerical – represent an amount in base currency.* This value defines the trading limit for each pyramid buy order placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `TV_PYRAMID`             | true          | *Values: true or false.* Setting this value to true enables pyramid selling, the amount for each pyramid sell order is defined by `TV_TRADING_LIMIT_SELL`. |
-| `PYRAMID_BUY`            | true          | *Values: true or false.* Setting this value to true enables pyramid buying, the amount for each pyramid buy order is defined by `TV_TRADING_LIMIT_BUY_PYRAMID`. |
-| `TV_TRADING_LIMIT_SELL`  | 0.001         | *Values: numerical – represent an amount in base currency.* This value defines the trading limit for sell orders placed through Tradingview. The default value of 0.001 would place maximum orders of 0.001 BTC when used on a BTC_x pair. |
-| `TV_PROTECTION`          | true          | *Values: true or false.* When set to true Gunbot will check there is an overall profit before selling, as specified in TV_GAIN. When set to false, Gunbot will execute all TradingView without interfering with a custom strategy. |
-| `TV_STOPLOSS_PERCENTAGE` | 60            | *Values: numerical – represents a percentage.* Percentage below averaged bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner. |
-| `TV_TRADING_LIMIT_CAP`   | 0.9           | *Values: numerical – represents an amount in base currency.* The maximum amount of base currency to be invested in a pair. |
-| `RETRY_TV_ORDER`         | false         | *Values: true or false.*  Enable this when you have problems receiving multiple alerts. Gunbot will retry processing orders for 15 minutes until the order expires. |
-| `TV_TRADING_LIMIT_ALLIN` | false         | *Values: true or false.*  When set to true, each buy order will use all available base currency balance. |
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default Value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><h5><code>TV_GAIN</code></h5></td>
+<td>0.6</td>
+<td><strong><em>Values: numerical – represent a percentage.</strong></em> 
+
+<br>Set a minimum gain in % that trades initiated by Tradingview must comply to when <code>TV_PROTECTION</code> is enabled. 
+
+When Tradingview sell alerts are sent that would have a lower gain than this value, Gunbot will not place the order. Use this to prevent selling at loss.</td>
+</tr>
+<tr class="even">
+<td><h5><code>TV_TRADING_LIMIT_BUY</code></h5></td>
+<td>0.002</td>
+<td><strong><em>Values: numerical – represent an amount in base currency.</strong></em> 
+
+<br>This value defines the trading limit for each buy order placed through the add-on. 
+
+The default value of 0.002 would place maximum orders of 0.002 BTC when used on a BTC_x pair.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>TV_TRADING_LIMIT_BUY_PYRAMID</code></h5></td>
+<td>0.002</td>
+<td><strong><em>Values: numerical – represent an amount in base currency.</strong></em> 
+
+<br>This value defines the trading limit for each pyramid buy order placed through the add-on. 
+
+The default value of 0.002 would place maximum orders of 0.002 BTC when used on a BTC_x pair.</td>
+</tr>
+<tr class="even">
+<td><h5><code>TV_PYRAMID</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false.</strong></em> 
+
+<br>Setting this value to true enables pyramid selling, the amount for each pyramid sell order is defined by <code>TV_TRADING_LIMIT_SELL</code>.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>PYRAMID_BUY</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false.</strong></em> 
+
+<br>Setting this value to true enables pyramid buying, the amount for each pyramid buy order is defined by <code>TV_TRADING_LIMIT_BUY_PYRAMID</code>.</td>
+</tr>
+<tr class="even">
+<td><h5><code>TV_TRADING_LIMIT_SELL</code></h5></td>
+<td>0.002</td>
+<td><strong><em>Values: numerical – represent an amount in base currency.</strong></em> 
+
+<br>This value defines the trading limit for sell orders placed through the add-on. 
+
+The default value of 0.002 would place maximum orders of 0.002 BTC when used on a BTC_x pair.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>TV_PROTECTION</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false.</strong></em> 
+
+<br>When set to true Gunbot will check there is an overall profit before selling, as specified in <code>TV_GAIN</code>. 
+
+When set to false, Gunbot will execute all TradingView alerts without interfering with a custom strategy.</td>
+</tr>
+<tr class="even">
+<td><h5><code>TV_STOPLOSS_PERCENTAGE</code></h5></td>
+<td>60</td>
+<td><strong><em>Values: numerical – represents a percentage.</strong></em> 
+
+<br>Percentage below average bought price at which a sell signal should override TV_PROTECTION and sell in a stop-loss manner.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>TV_TRADING_LIMIT_CAP</code></h5></td>
+<td>0.002</td>
+<td><strong><em>Values: numerical – represents an amount in base currency.</strong></em> 
+
+<br>The maximum amount of base currency to be invested in a pair.</td>
+</tr>
+<tr class="even">
+<td><h5><code>RETRY_TV_ORDER</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false.</strong></em> 
+
+<br>Enable this when you have problems receiving multiple alerts. Gunbot will retry processing orders for 15 minutes until the order expires.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>TV_TRADING_LIMIT_ALLIN</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false.</strong></em> 
+
+<br>When set to true, each buy order will use all available base currency balance.</td>
+</tr>
+<tr class="even">
+<td><h5><code>TV_MVTS</code></h5></td>
+<td>0.001</td>
+<td><strong><em>Values: numerical – represents the total value of a coins holdings in base currency.</strong></em> 
+
+<br>Sets a threshold for sell orders, If you own less than the set amount, sell orders will not be placed and the bot goes into buying mode again.</td>
+</tr>
+<tr>
+<td><h5><code>TV_GB</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false.</strong></em> 
+
+<br>Enable this to run Gunbot strategies simultaneously with the TradingView add-on. This way buying and selling with Gunbot strategies or TradingView alerts can be mixed.
+
+The IMAP listener needs to be enabled to use this option.</td>
+</tr>
+</tbody>
+</table>
+
 
 
 
@@ -64,16 +166,57 @@ You need the IMAP settings to configure Gunbot to listen to TradingView signals,
 
 
 
-| Parameter            | Default Value                 | Description                                                  |
-| -------------------- | ----------------------------- | ------------------------------------------------------------ |
-| `enabled`            | false                         | Set this to true to enable the Tradingview plugin. You need to acquire a licence for this. |
-| `authorized_froms`   | [\"noreply@tradingview.com\"] | Set the Tradingview sender email address that you want to use. |
-| `user`               | YOUR_EMAIL_HERE               | Set your own email address here. This address listens for mails from Tradingview. |
-| `password`           | YOUR_PASSWORD_HERE            | Input the password for your own email address.               |
-| `host`               | imap.gmail.com                | The address of the IMAP server that the plugin needs to connect to. |
-| `port`               | 993                           | The port number for the IMAP server                          |
-| `tls`                | true                          | Defines if TLS encryption is used for the IMAP connection.   |
-| `rejectUnauthorized` | false                         |                                                              |
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Default Value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><h5><code>enabled</code></h5></td>
+<td>false</td>
+<td>Set this to true to enable the Tradingview plugin. You need to acquire a licence for this.</td>
+</tr>
+<tr class="even">
+<td><h5><code>authorized_froms</code></h5></td>
+<td>[&quot;<a href="mailto:noreply@tradingview.com">noreply@tradingview.com</a>&quot;]</td>
+<td>Set the Tradingview sender email address that you want to use.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>user</code></h5></td>
+<td>YOUREMAIL</td>
+<td>Set your own email address here. This address listens for mails from Tradingview.</td>
+</tr>
+<tr class="even">
+<td><h5><code>password</code></h5></td>
+<td>YOURPASSWORD</td>
+<td>Input the password for your own email address.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>host</code></h5></td>
+<td>imap.gmail.com</td>
+<td>The address of the IMAP server that the plugin needs to connect to.</td>
+</tr>
+<tr class="even">
+<td><h5><code>port</code></h5></td>
+<td>993</td>
+<td>The port number for the IMAP server.</td>
+</tr>
+<tr class="odd">
+<td><h5><code>tls</code></h5></td>
+<td>true</td>
+<td>Defines if TLS encryption is used for the IMAP connection.</td>
+</tr>
+<tr class="even">
+<td><h5><code>rejectUnauthorized</code></h5></td>
+<td>false</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 
 
@@ -95,8 +238,9 @@ Replace EXCHANGE in the examples with the exchange name where the trades should 
 
 ### Poloniex exclusive alerts
 
-- SHORT_POLONIEX_BTC-PIVX would send a short order for BTC-PIVX (margin trading only works on Poloniex)
-- LONG_POLONIEX_BTC-PIVX would send a long order for BTC-PIVX (margin trading only works on Poloniex)
+- SHORT_POLONIEX_BTC-PIVX would send a short order for BTC-PIVX 
+- LONG_POLONIEX_BTC-PIVX would send a long order for BTC-PIVX 
+- CLOSE_POLONIEX_BTC-PIVX closes an open margin position
 
 
 

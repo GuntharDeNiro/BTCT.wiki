@@ -1,31 +1,29 @@
 # Install Gunbot on Windows
 
-> Go to download page and get Gunbot XT Edition: https://github.com/GuntharDeNiro/BTCT/releases
->
-> Requisites like node.js and pm2 are bundled with Gunbot, you don't need to install these.
->
-> **[Installation video](#installation-video)**
-
-
-1. Unpack the release .zip file in a new folder
-2. Start running Gunthy GUI by double clicking **gunthy-gui.exe**
-3. Open `localhost:5000`  in a browser on the same system. (modern browsers recommended, preferably Chrome or Firefox)
+Go to download page and get the latest Gunbot release: https://github.com/GuntharDeNiro/BTCT/releases
 
 
 
 
-> Depending on your systems settings, you may need to add a firewall rule to allow for incoming and outgoing traffic on TCP port 5000.
+1. Unpack the release .zip file to a new folder
+2. Start running Gunbot by double clicking **gunthy.exe**
+3. Open `localhost:5000`  in a browser on the same system to access the Gunbot GUI (modern browsers recommended, preferably Chrome or Firefox)
 
 
 
-If you don't want to use Gunthy GUI, you can start running Gunbot core by starting `gunthy.exe`
+> Depending on your systems settings, you may need to add a firewall rule to allow for incoming traffic on TCP port 5000.
 
 
 
+Having problems? Reboot your computer, and try the exact steps again. Go to [[Troubleshooting|Troubleshooting]] if your problems persist.
 
-> Having problems? Reboot your computer, and try the exact steps again. Go to [[Troubleshooting|Troubleshooting]] if your problems persist.
+
+> **Security notice:** Gunbot is intended to run on your local system. Making the Gunbot GUI available from outside networks is inherently risky, only do so on your own responsibility. Considerable efforts went into securing the GUI, please understand that achieving 100% security is not realistic.
+
 
 
 ## Installation video
-![windows-installation](https://user-images.githubusercontent.com/2372008/34314841-5677bce0-e778-11e7-8ecf-fdad6caaa0dc.gif)
-**[higher resolution video](https://user-images.githubusercontent.com/2372008/34314841-5677bce0-e778-11e7-8ecf-fdad6caaa0dc.gif)**
+
+[[Watch video on Youtube|https://youtu.be/ZGDSZbYmWDc]]
+
+

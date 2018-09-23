@@ -1,31 +1,43 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot XT Edition v9.5.1**
->
-> **Includes GDAX support, reversal trading, new indicators (MACD, Stochastic, MFI), custom strategies, TrailMe!, a new GUI and more!**
+> **Latest stable version: Gunbot v10**
 >
 > This wiki is written for the latest stable release. 
 >
-> [[Changes in v9|New in 943]]
+> [[What's new in v10?|New in 10]]
 
 
+![charts](https://user-images.githubusercontent.com/2372008/43892916-a3c169b0-9bcd-11e8-878c-8010975df760.png)
 
-Gunbot is an easy to use, advanced crypto trading bot. You define your trading strategy and watch Gunbot do the trading for you. Enabling you to get up to hundreds of profitable trades per day, 24/7.
+
+<table>
+<thead>
+<tr class="header">
+<th>[[Supported exchanges|Supported exchanges]] </th>
+<th>[[Quickstart|quickstart]] </th>
+<th>[[Trading strategies|About Gunbot strategies]]</th>
+<th>[[Purchase Gunbot|Purchasing Gunbot]]</th>
+</tr>
+</thead>
+</table>
+
+
+**Gunbot is an easy to use, advanced crypto trading bot. You define your trading strategy and watch Gunbot do the trading for you. Enabling you to get up to hundreds of profitable trades per day, 24/7.**
+
 
 For security reasons, Gunbot runs on your local computer or your server only. This way your trading API secret stays private, and nobody can influence your trading.
 
+
 No need for a subscription, a one time fee gets you lifetime support and software updates.
 
-Gunbot is used by thousands of users and has an awesome community  :heart:
 
-**We aim to build the perfect money machine.**
+Gunbot is used by thousands of users and has an awesome community :heart:
 
-
-
+*We aim to build the perfect money machine.*
 
 
 
-**DISCLAIMER:** We suggest everyone to read this wiki, even if you don't want to buy Gunbot: the algorithms this bot uses, can be applied to manual trading as well, so if you want to get started with altcoins trading, read this carefully and you will get a profit in a very short time. The difference between manual trading and trading with Gunbot is the ability to trade and make profit 24/7, even when you sleep.
+**DISCLAIMER:** The information provided on this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of advice, and you should not treat any of the wiki's content as such. Gunbot does not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisory before making any investment decision. Gunbot will not be held responsible for the investment decisions you make based on the information published on this wiki. 
 
 
 Project origin: [BitcoinTalk thread](https://bitcointalk.org/index.php?topic=1715214.0).

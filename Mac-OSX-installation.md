@@ -1,0 +1,32 @@
+# Install Gunbot on Mac
+
+Go to download page and get the latest Gunbot release: https://github.com/GuntharDeNiro/BTCT/releases
+
+
+
+1. Unpack the release .zip file to a new folder. 
+
+
+2. Start running Gunbot with the following command from a terminal in your Gunbot folder. Keep this terminal window open.
+
+   `./gunthy-macos`
+
+   
+3. Open `localhost:5000` in a browser on the same system to access the Gunbot GUI (modern browsers recommended, preferably Chrome or Firefox)
+
+
+
+
+> Depending on your systems settings, you may need to add a firewall rule to allow for incoming traffic on TCP port 5000.
+
+
+Having problems? Reboot your computer, and try the exact steps again. Go to [[Troubleshooting|Troubleshooting]] if your problems persist.
+
+
+> **Security notice:** Gunbot is intended to run on your local system. Making the Gunbot GUI available from outside networks is inherently risky, only do so on your own responsibility. Considerable efforts went into securing the GUI, please understand that achieving 100% security is not realistic.
+
+
+## Installation video
+
+[[Watch video on Youtube|https://youtu.be/W2dArdu8jus]]
+

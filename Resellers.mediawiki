@@ -44,7 +44,20 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | colspan="3" |
 |-
 
+| style="width: 25%" | '''Gunthy username'''
+<br>
 
+[https://gunthy.org/forum/index.php?action=profile;u=3543 alexchu]
+| style="width: 25%" | '''Telegram username'''
+<br>
+
+[https://telegram.me/AlexChu85 @AlexChu85]
+| style="width: 50%" | 
+* '''Thread/Website:''' [http://gunbotstore.com gunbotstore.com] / [https://t.me/Gunbot_Store Telegram group] / [https://www.youtube.com/channel/UCCCB1gwfESvkQAPbaQuqJDQ Youtube] / [https://www.facebook.com/gunbotstore Facebook]
+* '''Languages:''' English, Vietnamese
+|-
+| colspan="3" |
+|-
 
 | style="width: 25%" | '''Gunthy username'''
 <br>
@@ -53,11 +66,11 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/GunbotNL_support @GunbotNL_support]<br>
+[https://telegram.me/BitcoinDatabaseNL @BitcoinDatabaseNL]<br>
 
 | style="width: 50%" | 
-* '''Thread/Website:''' [https://gunbot.app/ gunbot.app (EN)] / [https://gunbot.nl gunbot.nl (NL)] / [https://t.me/GunbotNL_support Telegram group (NL)] / [https://t.me/gunbotappsupport Telegram group (EN)]
-* '''Languages:''' Dutch (Nederlands), English, German
+* '''Thread/Website:''' [https://tradingbotshop.com/ tradingbotshop.com (EN)] / [https://tradingbotshop.nl/ tradingbotshop.nl (NL)] / [https://t.me/GunbotNL Telegram group]
+* '''Languages:''' Dutch (Nederlands), English
 |-
 | colspan="3" |
 |-
@@ -102,9 +115,9 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/Cryptodailytradingofficial @Cryptodaily<br>tradingofficial]<br>[https://telegram.me/dobcrypto @dobcrypto]<br>[https://telegram.me/Nova_tec @Nova_tec]
+[https://telegram.me/Cryptodailytradingofficial @Cryptodaily<br>tradingofficial]<br>[https://telegram.me/dobcrypto @dobcrypto]
 | style="width: 50%" | 
-* '''Thread/Website:''' [http://www.cryptodailytrading.com/ cryptodailytrading.com] / [https://gunbot.store/ gunbot.store] / [https://gunbot-store.com gunbot-store.com] / [https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w Telegram group] 
+* '''Thread/Website:''' [http://www.cryptodailytrading.com/ cryptodailytrading.com] / [https://gunbot.store/ gunbot.store] / [https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w Telegram group]
 * '''Languages:''' French, English, Dutch, Russian
 |-
 | colspan="3" |
@@ -115,13 +128,18 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 Gunbot Originals
 | style="width: 25%" | '''Telegram username'''
 <br>
+[https://telegram.me/CaptainCorporate @CaptainCorporate]<br>
+[https://telegram.me/okkies @okkies]<br>
 [https://telegram.me/KryptoGB @KryptoGB]<br>
+[https://telegram.me/GuyTheGuy @GuyTheGuy]<br>
+[https://telegram.me/VCMen @VCMen]<br>
 [https://telegram.me/Soyab007 @Soyab007]<br>
+[https://telegram.me/fuathanOfficialGunBotSeller @fuathanOfficial<br>GunBotSeller]<br>
 [https://telegram.me/TruthBlitz @TruthBlitz]
-
+[https://telegram.me/AlexChu85 @AlexChu85]
 | style="width: 50%" | 
 * '''Thread/Website:''' [https://discord.gg/ue8eCyD Gunbot Originals Discord]
-* '''Languages:''' English, Vietnamese
+* '''Languages:''' English, Turkish, Spanish, Vietnamese
 |-
 | colspan="3" |
 |-
@@ -186,17 +204,11 @@ Gunbot University<br>
 <br>
 
 [https://telegram.me/NarKotix @NarKotix]<br>
-[https://telegram.me/cryptosticks @cryptosticks]<br>
-[https://telegram.me/CaptainCorporate @CaptainCorporate]<br>
-[https://telegram.me/okkies @okkies]<br>
-[https://telegram.me/GuyTheGuy @GuyTheGuy]<br>
-[https://telegram.me/VCMen @VCMen]<br>
-[https://telegram.me/fuathanOfficialGunBotSeller @fuathanOfficial<br>GunBotSeller]<br>
-[https://telegram.me/AlexChu85 @AlexChu85]
+[https://telegram.me/cryptosticks @cryptosticks]
 
 | style="width: 50%" | 
-* '''Links:''' [http://www.gunbotreseller.com/ gunbotreseller.com] / [https://t.me/gunbotresellers Telegram group] 
-* '''Languages:''' English, Turkish, Spanish
+* '''Thread/Website:''' [http://www.gunbotreseller.com/ gunbotreseller.com] 
+* '''Languages:''' English
 |-
 | colspan="3" |
 |-
@@ -210,7 +222,7 @@ Gunbot University<br>
 
 [https://telegram.me/boekenbox @boekenbox] <br> [https://telegram.me/medeeiros @medeeiros]
 | style="width: 50%" | 
-* '''Links:''' [https://www.awesome-gunbot.com/ awesome-gunbot.com]
+* '''Thread/Website:''' [https://www.awesome-gunbot.com/ awesome-gunbot.com]
 * '''Languages:''' English, German, Dutch
 |-
 | colspan="3" |

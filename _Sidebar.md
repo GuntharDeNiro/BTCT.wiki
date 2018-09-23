@@ -1,4 +1,4 @@
-**[[Home|Home]]**
+**[[Home|Home]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *[[Portuguese wiki|Home_pt]]*
 
 * **How to get Gunbot**
   - [[Purchasing Gunbot|Purchasing Gunbot]]
@@ -7,36 +7,41 @@
   - [[Supported exchanges|Supported exchanges]] ​
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[What's new in v9?|New in 943]]
-  - [[Windows installation|Windows installation]]
-  - [[Mac OSX installation|Max OSX installation]]
-  - [[Linux installation|Linux installation]]
-  - [[ARM installation|ARM installation]]
+  - [[What's new in v10?|New in 10]]
+  - [[Installation |Installing-upgrading]]
+  - [[Troubleshooting|Troubleshooting]]
 * **Configuration**
-  - [[Using Gunthy GUI|Using Gunthy GUI]] 
-  - [[Configuring Gunbot|Configuring Gunbot]] 
-  - [[Example of using setups|Example of using setups]]  
+  - [[Using Gunbot GUI|Using Gunbot GUI]] 
+  - [[Gunbot settings|Gunbot settings]] 
   - [[Advanced usage|Advanced usage]]
 * **Trading strategies**
   - [[About Gunbot strategies|About Gunbot strategies]]
+  - [[ADX|ADX]]
+  - [[ATRTS|ATRTS]]
   - [[Bollinger Bands|Bollinger Bands]]
+  - [[Bollinger Bands (TA)|Bollinger Bands TA]]
+  - [[EMAspread|EMAspread]] 
   - [[Emotionless|Emotionless]] 
   - [[Gain|Gain]]
   - [[Ichimoku|Ichimoku]] 
+  - [[MACD|MACD]]
+  - [[MACDH|MACDH]]
   - [[PingPong|PingPong]]
   - [[StepGain|StepGain]]
+  - [[SMAcross|SMAcross]]
   - [[Trailing stop - stop limit|TSSL]]
-  - [[Custom strategies (beta)|custom-strategies]]
+  - [[Time series analysis|TSA]]
 * **Various**  
-  - [[Candlestick period|Candlestick period]]
   - [[Reversal trading|Reversal trading]]
+  - [[Double Up|Double up]]
   - [[Logs|logs]]
   - [[Handling bags|Handling bags]]
+  - [[Acronyms|Acronyms]]   
+  - [[Candlestick period|Candlestick period]]
 * **Add-ons**
   - [[TradingView|TradingView]]
+  - [[Backtesting|Backtesting]]
   - [[Cryptosight|Cryptosight]]
-* **Troubleshooting**
-  - [[Troubleshooting|Troubleshooting]]
 * **Community Resources**
   - [[Community Recommended Resources|Resources]]
 
