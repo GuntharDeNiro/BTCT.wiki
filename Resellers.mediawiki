@@ -53,10 +53,10 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 | style="width: 25%" | '''Telegram username'''
 <br>
 
-[https://telegram.me/BitcoinDatabaseNL @BitcoinDatabaseNL]<br>
+[https://telegram.me/GunbotNL_support @GunbotNL_support]<br>
 
 | style="width: 50%" | 
-* '''Thread/Website:''' [https://gunbot.app/ gunbot.app (EN)] / [https://tradingbotshop.nl/ tradingbotshop.nl (NL)] / [https://t.me/GunbotNL Telegram group]
+* '''Thread/Website:''' [https://gunbot.app/ gunbot.app (EN)] / [https://gunbot.nl gunbot.nl (NL)] / [https://t.me/GunbotNL_support Telegram group (NL)] / [https://t.me/gunbotappsupport Telegram group (EN)]
 * '''Languages:''' Dutch (Nederlands), English, German
 |-
 | colspan="3" |
