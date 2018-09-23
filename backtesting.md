@@ -111,7 +111,7 @@ To see the "console" readings open the Data Window and hover mouse over a candle
 
 
 
-The "Gunbot Tuners Companion" script is used for visually tuning the indicators which cannot be shown on the main chart window. It has it's own Gear icon where you will change it's settings. Once you have visually satisfactory settings, enter those same settings into the Gunbot Deluxe Tuners BE script settings to see how they perform.
+The "Gunbot Tuners Companion" script is used for visually tuning the indicators which cannot be shown on the main chart window. It has it's own Gear icon where you will change it's settings. Once you have visually satisfactory settings, enter those same settings into the "Gunbot Deluxe Tuners BE" script settings to see how they perform.
 
 ![step 13 gtc](https://user-images.githubusercontent.com/2372008/45930662-58f63c80-bf63-11e8-97e6-59555eb5d9cf.png)
 
