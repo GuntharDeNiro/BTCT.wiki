@@ -459,9 +459,9 @@ The following options exist for configuring exchange keys. Only fill in those th
 <tr>
 <td><h5><code>delay</code></h5></td>
 <td>1</td>
-<td><strong><em>Values: numerical – represents a multiplier value used in the formula to delay the bot.</strong></em> 
+<td><strong><em>Values: numerical – represents time in seconds.</strong></em> 
 
-<br>Exchange specific delay. Bot will delay processing a new pair for a random amount of milliseconds. Formula: random value between 200 and 400 ms * BOT_DELAY.
+<br>Bot will delay processing a new pair for a set amount of seconds.
 
 Useful for when Gunbot requests data faster than the exchange API is allowing you to do. As the needed delay depends on the amount of pairs and the speed your system needs to cycle pairs, there are no recommended values. 
 
