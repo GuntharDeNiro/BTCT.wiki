@@ -29,7 +29,7 @@ Gunbot Standard edition and higher: https://github.com/GuntharDeNiro/BTCT/releas
 
 Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
-In case you have a license for Gunbot Lite edition: use the software package as provided by your reseller - there is no public download link for Gunbot Lite.
+
 
 
 
