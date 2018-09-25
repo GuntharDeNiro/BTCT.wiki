@@ -5,231 +5,149 @@ This is the only complete list of all authorized Gunbot resellers. You can apply
 
 This list is regularly updated. Do not trust any reseller who is not on this list!
 
+<table>
+<thead>
+<tr class="header">
+<th><b>Forum</b></th>
+<th>|</th>
+<th><b>Telegram</b></th>
+<th>|</th>
+<th><b>Links</b></th>
+<th>|</th>
+<th><b>Languages</b></th>
+</tr>
+</thead>
+<tbody>
 
-{| class="wikitable"
-! colspan="3" | 
-|-
-|-
-| colspan="3" |
-|-
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=2459">3KyNoX</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/eKyNoX">@eKyNoX</a></td>
+<td>|</td>
+<td><a href="http://noxen.net/">noxen.net</a></td>
+<td>|</td>
+<td>French, English</td>
+</tr>
 
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=1494">Aitor</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/AitorRuiz">@AitorRuiz</a></td>
+<td>|</td>
+<td><a href="https://gunbot.shop/">gunbot.shop</a> / <a href="https://www.gunbots.com/">gunbots.com</a> / <a href="https://gunbot.es/">gunbot.es</a></td>
+<td>|</td>
+<td>Español, English, Portuguese, Vietnamese</td>
+</tr>
 
-| style="width: 25%" | '''Gunthy username'''
-<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5263">Bitcoin<br>DatabaseNL</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/GunbotNL_support">@GunbotNL<br>_support</a></td>
+<td>|</td>
+<td><a href="https://gunbot.app/">gunbot.app (EN)</a> / <a href="https://gunbot.nl">gunbot.nl (NL)</a> / <a href="https://t.me/GunbotNL_support">Telegram group (NL)</a> / <a href="https://t.me/gunbotappsupport">Telegram group (EN)</a></td>
+<td>|</td>
+<td>Dutch (Nederlands), English, German</td>
+</tr>
 
-[https://gunthy.org/forum/index.php?action=profile;u=2459 3KyNoX]
-| style="width: 25%" | '''Telegram username'''
-<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">Cat</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
+<td>|</td>
+<td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a></td>
+<td>|</td>
+<td>English</td>
+</tr>
 
-[https://telegram.me/eKyNoX @eKyNoX]
-| style="width: 50%" | 
-* '''Thread/Website:''' [http://noxen.net/ noxen.net]
-* '''Languages:''' French, English
-|-
-| colspan="3" |
-|-
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=4535">coinrebels</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/coinrebels">@coinrebels</a> / <a href="https://telegram.me/gunbotcom">@gunbotcom</a></td>
+<td>|</td>
+<td><a href="http://www.coinrebels.com/">coinrebels.com</a> / <a href="http://www.gunbot.com/">gunbot.com</a></td>
+<td>|</td>
+<td>English</td>
+</tr>
 
-| style="width: 25%" | '''Gunthy username'''
-<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=16">criptonauta</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/Criptonauta">@Criptonauta</a></td>
+<td>|</td>
+<td><a href="https://gunbot.com.br/">gunbot.com.br</a></td>
+<td>|</td>
+<td>Portuguese, English, Spanish</td>
+</tr>
 
-[https://gunthy.org/forum/index.php?action=profile;u=1494 Aitor]
-| style="width: 25%" | '''Telegram username'''
-<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5369">Cryptodaily<br>trading</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=1814">Fresh Money</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=5">dobcrypto</a></td>
+<td>|</td>
+<td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a> / <a href="https://telegram.me/Nova_tec">@Nova_tec</a></td>
+<td>|</td>
+<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot.store/">gunbot.store</a> / <a href="https://gunbot-store.com">gunbot-store.com</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a></td>
+<td>|</td>
+<td>French, English, Dutch, Russian</td>
+</tr>
 
-[https://telegram.me/AitorRuiz @AitorRuiz]
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://gunbot.shop/ gunbot.shop] / [https://www.gunbots.com/ gunbots.com] / [https://gunbot.es/ gunbot.es]
-* '''Languages:''' Español, English, Portuguese, Vietnamese
-|-
-| colspan="3" |
-|-
+<tr>
+<td>N/A</td>
+<td>|</td>
+<td><a href="https://telegram.me/KryptoGB">@KryptoGB</a> / <a href="https://telegram.me/Soyab007">@Soyab007</a> / <a href="https://telegram.me/TruthBlitz">@TruthBlitz</a></td>
+<td>|</td>
+<td><a href="https://discord.gg/ue8eCyD">Gunbot Originals Discord</a></td>
+<td>|</td>
+<td>English, Vietnamese</td>
+</tr>
 
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=171">cw</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=1757">x-online</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/Cryptowally">@Cryptowally</a> / <a href="https://telegram.me/PoyTB">@PoyTB</a></td>
+<td>|</td>
+<td><a href="https://gunbotuniversity.com/">gunbotuniversity.com</a></td>
+<td>|</td>
+<td>English</td>
+</tr>
 
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=1659">Exquitas</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=21">Swordfish85</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/exquitas">@exquitas</a> / <a href="https://telegram.me/Sword_Fish">@Sword_Fish</a></td>
+<td>|</td>
+<td><a href="https://www.crypto-tradingbot.com/">crypto-tradingbot.com</a></td>
+<td>|</td>
+<td>English, French, German, Luxembourgish</td>
+</tr>
 
-| style="width: 25%" | '''Gunthy username'''
-<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=70">leeview</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/leeview">@leeview</a></td>
+<td>|</td>
+<td><a href="https://gunthy.org/forum/index.php/topic,656.0.html">Thread</a> / <a href="https://thecryptobot.com/">TheCryptoBot.com</a> / <a href="https://gunbot.cc/">gunbot.cc</a></td>
+<td>|</td>
+<td>English</td>
+</tr>
 
-[https://gunthy.org/forum/index.php?action=profile;u=5263 BitcoinDatabaseNL]
-| style="width: 25%" | '''Telegram username'''
-<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=1068">NarKotix</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=1821">cryptosticks</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/NarKotix">@NarKotix</a> / <a href="https://telegram.me/cryptosticks">@cryptosticks</a> / <a href="https://telegram.me/CaptainCorporate">@Captain<br>Corporate</a> / <a href="https://telegram.me/okkies">@okkies</a> / <a href="https://telegram.me/GuyTheGuy">@GuyTheGuy</a> / <a href="https://telegram.me/VCMen">@VCMen</a> / <a href="fuathanOfficialGunBotSeller">@fuathanOfficial<br>GunBotSeller</a> / <a href="AlexChu85">@AlexChu85</a></td>
+<td>|</td>
+<td><a href="http://www.gunbotreseller.com/">gunbotreseller.com</a> / <a href="https://t.me/gunbotresellers">Telegram group</a></td>
+<td>|</td>
+<td>English, Turkish, Spanish, Dutch</td>
+</tr>
 
-[https://telegram.me/GunbotNL_support @GunbotNL_support]<br>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=259">pim</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/boekenbox">@boekenbox</a> / <a href="https://telegram.me/medeeiros">@medeeiros</a></td>
+<td>|</td>
+<td><a href="https://www.awesome-gunbot.com/">awesome-gunbot.com</a></td>
+<td>|</td>
+<td>English, German, Dutch</td>
+</tr>
 
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://gunbot.app/ gunbot.app (EN)] / [https://gunbot.nl gunbot.nl (NL)] / [https://t.me/GunbotNL_support Telegram group (NL)] / [https://t.me/gunbotappsupport Telegram group (EN)]
-* '''Languages:''' Dutch (Nederlands), English, German
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=60 Cat]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/GrumpyKitty @GrumpyKitty]
-| style="width: 50%" | 
-* '''Thread/Website:''' [http://gunbot.eu/ gunbot.eu] / [http://gunbot.uk/ gunbot.uk] 
-* '''Languages:''' English
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=4535 coinrebels]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/coinrebels @coinrebels]<br>
-[https://telegram.me/gunbotcom @gunbotcom]
-| style="width: 50%" | 
-* '''Thread/Website:''' [http://www.coinrebels.com/ coinrebels.com] / [http://www.gunbot.com/ gunbot.com] 
-* '''Languages:''' English
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=16 criptonauta]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/Criptonauta @Criptonauta]
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://gunbot.com.br/ gunbot.com.br]
-* '''Languages:''' Portuguese, English, Spanish
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=5369 Cryptodailytrading]<br>
-[https://gunthy.org/forum/index.php?action=profile;u=1814 Fresh Money]<br>
-[https://gunthy.org/forum/index.php?action=profile;u=5 dobcrypto]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/Cryptodailytradingofficial @Cryptodaily<br>tradingofficial]<br>[https://telegram.me/dobcrypto @dobcrypto]<br>[https://telegram.me/Nova_tec @Nova_tec]
-| style="width: 50%" | 
-* '''Thread/Website:''' [http://www.cryptodailytrading.com/ cryptodailytrading.com] / [https://gunbot.store/ gunbot.store] / [https://gunbot-store.com gunbot-store.com] / [https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w Telegram group] 
-* '''Languages:''' French, English, Dutch, Russian
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-Gunbot Originals
-| style="width: 25%" | '''Telegram username'''
-<br>
-[https://telegram.me/KryptoGB @KryptoGB]<br>
-[https://telegram.me/Soyab007 @Soyab007]<br>
-[https://telegram.me/TruthBlitz @TruthBlitz]
-
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://discord.gg/ue8eCyD Gunbot Originals Discord]
-* '''Languages:''' English, Vietnamese
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-Gunbot University<br>
-[https://gunthy.org/forum/index.php?action=profile;u=171 cw]<br>
-[https://gunthy.org/forum/index.php?action=profile;u=1757 x-online]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/Cryptowally @Cryptowally]<br>
-[https://telegram.me/PoyTB @PoyTB]
-
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://gunbotuniversity.com/ Gunbot University]
-* '''Languages:''' English
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=1659 Exquitas]<br>
-[https://gunthy.org/forum/index.php?action=profile;u=21 Swordfish85]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/exquitas @exquitas]<br>
-[https://telegram.me/Sword_Fish @Sword_Fish]
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://www.crypto-tradingbot.com/ crypto-tradingbot.com]
-* '''Languages:''' English, French, German, Luxembourgish
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=70 leeview]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/leeview @leeview]
-| style="width: 50%" | 
-* '''Thread/Website:''' [https://gunthy.org/forum/index.php/topic,656.0.html Thread] / [https://thecryptobot.com/ TheCryptoBot.com] / [https://gunbot.cc/ gunbot.cc]
-* '''Languages:''' English
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=1068 NarKotix]<br>
-[https://gunthy.org/forum/index.php?action=profile;u=1821 cryptosticks]<br>
-
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/NarKotix @NarKotix]<br>
-[https://telegram.me/cryptosticks @cryptosticks]<br>
-[https://telegram.me/CaptainCorporate @CaptainCorporate]<br>
-[https://telegram.me/okkies @okkies]<br>
-[https://telegram.me/GuyTheGuy @GuyTheGuy]<br>
-[https://telegram.me/VCMen @VCMen]<br>
-[https://telegram.me/fuathanOfficialGunBotSeller @fuathanOfficial<br>GunBotSeller]<br>
-[https://telegram.me/AlexChu85 @AlexChu85]
-
-| style="width: 50%" | 
-* '''Links:''' [http://www.gunbotreseller.com/ gunbotreseller.com] / [https://t.me/gunbotresellers Telegram group] 
-* '''Languages:''' English, Turkish, Spanish
-|-
-| colspan="3" |
-|-
-
-| style="width: 25%" | '''Gunthy username'''
-<br>
-
-[https://gunthy.org/forum/index.php?action=profile;u=259 pim]
-| style="width: 25%" | '''Telegram username'''
-<br>
-
-[https://telegram.me/boekenbox @boekenbox] <br> [https://telegram.me/medeeiros @medeeiros]
-| style="width: 50%" | 
-* '''Links:''' [https://www.awesome-gunbot.com/ awesome-gunbot.com]
-* '''Languages:''' English, German, Dutch
-|-
-| colspan="3" |
-|-
-
-|}
-
+</tbody>
+</table>
