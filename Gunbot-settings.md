@@ -6,7 +6,7 @@
 All Gunbot settings are done in a single file named “config.js”. This is where you set up your exchange API keys, add pairs and define your strategies. When the config file is overwritten while Gunbot is running, the changed settings will be loaded automatically. Below you'll find detailed explanations of all the options in the configuration file.
 
 
-Make sure that no parameters are removed when setting it up. Make sure the JSON-formatting stays intact. Test for syntax errors on https://jsonlint.com, *always remove your API keys before validating JSON syntax on a web service!*
+Make sure that no parameters are removed when setting it up. Make sure the JSON-formatting stays intact. Test for syntax and parameter errors on https://gunbot.tools
 
 
 

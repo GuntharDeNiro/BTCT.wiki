@@ -1,6 +1,8 @@
 # Install Gunbot on Windows
 
-Go to download page and get the latest Gunbot release: https://github.com/GuntharDeNiro/BTCT/releases
+Download your copy of Gunbot: 
+Gunbot Standard edition and higher: https://github.com/GuntharDeNiro/BTCT/releases
+Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 
 
