@@ -24,7 +24,9 @@ This guide describes the essential steps to get up and running with Gunbot, usin
 ## 1. Download Gunbot
 
 Download your copy of Gunbot: 
+
 Gunbot Standard edition and higher: https://github.com/GuntharDeNiro/BTCT/releases
+
 Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 In case you have a license for Gunbot Lite edition: use the software package as provided by your reseller - there is no public download link for Gunbot Lite.
