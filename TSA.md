@@ -690,7 +690,9 @@ Example with ratio of 1: initial buy of 100 LTC, first double up buy order is 10
 <td>0</td>
 <td><em><strong>Values: numerical - represents a number.</strong></em>
 
-<br>Limits the amount of times a double up order can be placed for a pair. The default setting of 1 would limit double up to only 1 buy before it waits to sell. When you set this higher, the bot will invest more and will get a lower average bought price to get rid of your bags faster.</td>
+<br>Sets the maximum number of times double up orders may be placed.
+
+<br>When set to 1, a maximum number of 1 double up orders will be placed to average down. When you set this higher, double up can place more orders and has a higher chance of effectively averaging down and come closer to a profitable exit point each time it places a double up order.</td>
 </tr>
 <tr>
 <td><h5><code>DU_BUYDOWN</code></h5></td>
