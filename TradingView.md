@@ -63,7 +63,7 @@ When Tradingview sell alerts are sent that would have a lower gain than this val
 <tr class="even">
 <td><h5><code>TV_TRADING_LIMIT_BUY</code></h5></td>
 <td>0.002</td>
-<td><strong><em>Values: numerical – represent an amount in base currency.</strong></em> 
+<td><strong><em>Values: numerical – represents an amount in base currency.</strong></em> 
 
 <br>This value defines the trading limit for each buy order placed through the add-on. 
 
@@ -72,7 +72,7 @@ The default value of 0.002 would place maximum orders of 0.002 BTC when used on 
 <tr class="odd">
 <td><h5><code>TV_TRADING_LIMIT_BUY_PYRAMID</code></h5></td>
 <td>0.002</td>
-<td><strong><em>Values: numerical – represent an amount in base currency.</strong></em> 
+<td><strong><em>Values: numerical – represents an amount in base currency.</strong></em> 
 
 <br>This value defines the trading limit for each pyramid buy order placed through the add-on. 
 
@@ -95,7 +95,7 @@ The default value of 0.002 would place maximum orders of 0.002 BTC when used on 
 <tr class="even">
 <td><h5><code>TV_TRADING_LIMIT_SELL</code></h5></td>
 <td>0.002</td>
-<td><strong><em>Values: numerical – represent an amount in base currency.</strong></em> 
+<td><strong><em>Values: numerical – represents an amount in base currency.</strong></em> 
 
 <br>This value defines the trading limit for sell orders placed through the add-on. 
 

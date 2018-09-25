@@ -230,7 +230,7 @@ Configure balance related settings for your strategy.
 <tr>
 <td><h5><code>TRADING_LIMIT</code></h5></td>
 <td>0.002</td>
-<td><em><strong>Values: numerical – represent an amount in base currency.</strong></em>
+<td><em><strong>Values: numerical – represents an amount in base currency.</strong></em>
 
 <br>This value defines the trading limit for each buy order. Make sure to always set this higher than <code>MIN_VOLUME_TO_BUY</code> & <code>MIN_VOLUME_TO_SELL</code>.
 
@@ -272,7 +272,7 @@ Trading fees are reflected in the average bought price. Exchanges only calculate
 <tr>
 <td><h5><code>FUNDS_RESERVE</code></h5></td>
 <td>0.0001</td>
-<td><em><strong>Values: numerical – represent an amount in base currency.</strong></em>
+<td><em><strong>Values: numerical – represents an amount in base currency.</strong></em>
 
 <br>Sets an amount of base currency that will not be traded. For a BTC-x pair, funds in BTC would be reserved according to this setting. For ETH- pairs ETH would be reserved, etc. It is recommended to use the same value for all pairs of the same base currency you run.
 
