@@ -219,7 +219,7 @@ When set to 10, this means that the price needs to be at least 10 percent below 
 <td>0.6</td>
 <td><em><strong>Values: numerical – represents a percentage.</strong></em>
 
-<br>Defines the first level below the last sell price to be considered for buying. Only used when <code>RT_SELLLVL</code> is set to 1.
+<br>Defines the first level below the last sell price to be considered for selling. Only used when <code>RT_SELLLVL</code> is set to 1.
 
 When set to 1, this means that the price needs to be at least 1 percent below the last sell price.
 </td>
@@ -229,7 +229,7 @@ When set to 1, this means that the price needs to be at least 1 percent below th
 <td>2</td>
 <td><em><strong>Values: numerical – represents a percentage.</strong></em>
 
-<br>Defines the second level below the last sell price to be considered for buying. Used when <code>RT_SELLLVL</code> is set to 1 or 2.
+<br>Defines the second level below the last sell price to be considered for selling. Used when <code>RT_SELLLVL</code> is set to 1 or 2.
 
 When set to 2, this means that the price needs to be at least 2 percent below the last sell price.
 </td>
@@ -239,7 +239,7 @@ When set to 2, this means that the price needs to be at least 2 percent below th
 <td>70</td>
 <td><em><strong>Values: numerical – represents a percentage.</strong></em>
 
-<br>Defines the third level below the last sell price to be considered for buying. Used when <code>RT_SELLLVL</code> is set to 2 or 3.
+<br>Defines the third level below the last sell price to be considered for selling. Used when <code>RT_SELLLVL</code> is set to 2 or 3.
 
 When set to 10, this means that the price needs to be at least 10 percent below the last sell price.
 </td>
