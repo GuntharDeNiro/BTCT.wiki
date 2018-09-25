@@ -243,13 +243,13 @@ For example: when <code>FUNDS_RESERVE</code> is set to 0.5 for trading BTC-x pai
 <tr>
 <td><h5><code>KEEP_QUOTE</code></h5></td>
 <td>0</td>
-<td><em><strong>Values: numerical – represent an amount in quote currency.</strong></em>
+<td><em><strong>Values: numerical – represents an amount in quote currency.</strong></em>
 
-<br>Sets an amount of quote currency that will not be traded. For a BTC-x pair, a set amount of x will not be sold.
+<br>Sets an amount of quote currency that will not be sold. For a BTC-ALT pair, a set amount of ALT will not be sold.
 
-For example: when <code>KEEP_QUOTE</code> is set to 10 for trading BTC-BNB, then Gunbot will leave 10 BNB in your account when placing a sell order, any balance above 10 will get sold.
+For example: when <code>KEEP_QUOTE</code> is set to 10 for trading BTC-BNB, then Gunbot will leave 10 BNB in your account when placing a sell order, any balance above 10 will get sold as long as it is worth more than <code>MIN_VOLUME_TO_SELL</code>.
 
-To make sure trading continues after a sell order where an amount of quote is kept, make sure to set <code>MIN_VOLUME_TO_SELL</code> roughly equal to the amount of quote kept.</td>
+To make sure trading continues after a sell order where an amount of quote is kept, make sure to set <code>MIN_VOLUME_TO_SELL</code> at least higher than the assumed value of the kept quote (expressed in base currency). When you do not do this, and set <code>MIN_VOLUME_TO_SELL</code> lower than the value of quote kept, Gunbot will attempt to sell again after the initial sell order (as balance is higher than <code>MIN_VOLUME_TO_SELL</code>) - which won't succeed since you only own the  amount specified in <code>KEEP_QUOTE</code>.</td>
 </tr>
 </tbody>
 </table>
