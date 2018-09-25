@@ -99,6 +99,7 @@ The indicators section shows all indicators as calculated by Gunbot.
 | `BUYBACK`         | The break-even point where reversal trading will buy back a bag to continue regular trading. |
 | `STOP LIMIT`          | The stop limit calculated as average bought price minus `STOP_LIMIT`. |
 | `XTREND`              | Shows the trend as measured by XTREND. Only used for Stepgain. |
+| `BAG VALUE IN BASE`              | Shows the value of your "bag" in base currency. It can happen that this value does not disappear after a sell order, this does not matter and it will be updated after the next buy order. |
 | `LAST TRADE P/L`      | Percentage of profit or loss of the last strategy sell order. |
 | `BASE LAST TRADE P/L` | Absolute profit or loss of the last strategy sell order. |
 
