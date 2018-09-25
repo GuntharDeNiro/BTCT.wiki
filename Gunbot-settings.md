@@ -263,7 +263,7 @@ This must be listed in chat_id with a - symbol in front, in this case &quot;-123
 <td>false</td>
 <td><strong><em>Values: true or false.</strong></em>  
 
-<br>Enable this to test if your Telegram bot is working. A test message will be sent on each cycle. Disable after verifying your bot works.</td>
+<br>Enable this to test if your Telegram bot is working. A test message will be sent on the first round for each pair. Disable after verifying your bot works.</td>
 </tr>
 </tbody>
 </table>
