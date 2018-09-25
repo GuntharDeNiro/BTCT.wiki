@@ -31,7 +31,7 @@ Gunbot Deluxe Tuners BE is a paid add-on available through your reseller for ver
 With the Gunbot TradingView add-on you can trade on alerts sent from custom strategies at Tradingview, completely managing your strategy at Tradingview. Gunbot receives trade signals by e-mail and trades accordingly.
 
 
-> **DISCLAIMER:** While every effort has been made to ensure these simulations of Gunbot contain the same logic as Gunbot, they will not always buy or sell at the exact same time or prices as Gunbot (because of TradingView's inability to use ticker prices). This is close as you can get in TradingView to the real thing. Backtesting the past does NOT guarantee profit in the present or future. Emotionless, Double Up, RT, and TSA are not included due to limitations in TradingView.
+> **DISCLAIMER:** While every effort has been made to ensure these simulations of Gunbot contain the same logic as Gunbot, they will not always buy or sell at the exact same time or prices as Gunbot (because of TradingView's inability to use ticker prices). This is close as you can get in TradingView to the real thing. Backtesting the past does NOT guarantee profit in the present or future. Emotionless, Double Up, Reversal Trading, and TSA are not included due to limitations in TradingView.
 
 
 
@@ -111,7 +111,7 @@ To see the "console" readings open the Data Window and hover mouse over a candle
 
 
 
-The "Gunbot Tuners Companion" script is used for visually tuning the indicators which cannot be shown on the main chart window. It has it's own Gear icon where you will change it's settings. Once you have visually satisfactory settings, enter those same settings into the Gunbot Deluxe Tuners BE script settings to see how they perform.
+The "Gunbot Tuners Companion" script is used for visually tuning the indicators which cannot be shown on the main chart window. It has it's own Gear icon where you will change it's settings. Once you have visually satisfactory settings, enter those same settings into the "Gunbot Deluxe Tuners BE" script settings to see how they perform.
 
 ![step 13 gtc](https://user-images.githubusercontent.com/2372008/45930662-58f63c80-bf63-11e8-97e6-59555eb5d9cf.png)
 

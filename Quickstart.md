@@ -5,7 +5,7 @@ This guide describes the essential steps to get up and running with Gunbot, usin
 
 >If you prefer running Gunbot without the GUI, you need to edit the `config.js` file with a text editor to get started. This is the only configuration file for Gunbot that requires any modification. The config.js file is where you add your exchange keys, edit your bot settings, strategies and add trading pairs. Config.js and the GUI are not mutually exclusive: if you edit your settings through the the GUI these will be detected automatically and config.js will be updated accordingly. 
 >
->[[Detailed information about all configuration options|Configuring Gunbot]]
+>[[Detailed information about all configuration options|Gunbot settings]] 
 
 
 > **Contents:**
