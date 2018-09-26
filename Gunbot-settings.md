@@ -160,7 +160,9 @@ A new price gets added to this array every time the tickers are updated, or ever
 <td>false</td>
 <td><strong><em>Values: true or false.</strong></em> 
 
-<br>Enable suggestions for good pairs to trade on. Suggestions show in your Gunbot logs and can be configured by <code>MINIMUM_VOLUME_GOOD_CURRENCY</code> and <code>MINIMUM_VARIATION_SUGGEST_TRADE</code>.</td>
+<br>Enable suggestions for good pairs to trade on. This feature is under development and does currently not work.
+
+Suggestions show in your Gunbot logs and can be configured by <code>MINIMUM_VOLUME_GOOD_CURRENCY</code> and <code>MINIMUM_VARIATION_SUGGEST_TRADE</code>.</td>
 </tr>
 <tr>
 <td><h5><code>MINIMUM_VOLUME_GOOD_CURRENCY</code></h5></td>
