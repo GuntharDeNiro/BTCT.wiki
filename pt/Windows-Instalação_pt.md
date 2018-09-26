@@ -18,6 +18,8 @@ Nota para usuários do core: no v10, por padrão, a GUI inicia automaticamente, 
 
 Tem problemas? Reinie seu computador e tente as etapas exatas novamente. Vá para [[Solução de problemas|Solução-de-problemas_pt]] se seus problemas persistirem.
 
+> Aviso de segurança: O Gunbot é destinado a ser executado em seu sistema local. Disponibilizar a GUI do Gunbot a partir de redes externas é inerentemente arriscado, apenas o faça por sua própria conta. Esforços consideráveis foram feitos para garantir a GUI, por favor, entendam que conseguir 100% de segurança não é realista.
+
 ## Vídeo de Instalação
 
 [Assistir no YouTube](https://youtu.be/ZGDSZbYmWDc)
