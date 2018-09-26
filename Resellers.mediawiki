@@ -56,7 +56,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a></td>
 <td>|</td>
-<td>English</td>
+<td>English, German, Dutch, Spanish</td>
 </tr>
 
 <tr>
