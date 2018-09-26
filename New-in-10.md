@@ -15,6 +15,8 @@ Due to the large amount of changes between v9 and v10, it is recommended to do a
 > The guys from [gunbot.tools](https://gunbot.tools) built a config.js converter/validator: you can use it to convert v9 config.js files to a valid v10 configuration. When you use the GUI on v9, you can find your config.js file within the /setups folder.
 
 
+> **Note for core users:** the default setting in v10 is that the GUI starts automatically, but pair processing does not. Set <code>"start": true,</code> in config.js to start processing pairs.
+
 ***
 
 
