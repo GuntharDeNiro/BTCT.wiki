@@ -1,7 +1,8 @@
 # Instalação do Gunbot no Windows
->Vá para a página de download e obtenha o Gunbot: [https://github.com/GuntharDeNiro/BTCT/releases](https://github.com/GuntharDeNiro/BTCT/releases).
->
-> Requisitos como node.js e pm2 são fornecidos com o Gunbot, você não precisa instalá-los.
+
+Gunbot Standard edition and higher: https://github.com/GuntharDeNiro/BTCT/releases
+
+Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 1. Descompacte o arquivo .zip em uma nova pasta
 
