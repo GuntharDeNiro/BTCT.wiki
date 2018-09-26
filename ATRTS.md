@@ -6,7 +6,7 @@ The Average True Range ([ATR](http://stockcharts.com/school/doku.php?id=chart_sc
 
 Using the configurable `ATRX` multiplier for ATR, a lower and upper limit are calculated. 
 - The lower limit, called ATR short, is calculated by substracting the result of `ATRX` from next rounds bid.
-- The upper limit, called ART long, is calculated by adding the result of `ATRX` to next rounds ask.
+- The upper limit, called ATR long, is calculated by adding the result of `ATRX` to next rounds ask.
 
 
 A buy order is placed when the ask price crosses up ATR long. 
