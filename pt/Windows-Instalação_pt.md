@@ -1,5 +1,7 @@
 # Instalação do Gunbot no Windows
 
+Baixe a versão adequada do seu Gunbot
+
 Gunbot Standard edition ou superior: https://github.com/GuntharDeNiro/BTCT/releases
 
 Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
