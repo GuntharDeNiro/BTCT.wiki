@@ -10,6 +10,8 @@
 
 To run the GUI on https, you'll need a certificate. Below are instructions to generate a self-signed certificate on Windows, Mac and Linux. 
 
+> **Note:** certificates from common SSL providers work too. Just make sure to rename the files and change the file extensions to .crt and .key, then place the files in the Gunbot folder.
+
 Make sure to set the <code>https</code> parameter in <code>config.js</code> to <code>true</code> to actually enable https after creating a certificate. 
 
 When connecting to the GUI for the first time, you'll probably encounter a browser warning due to the use of a self-signed certificate. Create a permanent exception to not get warned again on the same browser.
