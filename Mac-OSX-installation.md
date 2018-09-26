@@ -23,6 +23,9 @@ Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 > Depending on your systems settings, you may need to add a firewall rule to allow for incoming traffic on TCP port 5000.
 
+> **Note for core users:** the default setting in v10 is that the GUI starts automatically, but pair processing does not. Set <code>"start": true,</code> in config.js to start processing pairs.
+
+
 
 Having problems? Reboot your computer, and try the exact steps again. Go to [[Troubleshooting|Troubleshooting]] if your problems persist.
 
