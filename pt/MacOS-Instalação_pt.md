@@ -26,5 +26,4 @@ Tem problemas? Reinicie seu mac e tente as etapas exatas novamente. Vá para [So
 
 ## Vídeo de Instalação
 
-[Assistir no YouTube](https://youtu.be/vMvI5cMYiGg)
-![](https://user-images.githubusercontent.com/2372008/44027471-e26c3e20-9ef6-11e8-8287-8be2fc9be162.gif)
+[Assistir no YouTube](https://youtu.be/ZGDSZbYmWDc)
