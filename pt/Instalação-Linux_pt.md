@@ -15,3 +15,5 @@
 3. Abra `localhost:5000` em um navegador no mesmo sistema. (navegadores modernos recomendados, de preferência Chrome ou Firefox)
 
 >Dependendo das configurações do sistema, talvez seja necessário adicionar uma regra de firewall para permitir o tráfego de entrada e saída na porta TCP 5000.
+
+> Aviso de segurança: O Gunbot é destinado a ser executado em seu sistema local. Disponibilizar a GUI do Gunbot a partir de redes externas é inerentemente arriscado, apenas o faça por sua própria conta. Esforços consideráveis foram feitos para garantir a GUI, por favor, entendam que conseguir 100% de segurança não é realista.
