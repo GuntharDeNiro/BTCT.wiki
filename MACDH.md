@@ -955,7 +955,7 @@ It is generally safe to maintain a timeout of 0 seconds, however you could incre
 <td>0.001</td>
 <td><em><strong>Values: numerical – represents the total value of a coins holdings in base currency.</strong></em>
 
-<br>Sets a threshold for buy orders. Prevents orders from being placed when <code>TRADING_LIMIT</code> is lower than this value. Set this at least to the minimum trade size of your exchange.
+<br>Sets a threshold for buy orders. Prevents orders from being placed when <code>TRADING_LIMIT</code> is lower than this value. Set this at least to the minimum trade size of your exchange. When trading a fiat pair like USDT-x, set a whole number like 10 as <code>MIN_VOLUME_TO_BUY</code>.
 </td>
 </tr>
 <tr>
@@ -963,7 +963,7 @@ It is generally safe to maintain a timeout of 0 seconds, however you could incre
 <td>0.001</td>
 <td><em><strong>Values: numerical – represents the total value of a coins holdings in base currency.</strong></em>
 
-<br>Sets a threshold for sell orders lower than the exchange minimum trade size. If you own less than the set amount, sell orders will not be placed and Gunbot goes into buying mode. Set this at least to the minimum trade size of your exchange.
+<br>Sets a threshold for sell orders lower than the exchange minimum trade size. If you own less than the set amount, sell orders will not be placed and Gunbot goes into buying mode. Set this at least to the minimum trade size of your exchange.When trading a fiat pair like USDT-x, set a whole number like 10 as <code>MIN_VOLUME_TO_SELL</code>.
 
 When you hold 0.006 (in base currency) of a coin and have set <code>MIN_VOLUME_TO_SELL</code> to 0.01, Gunbot will not try to sell your current 0.006 balance because it is below the set threshold of 0.01, instead it will place another buy order first as soon as buying are met.</td>
 </tr>
