@@ -18,7 +18,7 @@ Tem problemas? Reinie seu computador e tente as etapas exatas novamente. Vá par
 
 ## Vídeo de Instalação
 
-[Assistir no YouTube](https://youtu.be/tYiUVd8PghY)
+[Assistir no YouTube](https://youtu.be/ZGDSZbYmWDc)
 
 ![](https://user-images.githubusercontent.com/2372008/44029067-500ed8de-9efc-11e8-9012-3d5767b295b2.gif)
 
