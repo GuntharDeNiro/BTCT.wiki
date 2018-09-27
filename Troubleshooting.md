@@ -13,7 +13,6 @@ This page describes common problems and their possible solutions.
 > **Contents:**
 > 1. [Errors when starting Gunbot or Gunbot core](#errors-when-starting-gunbot-or-gunbot-core)
 > 2. [Errors after successfully starting Gunbot](#errors-after-successfully-starting-gunbot)
-> 3. [Callbacks](#callbacks)
 
 
 
@@ -33,6 +32,28 @@ The following errors are **critical** and will prevent trading, they indicate Gu
 - Double check if your master key and secret are correct and do not start or end with a blank space
 - Verify that you are running the correct edition of Gunbot (Lite or regular)
 - If the problem persists: contact your reseller
+
+<hr>
+
+> ### Cannot access GUI anymore after an error keeps occuring in the console log
+
+**Reason:** Config error preventing core to properly load
+
+**Solution:**
+
+- Set <code>start</code> false in the GUI section of config.js, with a text editor like Notepad++. Save the file and you should be able to connect to the GUI again.
+
+<hr>
+
+> ### "Object object"
+
+**Reason:** various
+
+**Possible solutions:**
+
+- Make sure all pairs on the exchange showing the error are correct. Try testing with just a single BTC-LTC pair.
+- Make sure that both <code>MIN_VOLUME_TO_SELL</code> and <code>MIN_VOLUME_TO_BUY</code> are set to at least the minimum allowed trade size at your exchange.
+- When trading fiat pairs like USDT-x, make sure that <code>MIN_VOLUME_TO_SELL</code>, <code>MIN_VOLUME_TO_BUY</code> and <code>TRADING_LIMIT</code> are set to round number without decimals.
 
 <hr>
 
@@ -224,15 +245,19 @@ The following orders can prevent trading when occuring very often. When any of t
 - Check if all of the pairs in your setup actually exist on your exchange and conform to Gunbot pair syntax (BASE-QUOTE)
 - Wait until the exchange finishes maintenance
 
+<hr>
+
+> ### Poloniex: 422
+
+**Reason:** Exceeding API rate limit 
+
+**Possible solution:**
+
+- Increase the exchange delay for Poloniex.
 
 <hr>
 
 
-
-
-## Callbacks
-
-The following callback messages provide information on the status of trading pairs. Usually, they do not indicate a problem.
 
 
 
