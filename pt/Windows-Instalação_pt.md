@@ -1,7 +1,10 @@
 # Instalação do Gunbot no Windows
->Vá para a página de download e obtenha o Gunbot: [https://github.com/GuntharDeNiro/BTCT/releases](https://github.com/GuntharDeNiro/BTCT/releases).
->
-> Requisitos como node.js e pm2 são fornecidos com o Gunbot, você não precisa instalá-los.
+
+Baixe a versão adequada do seu Gunbot
+
+Gunbot Standard edition ou superior: https://github.com/GuntharDeNiro/BTCT/releases
+
+Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 1. Descompacte o arquivo .zip em uma nova pasta
 
@@ -11,11 +14,12 @@
 
 >Dependendo das configurações do sistema, talvez seja necessário adicionar uma regra de firewall para permitir o tráfego de entrada e saída na porta TCP 5000.
 
+Nota para usuários do core: no v10, por padrão, a GUI inicia automaticamente, mas o processamento de pares, não. Para habilitar, defina "start":true no config.js.
+
 Tem problemas? Reinie seu computador e tente as etapas exatas novamente. Vá para [[Solução de problemas|Solução-de-problemas_pt]] se seus problemas persistirem.
+
+> Aviso de segurança: O Gunbot é destinado a ser executado em seu sistema local. Disponibilizar a GUI do Gunbot a partir de redes externas é inerentemente arriscado, apenas o faça por sua própria conta. Esforços consideráveis foram feitos para garantir a GUI, por favor, entendam que conseguir 100% de segurança não é realista.
 
 ## Vídeo de Instalação
 
-[Assistir no YouTube](https://youtu.be/tYiUVd8PghY)
-
-![](https://user-images.githubusercontent.com/2372008/44029067-500ed8de-9efc-11e8-9012-3d5767b295b2.gif)
-
+[Assistir no YouTube](https://youtu.be/ZGDSZbYmWDc)

@@ -19,9 +19,12 @@ Este guia descreve os passos essenciais para começar a usar o Gunbot, usando a 
 > 7. [Fazendo mudanças](#7-fazendo-mudanças)
 
 ## 1. Baixar Gunbot
-Baixe sua cópia do Gunbot: [https://github.com/GuntharDeNiro/BTCT/releases](https://github.com/GuntharDeNiro/BTCT/releases)
+Baixe sua cópia do Gunbot:
 
-Caso possua uma licença para a edição Gunbot Lite: use o release fornecido pelo seu revendedor - não há um link de download público para o Lite.
+Gunbot Standard edition e versões superiores: https://github.com/GuntharDeNiro/BTCT/releases
+
+Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
+
  
 
 ## 2. Descompactar e instalar
@@ -33,10 +36,11 @@ Instruções por sistema operacional:
 * [[Instalação do Linux|Instalação-Linux_pt]]
 * [[Instalação do ARM|ARM-Instalação_pt]]
 
+Após a instalação, você pode acessar a GUI abrindo `localhost:5000` em um navegador no mesmo sistema (navegadores modernos recomendados, preferencialmente Chrome ou Firefox).
 
 ## 3. Conectar uma exchange
 
-Para poder negociar, você precisa inserir a exchange [[API key | api]] e secret. Para inseri-las na GUI do Gunbot, vá para **Configurações > Negociação > Exchanges**.
+Para poder negociar, você precisa inserir a exchange [[API key | api]] e secret. Para inseri-las na GUI do Gunbot, vá para **Settings > Trading > Exchanges**.
 
 ![exchanges](https://user-images.githubusercontent.com/2372008/43892707-fac5ac72-9bcc-11e8-8ee7-b563336e6d00.PNG)
 
@@ -52,7 +56,7 @@ Selecione sua exchange e preencha todos os campos.
 
 ## 4. Configurar uma estratégia de negociação
 
-Antes de começar a negociar com o Gunbot, você precisará configurar uma estratégia de negociação para designar posteriormente a um par de negociação. Faça isso, vá para **Configurações > Estratégias > Configurador de Estratégia**.
+Antes de começar a negociar com o Gunbot, você precisará configurar uma estratégia de negociação para designar posteriormente a um par de negociação. Faça isso, vá para **Settings > Strategies > Strategy Configurator**.
 
 ![modificar-estratégia](https://user-images.githubusercontent.com/2372008/43892831-6046b10e-9bcd-11e8-9f8f-aa48c0d123e4.PNG)
 
@@ -65,7 +69,7 @@ A opção mais fácil, para começar, e aprender como funciona o Gunbot, é com 
 
 ## 5. Adicione pares
 
-Adicione um ou mais pares de negociação e atribua a eles a estratégia que você configurou na etapa anterior. Para fazer isso, vá para **Configurações > Negociação > Pares de negociação**.
+Adicione um ou mais pares de negociação e atribua a eles a estratégia que você configurou na etapa anterior. Para fazer isso, vá para **Settings > Trading > Trading Pairs**.
 
 ![add-pair](https://user-images.githubusercontent.com/2372008/43892851-6f5be43e-9bcd-11e8-911d-eb02e2aff0ed.PNG)
 
@@ -79,7 +83,7 @@ Para começar a negociar os pares configurados, clique no botão **START BOT COR
 
 ![start-core](https://user-images.githubusercontent.com/2372008/43893102-2390f444-9bce-11e8-9b76-4d451458022b.PNG)
 
-Para monitorar seu Gunbot, vá para o **Painel**. Pode levar um pequeno momento para os dados aparecerem no painel depois de iniciar o núcleo do bot. Atualize o painel depois de alguns segundos, se estiver vazio no início.
+Para monitorar seu Gunbot, vá para o **Dashboard**. Pode levar um pequeno momento para os dados aparecerem no painel depois de iniciar o núcleo do bot. Atualize o painel depois de alguns segundos, se estiver vazio no início.
 
 Certifique-se de manter o computador que o Gunbot está ligado. Não será possível negociar quando o computador estiver desligado ou no modo de suspensão/hibernação. Você pode fechar o navegador com segurança e o Gunbot continuará sendo executado em segundo plano.
 
@@ -89,6 +93,6 @@ Certifique-se de manter o computador que o Gunbot está ligado. Não será poss�
 
 Quando você quiser fazer alterações, como adicionar um novo par de negociação, esteja ciente de que as configurações entram em vigor imediatamente.
 
-Se você pretende fazer várias alterações e não desejar que elas entrem em vigor imediatamente, interrompa o núcleo do bot primeiro na página **Configurações**.
+Se você pretende fazer várias alterações e não desejar que elas entrem em vigor imediatamente, interrompa o núcleo do bot primeiro na página **Settings**.
 
 [[Leia mais sobre como trabalhar com o Gunbot GUI|Usando-a-Gunthy-GUI_pt]]
