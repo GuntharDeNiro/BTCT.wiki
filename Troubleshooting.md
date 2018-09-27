@@ -51,6 +51,7 @@ The following errors are **critical** and will prevent trading, they indicate Gu
 
 **Possible solutions:**
 
+- Upgrade to the latest available release.
 - Make sure all pairs on the exchange showing the error are correct. Try testing with just a single BTC-LTC pair.
 - Make sure that both <code>MIN_VOLUME_TO_SELL</code> and <code>MIN_VOLUME_TO_BUY</code> are set to at least the minimum allowed trade size at your exchange.
 - When trading fiat pairs like USDT-x, make sure that <code>MIN_VOLUME_TO_SELL</code>, <code>MIN_VOLUME_TO_BUY</code> and <code>TRADING_LIMIT</code> are set to round number without decimals.
