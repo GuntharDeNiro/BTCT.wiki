@@ -258,6 +258,16 @@ The following orders can prevent trading when occuring very often. When any of t
 
 <hr>
 
+> ### Bitfinex: nonce is too small
+
+**Reason:** Exceeding API rate limit 
+
+**Possible solution:**
+
+- Increase the exchange delay for Bitfinex.
+
+<hr>
+
 
 
 
