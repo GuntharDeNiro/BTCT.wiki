@@ -166,7 +166,7 @@ When using the "Gunbot Deluxe Tuners BE [Alerts]" script the green "BUY!" and re
 
 
 
-### Getting started
+### FAQ
 
 #### Why don't I see the fields for Double Up or Reversal Trading?
 Because Double Up and Reversal Trading is not supported (as stated in Disclaimer above).
