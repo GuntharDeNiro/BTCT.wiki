@@ -139,7 +139,7 @@ Optionally, you can use <code>RT_TREND_ENABLED</code> to only proceed with RT_SE
 
 The forecast trend indicator combines smacross, xtrend and the time series forecast to provide an indication of the strength of a trend. This can be used to only place RT_BUY or RT_SELL orders when there is respectively a strong down- or uptrend.
 
-An RT_SELL order will be placed when trailing crosses up trailing stop and forecast trend shows 6 green arrows. An RT_BUY order will be placed when trailing crosses down trailing stop and forecast trend shows 6 red arrows.
+An RT_SELL order will be placed when the trailing stop hits and forecast trend shows 6 green arrows. An RT_BUY order will be placed when trailing stop hits and forecast trend shows 6 red arrows.
 </td>
 </tr>
 <tr>
