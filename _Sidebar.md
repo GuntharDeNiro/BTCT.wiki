@@ -38,6 +38,7 @@
   - [[Handling bags|Handling bags]]
   - [[Acronyms|Acronyms]]   
   - [[Candlestick period|Candlestick period]]
+  - [[Wiki feedback|https://docs.google.com/forms/d/1QwufBGpCVZ24J6Er9WRxzM-0MQhusY9dLJHaOvbem3c/]]
 * **Add-ons**
   - [[TradingView|TradingView]]
   - [[Backtesting|Backtesting]]
