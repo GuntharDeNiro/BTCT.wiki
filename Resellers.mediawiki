@@ -152,7 +152,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <tr>
 <td>Gunbot Affilliates</td>
 <td>|</td>
-<td><a href="https://telegram.me/ThiagoAnnibal">@ThiagoAnnibal</a> / <a href="https://telegram.me/bestnaf">@bestnaf</a> / <a href="https://telegram.me/bestnaf">@bestnaf</a></td>
+<td><a href="https://telegram.me/ThiagoAnnibal">@ThiagoAnnibal</a> / <a href="https://telegram.me/bestnaf">@bestnaf</a> / <a href="https://telegram.me/manhdn">@manhdn</a></td>
 <td>|</td>
 <td><a href="https://www.awesome-gunbot.com/">awesome-gunbot.com</a></td>
 <td>|</td>
