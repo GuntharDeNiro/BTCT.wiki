@@ -149,15 +149,5 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>English, German, Dutch</td>
 </tr>
 
-<tr>
-<td>Gunbot affiliates</td>
-<td>|</td>
-<td><a href="https://web.telegram.org/#/im?p=@manhdn</a> / <a href="https://web.telegram.org/#/im?p=@ThiagoAnnibal</a></td>
-<td>|</td>
-<td><a href="https://www.awesome-gunbot.com/">awesome-gunbot.com</a></td>
-<td>|</td>
-<td>English, German, Dutch</td>
-</tr>
-
 </tbody>
 </table>
