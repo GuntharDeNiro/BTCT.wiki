@@ -334,7 +334,7 @@ When set to 30, the target is 30% above the lower Bollinger Band - the upper ban
 <td>0</td>
 <td><em><strong>Values: numerical – represent a percentage.</strong></em>
 
-<br>This sets the target for buying. Negative values are allowed. The bot will sell when price hits the set percentage from the upper Bollinger Band and <code>GAIN</code> is reached.
+<br>This sets the target for selling. Negative values are allowed. The bot will sell when price hits the set percentage from the upper Bollinger Band and <code>GAIN</code> is reached.
 
 When set to 0, the upper Bollinger Band is the target (well, almost).
 When set to 30, the target is 30% under the upper Bollinger Band - the lower band is at 100% from the upper band.
