@@ -1,19 +1,24 @@
 # Solução de problemas
 
-Quando você executa o Gunbot usando a GUI oficial, os logs são salvos como out.log na pasta Gunbot, as mensagens de erro são salvas no err.log. Sempre use isso ao avaliar seus problemas.
+Para fins de solução de problemas, logs recentes são armazenados na pasta /logs. Depois que o Gunbot é fechado, os arquivos de log podem ser lidos com um editor de texto como o Notepad ++.
 
-Para todas as soluções comuns, é altamente recomendável que você pare de executar seu bot antes!
+
+Esta página descreve problemas comuns e suas possíveis soluções.
+
+>Dicas para solução de problemas: sempre feche completamente o Gunbot antes de tentar resolver um problema crítico. Reinicie o seu computador quando não tiver certeza se fechou completamente o Gunbot. Ao resolver um erro que pode estar relacionado à limitação da taxa da API, pare de executar o Gunbot por pelo menos 10 minutos antes de tentar resolver o problema.
 
 >**Conteúdo:**
->* [[Problemas de bot|Solução-de-problemas_pt#problemas-de-bot]]
->* [[Problemas da GUI|Solução-de-problemas_pt#problemas-da-gui]]
+>* [[Erros ao iniciar o Gunbot ou Gunbot Core| ]]
+>* [[Erros apos funcionamento do Gunbot| ]]
 
-## Problemas de bot
+## Erros ao iniciar o Gunbot ou Gunbot Core
 
-### INVALID LICENSE... PLEASE CONTACT GUNTHAR!!!
+Os seguintes erros são **críticos** e impedirão a negociação, eles indicam Gunbot não poderia iniciar corretamente ou se conectar a uma exchange.
+
+### INVALID LICENSE... PLEASE CONTACT YOUR RESELLER!!!
 |Causa | Solução |
 |---|---|
-|A chave mestra está errada ou não está registrada| * Verifique se a chave e o segredo da API estão corretos e não iniciam ou terminam com um espaço em branco \| * Se o problema persistir: entre em contato com @Narkotix , @Exquitas ou Gunthar|
+|A chave mestra está errada ou não está registrada| * Verifique se a chave e o segredo da API estão corretos e não iniciam ou terminam com um espaço em branco \| * Se o problema persistir: entre em contato com seu revendedor|
 
 ### Unable to check master key
 |Causa | Solução |
