@@ -8,7 +8,7 @@ Esta página descreve problemas comuns e suas possíveis soluções.
 >Dicas para solução de problemas: sempre feche completamente o Gunbot antes de tentar resolver um problema crítico. Reinicie o seu computador quando não tiver certeza se fechou completamente o Gunbot. Ao resolver um erro que pode estar relacionado à limitação da taxa da API, pare de executar o Gunbot por pelo menos 10 minutos antes de tentar resolver o problema.
 
 >**Conteúdo:**
->* [[Erros ao iniciar o Gunbot ou Gunbot Core| ]]
+>* [[Erros ao iniciar o Gunbot ou Gunbot Core| https://github.com/GuntharDeNiro/BTCT/wiki/Solu%C3%A7%C3%A3o-de-problemas_pt#erros-ao-iniciar-o-gunbot-ou-gunbot-core]]
 >* [[Erros apos funcionamento do Gunbot| ]]
 
 ## Erros ao iniciar o Gunbot ou Gunbot Core
