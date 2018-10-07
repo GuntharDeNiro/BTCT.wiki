@@ -104,9 +104,9 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td><a href="https://telegram.me/Cryptowally">@Cryptowally</a> / <a href="https://telegram.me/PoyTB">@PoyTB</a></td>
 <td>|</td>
-<td><a href="https://gunbotuniversity.com/">gunbotuniversity.com</a></td>
+<td><a href="https://gunbotuniversity.com/">gunbotuniversity.com</a> / <a href="https://buygunbot.com/">buygunbot.com</a></td>
 <td>|</td>
-<td>English</td>
+<td>English, Thai, Urdu</td>
 </tr>
 
 <tr>
