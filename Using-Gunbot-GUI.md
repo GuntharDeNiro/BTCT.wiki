@@ -40,15 +40,11 @@ To connect to a new exchange, select your exchange and fill in all the fields fo
 
 ## Starting and stopping the bot core
 
-Use the **Start bot core** button on the **Setting** page to start trading. A few seconds after starting the bot core you can start monitoring Gunbot on the dashboard. 
+Use the **Start bot core** button on the **Settings** page to start trading. A few seconds after starting the bot core you can start monitoring Gunbot on the dashboard. 
 
-![start-core](https://user-images.githubusercontent.com/2372008/43893102-2390f444-9bce-11e8-9b76-4d451458022b.PNG)
+![save-settings](https://user-images.githubusercontent.com/2372008/46599730-5f9abd00-cae8-11e8-98c3-2af0ac9df37e.PNG)
 
-While the bot core is running, every setting changed is applied immediately. 
-
-Because settings are applied immediately, make sure to stop the bot core in certain situations. 
-
-For example when adding a new pair with overrides, because otherwise Gunbot will first start trading that pair without overrides until you add them.
+If you have changed any settings, click the **Save changes** button to review and confirm your changes before they are applied. 
 
 
 ## Bot settings
