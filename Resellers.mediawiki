@@ -94,7 +94,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td><a href="https://telegram.me/KryptoGB">@KryptoGB</a> / <a href="https://telegram.me/Soyab007">@Soyab007</a> / <a href="https://telegram.me/TruthBlitz">@TruthBlitz</a></td>
 <td>|</td>
-<td><a href="https://discord.gg/ue8eCyD">Gunbot Originals Discord</a></td>
+<td><a href="https://discord.gg/ue8eCyD">Gunbot Originals Discord</a> / <a href="https://bitcoingunbot.com/">bitcoingunbot.com</a></td>
 <td>|</td>
 <td>English, Vietnamese</td>
 </tr>
