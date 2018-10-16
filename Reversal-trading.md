@@ -52,20 +52,19 @@ The chosen buy strategy affects the way RT_BUY orders are executed, the sell str
 Optional steps in the flowcharts are only relevant when `TM_RT_SELL` and/or `RT_TREND_ENABLED` are enabled.
 
 
-### 1. RT process for all strategies except `bb`, `BBTA` and `stepgain`
+### 1. RT process for all strategies except `bb` and `stepgain`
 
 ![reversal-trading-gain](https://user-images.githubusercontent.com/2372008/41205839-fab69cc4-6cfa-11e8-8b92-ac04ca3468ba.png)
 [Bigger image](https://user-images.githubusercontent.com/2372008/41205839-fab69cc4-6cfa-11e8-8b92-ac04ca3468ba.png)
 
 
-### 2. RT process for `bb` and `BBTA`
+### 2. RT process for `bb`
 
 ![reversal-trading-bb](https://user-images.githubusercontent.com/2372008/41205837-fa68280a-6cfa-11e8-8416-614bef61fc61.png)
 [Bigger image](https://user-images.githubusercontent.com/2372008/41205837-fa68280a-6cfa-11e8-8416-614bef61fc61.png)
 
-*When using `BBTA` the same logic applies to reversal trading: act on reentry instead of crossing `LOW_BB`/`HIGH_BB`*
-
 *`LOW_BB`/`HIGH_BB` in reversal trading use the same settings as with regular trading on `bb`.*
+
 
 ### 3. RT process for `stepgain` 
 
