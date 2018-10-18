@@ -1,7 +1,7 @@
 # Average True Range Trailing Stop
 
 
-The Average True Range ([ATR](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:average_true_range_atr)) is an indicator that measures volatility. This strategy uses ATR to calculate trailing stops to provide buy and sell signals when volatily increases or decreases and crosses the trailing stop.
+The Average True Range ([ATR](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:average_true_range_atr)) is an indicator that measures volatility. This strategy uses ATR to calculate trailing stops to provide buy and sell signals when volatility increases or decreases and crosses the trailing stop.
 
 
 Using the configurable `ATRX` multiplier for ATR, a lower and upper limit are calculated. 
