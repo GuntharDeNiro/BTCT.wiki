@@ -2,7 +2,7 @@
 
 > **Contents:**
 > 1. [Example](#example)
-> 2. [Explanation](#explanation)
+> 2. [Buy and sell triggers](#buy-and-sell-triggers)
 > 3. [Strategy parameters](#strategy-parameters)
 > 4. [Buy settings](#buy-settings)
 > 5. [Sell settings](#sell-settings)
@@ -22,14 +22,14 @@ To refine this strategy, other indicators are available to be used as confirmati
 **Some extra features are available for users of Gunbot Standard edition and higher. These are marked below.**
 
 
-## Example
+## Trading example
 
 ![gain](https://user-images.githubusercontent.com/2372008/47171108-23e1cd80-d308-11e8-8bf3-22f5e461d8ab.PNG)
-* Example of how trading with the gain strategy can perform. [Details and settings](https://www.tradingview.com/chart/XLMBTC/szZmNtD1-Gain-Gunbot-trading-strategy/)
+*Example of how trading with the gain strategy can perform. [Details and settings](https://www.tradingview.com/chart/XLMBTC/szZmNtD1-Gain-Gunbot-trading-strategy/)*
 
 
 
-## Explanation
+## Buy and sell triggers
 ![gain](https://user-images.githubusercontent.com/2372008/40631012-76d296c8-62d8-11e8-8f09-6319b349955d.PNG)
 *The settings used in the example are not recommended.*
 
