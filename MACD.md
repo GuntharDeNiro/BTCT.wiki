@@ -1,6 +1,6 @@
 # MACD
 
-This strategy is based on [MACD](https://www.investopedia.com/terms/m/macd.asp), taking advantage of signals that indicate momemtum is likely changing.
+This strategy is based on [MACD](https://www.investopedia.com/terms/m/macd.asp), taking advantage of signals that indicate momentum is likely changing.
 
 A buy order is placed when the MACD line crosses up the signal line, a sell order is placed when the MACD line crosses down the signal line.
 
