@@ -6,7 +6,7 @@ Gunbot currently supports trading at the following exchanges:
 - Bittrex
 - Bitfinex
 - CEX
-- Coinbase Pro (GDAX) - trades are placed as post only orders
+- Coinbase Pro (GDAX)
 - Cryptopia
 - Kraken
 - Kucoin
