@@ -10,20 +10,30 @@ To refine this strategy, other indicators are available to be used as confirmati
 > This strategy has no <code>GAIN</code> protection. Be aware that this can lead to sell orders below your break-even point.
 
 
-
 > **Contents:**
-> 1. [Strategy parameters](#strategy-parameters)
-> 2. [Buy settings](#buy-settings)
-> 3. [Sell settings](#sell-settings)
-> 4. [Balance settings](#balance-settings)
-> 5. [Indicator settings](#indicator-settings)
-> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 7. [Reversal trading settings](#reversal-trading-settings)
-> 8. [TrailMe settings](#trailme-settings)
-> 9. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
+> 3. [Strategy parameters](#strategy-parameters)
+> 4. [Buy settings](#buy-settings)
+> 5. [Sell settings](#sell-settings)
+> 6. [Balance settings](#balance-settings)
+> 7. [Indicator settings](#indicator-settings)
+> 8. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 9. [Reversal trading settings](#reversal-trading-settings)
+> 10. [TrailMe settings](#trailme-settings)
+> 11. [Misc settings](#misc-settings)
+
+
+## Trading example
+
+![adx](https://user-images.githubusercontent.com/2372008/47219802-2697fd80-d3b0-11e8-871a-5f5ebfaeb2de.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/XLMBTC/DsbSNrkh-ADX-Gunbot-trading-strategy/)*
 
 
 
+## How to work with this strategy
+
+The infographic below describes what triggers trades with this strategy.
 
 ![adx](https://user-images.githubusercontent.com/2372008/41104321-62650c44-6a6b-11e8-8d26-8e8941efbd3d.PNG)
 
