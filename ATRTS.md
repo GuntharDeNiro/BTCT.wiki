@@ -17,20 +17,23 @@ A sell order is placed when the bid price crosses under ATR short and price is a
 As ATR does not provide information about price direction, it is strongly recommended to use an additional momentum indicator like RSI.
 
 
-
-
-
 > **Contents:**
-> 1. [Strategy parameters](#strategy-parameters)
-> 2. [Buy settings](#buy-settings)
-> 3. [Sell settings](#sell-settings)
-> 4. [Balance settings](#balance-settings)
-> 5. [Indicator settings](#indicator-settings)
-> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 7. [Reversal trading settings](#reversal-trading-settings)
-> 8. [TrailMe settings](#trailme-settings)
-> 9. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [Strategy parameters](#strategy-parameters)
+> 3. [Buy settings](#buy-settings)
+> 4. [Sell settings](#sell-settings)
+> 5. [Balance settings](#balance-settings)
+> 6. [Indicator settings](#indicator-settings)
+> 7. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 8. [Reversal trading settings](#reversal-trading-settings)
+> 9. [TrailMe settings](#trailme-settings)
+> 10. [Misc settings](#misc-settings)
 
+
+## Trading example
+
+![atrts](https://user-images.githubusercontent.com/2372008/47224087-f99d1800-d3ba-11e8-8f67-2f611244769b.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/BQXBTC/CGLIN3ce-ATRTS-Gunbot-trading-strategy/)*
 
 ## Strategy parameters
 
