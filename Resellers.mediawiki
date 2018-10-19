@@ -157,7 +157,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td><a href="http://gunbot.info/">gunbot.info</a> / 
 <a href="https://bitcoinninjas.org">Bitcoin Ninjas</a> / <a href="http://cwgunbot.shop">CW Gunbot Shop</a> / <a href="https://autocoinbot.com">AutoCoinBot</a> / <a href="http://colorize.club">Colorize Club</a></td>
 <td>|</td>
-<td>English, Russian, Portuguese</td>
+<td>English, Russian, Portuguese, Italiano</td>
 </tr>
 </tbody>
 </table>
