@@ -1,8 +1,17 @@
 # Gain
 
+This strategy is based on [EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average), enabling Gunbot to buy when the price reaches a point below the lowest EMA and sell as soon as a set percentage of gain is reached.
+
+
+To refine this strategy, other indicators are available to be used as confirmation for both buying and selling. For example you could have Gunbot buy when both the price is below EMA and RSI is 30 or lower.
+
+
+**Some extra features are available for users of Gunbot Standard edition and higher. These are marked below.**
+
+
 > **Contents:**
-> 1. [Example](#example)
-> 2. [Buy and sell triggers](#buy-and-sell-triggers)
+> 1. [Trading example](#trading-example)
+> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
 > 3. [Strategy parameters](#strategy-parameters)
 > 4. [Buy settings](#buy-settings)
 > 5. [Sell settings](#sell-settings)
@@ -13,14 +22,6 @@
 > 10. [TrailMe settings](#trailme-settings)
 > 11. [Misc settings](#misc-settings)
 
-This strategy is based on [EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average), enabling Gunbot to buy when the price reaches a point below the lowest EMA and sell as soon as a set percentage of gain is reached.
-
-
-To refine this strategy, other indicators are available to be used as confirmation for both buying and selling. For example you could have Gunbot buy when both the price is below EMA and RSI is 30 or lower.
-
-
-**Some extra features are available for users of Gunbot Standard edition and higher. These are marked below.**
-
 
 ## Trading example
 
@@ -29,7 +30,10 @@ To refine this strategy, other indicators are available to be used as confirmati
 
 
 
-## Buy and sell triggers
+## How to work with this strategy
+
+The infographic below describes what triggers trades with this strategy.
+
 ![gain](https://user-images.githubusercontent.com/2372008/40631012-76d296c8-62d8-11e8-8f09-6319b349955d.PNG)
 *The settings used in the example are not recommended.*
 
