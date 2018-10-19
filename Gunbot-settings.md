@@ -187,7 +187,7 @@ Suggestions show in your Gunbot logs and can be configured by <code>MINIMUM_VOLU
 When you want Gunbot to send Telegram notifications of every trade placed, this is where you set that up.
 Steps needed:
 1. Talk to [@botfather](https://telegram.me/botfather). Create a new bot with the command /newbot and choose a name and username for your bot. Save the bot token shown
-2. Talk to [@myidbot](https://telegram.me/myidbot) to see your Telegram ID, save it.
+2. Talk to [@myidbot](https://telegram.me/myidbot) to see your Chat ID, save it.
 3. Enable Telegram notifications for Gunbot, and enter the token and ID you've just gathered.
 4. Start a chat with the username you've picked for your bot, and hit the start button. 
 
@@ -227,7 +227,7 @@ Steps needed:
 <td>&quot;123456789&quot;</td>
 <td><strong><em>Values: string.</strong></em>  
 
-<br>The Telegram ID for your bot to send its messages to.
+<br>The Chat ID for your bot to send its messages to.
 
 <strong>Valid options:</strong><br>
 
@@ -456,7 +456,10 @@ The following options exist for configuring exchange keys. Only fill in those th
 <tr>
 <td><h5><code>passphrase</code></h5></td>
 <td>YOURPASSPHRASE</td>
-<td>Enter your GDAX API passphrase. Only relevant for GDAX.</td>
+<td>Enter your GDAX API passphrase. Only relevant for GDAX.
+
+<br>In case you use a different trading key than your master key, make sure that both keys use the same passphrase.
+</td>
 </tr>
 <tr>
 <td><h5><code>delay</code></h5></td>
