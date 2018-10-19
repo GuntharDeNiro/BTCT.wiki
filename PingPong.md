@@ -17,15 +17,22 @@ This strategy can be also used to trade purely on signals from confirming indica
 
 
 > **Contents:**
-> 1. [Strategy parameters](#strategy-parameters)
-> 2. [Buy settings](#buy-settings)
-> 3. [Sell settings](#sell-settings)
-> 4. [Balance settings](#balance-settings)
-> 5. [Indicator settings](#indicator-settings)
-> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 7. [Reversal trading settings](#reversal-trading-settings)
-> 8. [TrailMe settings](#trailme-settings)
-> 9. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [Strategy parameters](#strategy-parameters)
+> 3. [Buy settings](#buy-settings)
+> 4. [Sell settings](#sell-settings)
+> 5. [Balance settings](#balance-settings)
+> 6. [Indicator settings](#indicator-settings)
+> 7. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 8. [Reversal trading settings](#reversal-trading-settings)
+> 9. [TrailMe settings](#trailme-settings)
+> 10. [Misc settings](#misc-settings)
+
+
+## Trading example
+
+![pp](https://user-images.githubusercontent.com/2372008/47226031-c4df8f80-d3bf-11e8-9b8d-485d04365ac2.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/BTCUSD/u0VqADZY-Pingpong-Gunbot-trading-strategy/)*
 
 
 ## Strategy parameters
