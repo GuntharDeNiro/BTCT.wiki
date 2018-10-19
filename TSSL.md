@@ -1,21 +1,33 @@
 # Trailing stop / stop limit
 
-[Info on EMA]: https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average
 
 Set a range to trail for better entry or exit points, by following prices while they are moving down- or upwards. This way Gunbot won't trade while prices are still moving in the same direction.
 
 
 > **Contents:**
-> 1. [Strategy parameters](#strategy-parameters)
-> 2. [Buy settings](#buy-settings)
-> 3. [Sell settings](#sell-settings)
-> 4. [Balance settings](#balance-settings)
-> 5. [Indicator settings](#indicator-settings)
-> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 7. [Reversal trading settings](#reversal-trading-settings)
-> 8. [TrailMe settings](#trailme-settings)
-> 9. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
+> 3. [Strategy parameters](#strategy-parameters)
+> 4. [Buy settings](#buy-settings)
+> 5. [Sell settings](#sell-settings)
+> 6. [Balance settings](#balance-settings)
+> 7. [Indicator settings](#indicator-settings)
+> 8. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 9. [Reversal trading settings](#reversal-trading-settings)
+> 10. [TrailMe settings](#trailme-settings)
+> 11. [Misc settings](#misc-settings)
 
+
+## Trading example
+
+![tssl](https://user-images.githubusercontent.com/2372008/47219307-c3f23200-d3ae-11e8-9dff-a8222360efd3.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/NEOUSDT/dHbKuj7Y-Trailing-Stop-Stop-Limit-Gunbot-trading-strategy/)*
+
+
+
+## How to work with this strategy
+
+The infographics below describes what triggers trades with this strategy.
 
 ![buy-trailing](https://user-images.githubusercontent.com/2372008/40186558-b0a5f818-59f5-11e8-8566-307546866c61.PNG)
 
