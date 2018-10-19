@@ -7,50 +7,35 @@ Bollinger Bands indicate relative high and low prices, using this information yo
 With this strategy you can configure at which percentage from the lower Bollinger Band Gunbot should buy, and at which percentage from the upper Bollinger Band a sell order should be placed. Orders are placed as soon as price meets the set distance from the Bollinger Bands.
 
 
-
-
-
-
-
 > **Contents:**
-> 1. [Examples](#examples)
-> 2. [Strategy parameters](#strategy-parameters)
-> 3. [Buy settings](#buy-settings)
-> 4. [Sell settings](#sell-settings)
-> 5. [Balance settings](#balance-settings)
-> 6. [Indicator settings](#indicator-settings)
-> 7. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 8. [Reversal trading settings](#reversal-trading-settings)
-> 9. [TrailMe settings](#trailme-settings)
-> 10. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
+> 3. [Strategy parameters](#strategy-parameters)
+> 4. [Buy settings](#buy-settings)
+> 5. [Sell settings](#sell-settings)
+> 6. [Balance settings](#balance-settings)
+> 7. [Indicator settings](#indicator-settings)
+> 8. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 9. [Reversal trading settings](#reversal-trading-settings)
+> 10. [TrailMe settings](#trailme-settings)
+> 11. [Misc settings](#misc-settings)
 
+
+
+## Trading example
+
+![bb](https://user-images.githubusercontent.com/2372008/47218525-504f2580-d3ac-11e8-86b6-eacc10011737.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/BTCUSD/4v7xtwl5-Bollinger-Bands-Gunbot-trading-strategy/)*
+
+
+## How to work with this strategy
+
+The infographic below describes what triggers trades with this strategy.
 
 ![bollinger-bands](https://user-images.githubusercontent.com/2372008/40925551-4a0d684c-681a-11e8-8ea6-f0e6fba1af56.PNG)
 
 >[BB tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
-
-## Examples
-
-#### Pure Bollinger bands 
-
-![bb](https://user-images.githubusercontent.com/2372008/39155141-170508f4-4751-11e8-8bf1-bae50941d8f0.png)
-
-**Scenario:** *buy at ` LOW_BB` 5, sell at `HIGH_BB` 5.*
-
-Great for relatively fast scalping, but it can be risky to just rely on Bollinger Bands. In this example, after the last buy prices dropped a lot and you have a bag to worry about.
-
-
-
-
-
-#### Bollinger bands + Stochastic
-
-![bb-stoch-800](https://user-images.githubusercontent.com/2372008/39155142-171dd636-4751-11e8-9c09-7bc84166943f.png)
-
-**Scenario:** *buy at ` LOW_BB` 5, sell at `HIGH_BB` 5. Additionally use `STOCH_BUY_LEVEL` 20 and `STOCH_SELL_LEVEL` 80 for confirming oversold/overbought conditions after the Bollinger Bands values have been met.*
-
-This particular setting traded less often, but managed to find lower lows for buy orders. The gains per trade were bigger and the bot managed to sell each time. 
 
 
 
