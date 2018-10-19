@@ -29,7 +29,7 @@ To refine this strategy, other indicators are available to be used as confirmati
 ## Trading example
 
 ![macd](https://user-images.githubusercontent.com/2372008/47229545-41766c00-d3c8-11e8-989f-67ab1b50b653.PNG)
-*Example of how trading with the gain strategy can perform. [Details and settings](https://www.tradingview.com/chart/ETHUSD/1mG1CbWo-MACD-Gunbot-trading-strategy/)*
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/ETHUSD/1mG1CbWo-MACD-Gunbot-trading-strategy/)*
 
 
 
