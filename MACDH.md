@@ -13,17 +13,29 @@ To refine this strategy, other indicators are available to be used as confirmati
 
 
 > **Contents:**
-> 1. [Strategy parameters](#strategy-parameters)
-> 2. [Buy settings](#buy-settings)
-> 3. [Sell settings](#sell-settings)
-> 4. [Balance settings](#balance-settings)
-> 5. [Indicator settings](#indicator-settings)
-> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 7. [Reversal trading settings](#reversal-trading-settings)
-> 8. [TrailMe settings](#trailme-settings)
-> 9. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
+> 3. [Strategy parameters](#strategy-parameters)
+> 4. [Buy settings](#buy-settings)
+> 5. [Sell settings](#sell-settings)
+> 6. [Balance settings](#balance-settings)
+> 7. [Indicator settings](#indicator-settings)
+> 8. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 9. [Reversal trading settings](#reversal-trading-settings)
+> 10. [TrailMe settings](#trailme-settings)
+> 11. [Misc settings](#misc-settings)
 
 
+## Trading example
+
+![macdh](https://user-images.githubusercontent.com/2372008/47293430-6b1ed580-d60a-11e8-9270-821289d9a1ec.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/XRPUSD/HK0j4emv-MACDH-Gunbot-trading-strategy/)*
+
+
+
+## How to work with this strategy
+
+The infographic below describes what triggers trades with this strategy.
 
 ![macdh](https://user-images.githubusercontent.com/2372008/41107941-a4e7da44-6a73-11e8-9cfd-861e4dc12a46.PNG)
 

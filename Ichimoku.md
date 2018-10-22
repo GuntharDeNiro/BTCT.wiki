@@ -17,16 +17,29 @@ This strategy is not meant as a fast trading strategy. Don't be suprised about v
 
 
 > **Contents:**
-> 1. [Strategy parameters](#strategy-parameters)
-> 2. [Buy settings](#buy-settings)
-> 3. [Sell settings](#sell-settings)
-> 4. [Balance settings](#balance-settings)
-> 5. [Indicator settings](#indicator-settings)
-> 6. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 7. [Reversal trading settings](#reversal-trading-settings)
-> 8. [TrailMe settings](#trailme-settings)
-> 9. [Misc settings](#misc-settings)
+> 1. [Trading example](#trading-example)
+> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
+> 3. [Strategy parameters](#strategy-parameters)
+> 4. [Buy settings](#buy-settings)
+> 5. [Sell settings](#sell-settings)
+> 6. [Balance settings](#balance-settings)
+> 7. [Indicator settings](#indicator-settings)
+> 8. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 9. [Reversal trading settings](#reversal-trading-settings)
+> 10. [TrailMe settings](#trailme-settings)
+> 11. [Misc settings](#misc-settings)
 
+
+## Trading example
+
+![ichimoku](https://user-images.githubusercontent.com/2372008/47293428-6b1ed580-d60a-11e8-867b-3e565ed58752.PNG)
+*Example of how trading with this strategy can perform. [Details and settings](https://www.tradingview.com/chart/BCCBTC/uhhaxlTU-Ichimoku-Gunbot-trading-strategy/)*
+
+
+
+## How to work with this strategy
+
+The infographic below describes what triggers trades with this strategy.
 
 ![ichimoku](https://user-images.githubusercontent.com/2372008/41095948-5e9511ee-6a53-11e8-973c-8146ed802da4.PNG)
 *This example applies when `KUMO_SENTIMENTS` are enabled. With `KUMO_SENTIMENTS` set to false a trade would be placed on every crossing of Tenkan-sen and Kijun-sen, regardless if prices are above or under Kumo (the cloud).*
