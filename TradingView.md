@@ -83,14 +83,7 @@ The default value of 0.002 would place maximum orders of 0.002 BTC when used on 
 <td>false</td>
 <td><strong><em>Values: true or false.</strong></em> 
 
-<br>Setting this value to true enables pyramid selling, the amount for each pyramid sell order is defined by <code>TV_TRADING_LIMIT_SELL</code>.</td>
-</tr>
-<tr class="odd">
-<td><h5><code>PYRAMID_BUY</code></h5></td>
-<td>false</td>
-<td><strong><em>Values: true or false.</strong></em> 
-
-<br>Setting this value to true enables pyramid buying, the amount for each pyramid buy order is defined by <code>TV_TRADING_LIMIT_BUY_PYRAMID</code>.</td>
+<br>Setting this value to true enables pyramid selling, the amount for each pyramid sell order is defined by <code>TV_TRADING_LIMIT_SELL</code> and <code>TV_TRADING_LIMIT_BUY_PYRAMID</code></td>
 </tr>
 <tr class="even">
 <td><h5><code>TV_TRADING_LIMIT_SELL</code></h5></td>
