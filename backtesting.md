@@ -2,7 +2,9 @@
 
 
 
-> This is a paid add-on that works for Bitfinex, Binance, Bittrex, CEX, CoinBase Pro, Kraken and Poloniex.
+> **This is a paid add-on that works for Bitfinex, Binance, Bittrex, CEX, CoinBase Pro, Kraken and Poloniex.**
+>
+>NOTE: This add-on is included with Gunbot Pro Edition or Gunbot Ultimate Edition purchased AFTER release of Gunbot version 10. If you purchased one of these editions and did not receive this add-on please contact your reseller.
 
 The Gunbot backtesting add-on is a simulation of Gunbot running inside a free or paid TradingView account. The indicator on TradingView is called Gunbot Deluxe Tuners BE (Black Edition).
 
