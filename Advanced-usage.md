@@ -47,7 +47,7 @@ To run multiple instances of Gunbot, just make a copy of its folder for each ins
 
 - <code>port</code> - both in the GUI and ws section
 - <code>clientport</code> - in the ws section
-- <code>TOKEN</code> & <code>chat_id</code> in the bot section
+- <code>TOKEN</code> in the bot section
 
 
 
