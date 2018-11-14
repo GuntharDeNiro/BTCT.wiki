@@ -1,10 +1,10 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot v10**
+> **Latest stable version: Gunbot v11**
 >
 > This wiki is written for the latest stable release. 
 >
-> [[What's new in v10?|New in 10]]
+> [[What's new in v11?|New in 11]]
 
 
 ![charts](https://user-images.githubusercontent.com/2372008/43892916-a3c169b0-9bcd-11e8-878c-8010975df760.png)
