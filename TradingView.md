@@ -34,7 +34,11 @@ Before you start setting up your alerts, you need:
 
 ### Tradingview settings
 
-To run Gunbot with the TradingView add-on, the following are the only relevant settings. Normal Gunbot strategy and pair settings are not relevant and not used. Be sure to add one pair for the exchange you want to run TV on though (this can be any pair, it will not be used by the add-on)!
+To run Gunbot with the TradingView add-on, the following are the only relevant settings. Normal Gunbot strategy and pair settings are not relevant and not used unless <code>GB_TV</code> is enabled. 
+
+**Be sure to add one pair for the exchange you want to run TV on (this can be any pair, it will not be used by the add-on)!**
+
+Trading limits for buy orders are set in the configuration settings, optionally you can override these by specifying the trading limit in the alert message contents.
 
 
 
@@ -83,7 +87,7 @@ The default value of 0.002 would place maximum orders of 0.002 BTC when used on 
 <td>false</td>
 <td><strong><em>Values: true or false.</strong></em> 
 
-<br>Setting this value to true enables pyramid selling, the amount for each pyramid sell order is defined by <code>TV_TRADING_LIMIT_SELL</code> and <code>TV_TRADING_LIMIT_BUY_PYRAMID</code></td>
+<br>Setting this value to true enables pyramid trading, the amount for each pyramid order is defined by <code>TV_TRADING_LIMIT_SELL</code> or <code>TV_TRADING_LIMIT_BUY_PYRAMID</code>.</td>
 </tr>
 <tr class="even">
 <td><h5><code>TV_TRADING_LIMIT_SELL</code></h5></td>
@@ -217,23 +221,24 @@ You need the IMAP settings to configure Gunbot to listen to TradingView signals,
 
 The alerts messages have to be in the following format in order for Gunbot to act on them. Alerts follow the same standardized pair syntax that also apply for normal Gunbot usage. 
 
-Replace EXCHANGE in the examples with the exchange name where the trades should be placed.
+*Replace <code>EXCHANGE</code> with the name of your exchange.*
 
 
 
 ### For all exchanges
 
-- BUY_EXCHANGE_BTC-ETH would buy ETH using BTC		
+- BUY_EXCHANGE_BTC-ETH would buy ETH using BTC	
+- BUY_EXCHANGE_BTC-ETH_0.1 would buy ETH using BTC with a trading limit of 0.1 BTC	
 - SELL_EXCHANGE_USDT-BTC would sell BTC for USDT
 - STOPLOSS_EXCHANGE_BTC-PIVX would sell PIVX for BTC if stoploss is triggered
 
 
 
-### Poloniex exclusive alerts
+### Alerts for margin trading, supported on Poloniex, Huobi and Bitfinex
 
-- SHORT_POLONIEX_BTC-PIVX would send a short order for BTC-PIVX 
-- LONG_POLONIEX_BTC-PIVX would send a long order for BTC-PIVX 
-- CLOSE_POLONIEX_BTC-PIVX closes an open margin position
+- SHORT_EXCHANGE_BTC-PIVX would send a short order for BTC-PIVX 
+- LONG_EXCHANGE_BTC-PIVX would send a long order for BTC-PIVX 
+- CLOSE_EXCHANGE_BTC-PIVX closes an open margin position
 
 
 
