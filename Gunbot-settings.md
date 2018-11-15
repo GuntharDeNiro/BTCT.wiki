@@ -27,7 +27,7 @@ Make sure that no parameters are removed when setting it up. Make sure the JSON-
 
 ## Bot settings
 
-These settings define the core behaviour of Gunbot.
+These settings define the core behavior of Gunbot.
 
 
 
@@ -40,6 +40,13 @@ These settings define the core behaviour of Gunbot.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><h5><code>MULTIPLE_BASE</code></h5></td>
+<td>false</td>
+<td><strong><em>Values: true or false</strong></em>. 
+
+<br>Use this option to trade pairs with cross-over between quote and base (for example BTC-ETH and ETH-ADA). When enabled, Gunbot won't sell all available quote units when selling, instead it will only sell the invested funds. Also affect the TradingView add-on.</td>
+</tr>
 <tr>
 <td><h5><code>debug</code></h5></td>
 <td>false</td>
@@ -458,8 +465,7 @@ The following options exist for configuring exchange keys. Only fill in those th
 <td>YOURPASSPHRASE</td>
 <td>Enter your GDAX API passphrase. Only relevant for GDAX.
 
-<br>In case you use a different trading key than your master key, make sure that both keys use the same passphrase.
-</td>
+<br>In case you use a different trading key than your master key, make sure that both keys use the same passphrase.</td>
 </tr>
 <tr>
 <td><h5><code>delay</code></h5></td>
@@ -520,7 +526,7 @@ DATA = **DAT**
 
 QASH = **QSH**
 
-
+Kraken calls Bitcoin XBT, this is not an allowed input for pairs in Gunbot, use BTC instead.
 
 
 > **Warning:** Take care when you want to trade pairs that cross-over. You will need to set `KEEP_QUOTE` for each pair to make sure you leave no pair unfunded.

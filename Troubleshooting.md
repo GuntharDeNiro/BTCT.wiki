@@ -87,8 +87,7 @@ The following errors are **critical** and will prevent trading, they indicate Gu
 **Possible solutions:**
 
 - Double check if your master key and secret are correct and do not start or end with a blank space
-- Check if your system clock is synced with an internet time server. [Tool for Windows](http://www.timesynctool.com/) / [Info for Linux](https://www.howtogeek.com/tips/how-to-sync-your-linux-server-time-with-network-time-servers-ntp/)
-- Increase the exchange delay
+- Check if your system clock is synced with an internet time server. [Tool for Windows](http://www.timesynctool.com/) / [https://www.howtogeek.com/tips/how-to-sync-your-linux-server-time-with-network-time-servers-ntp/ Info for Linux]
 - Make sure both a valid master key and key are present in your config
 - Make sure your pairs actually exist on the exchange and conform to Gunbot pair syntax
 - Make sure all Gunbot files were correctly unzipped

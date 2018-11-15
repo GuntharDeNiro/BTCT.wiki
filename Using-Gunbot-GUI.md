@@ -40,15 +40,11 @@ To connect to a new exchange, select your exchange and fill in all the fields fo
 
 ## Starting and stopping the bot core
 
-Use the **Start bot core** button on the **Setting** page to start trading. A few seconds after starting the bot core you can start monitoring Gunbot on the dashboard. 
+Use the **Start bot core** button on the **Settings** page to start trading. A few seconds after starting the bot core you can start monitoring Gunbot on the dashboard. 
 
-![start-core](https://user-images.githubusercontent.com/2372008/43893102-2390f444-9bce-11e8-9b76-4d451458022b.PNG)
+![save-settings](https://user-images.githubusercontent.com/2372008/46599730-5f9abd00-cae8-11e8-98c3-2af0ac9df37e.PNG)
 
-While the bot core is running, every setting changed is applied immediately. 
-
-Because settings are applied immediately, make sure to stop the bot core in certain situations. 
-
-For example when adding a new pair with overrides, because otherwise Gunbot will first start trading that pair without overrides until you add them.
+If you have changed any settings, click the **Save changes** button to review and confirm your changes before they are applied. 
 
 
 ## Bot settings
@@ -136,7 +132,7 @@ The format is: BASECOIN-QUOTECOIN, where the base coin is the one used to buy an
 
 To start trading on a new pair, just enter the pair name, pick the exchange and strategy and hit the **Add** button. 
 
-When you want to (temporatily) stop trading a pair, use the **Enabled** toggle.
+When you want to temporarily stop trading a pair, use the **Enabled** toggle to disable the pair.
 
 ### Override settings
 
@@ -158,7 +154,7 @@ The dashboard shows information on all of your exchange accounts that Gunbot is 
 
 ### Portfolio value
 
-The portfolio value shows the value of your complete portfolio in various base currencies. This includes all holdings on exchange accounts that Gunbot is actively trading on.
+The portfolio value shows the value of your complete portfolio in various base currencies. This includes all pairs on exchange accounts that Gunbot is actively trading on - pairs that are not set in Gunbot are not reflected in the portfolio value.
 
 ### Wallet balances
 
@@ -184,7 +180,6 @@ The charts page shows a detailed overview for each active trading pair, this inc
 
 Charts are shown in realtime by default, as soon as you start moving around in a chart it is no longer automatically updated. Click the yellow **Realtime** dot to reset the chart to it's default settings.
 
-Be aware that indicators shown in charts are calculated with the same data Gunbot works with, however they will not (yet) always match how the Gunbot core calculates them, as indicator settings are not reflected in the charts.
 
 ### Core checks
 
