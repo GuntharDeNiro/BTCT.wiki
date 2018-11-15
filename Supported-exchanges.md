@@ -8,6 +8,7 @@ Gunbot currently supports trading at the following exchanges:
 - CEX
 - Coinbase Pro (GDAX)
 - Cryptopia
+- Huobi
 - Kraken
 - Kucoin
 - Poloniex
