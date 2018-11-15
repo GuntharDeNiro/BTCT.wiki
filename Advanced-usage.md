@@ -19,7 +19,7 @@ When connecting to the GUI for the first time, you'll probably encounter a brows
 
 #### Windows
 
-1. [Download](https://slproweb.com/download/Win32OpenSSL_Light-1_1_0h.exe) and install OpenSSL for windows
+1. [Download](https://slproweb.com/products/Win32OpenSSL.html) and install OpenSSL for windows
 2. Go to the following folder: C:\OpenSSL-Win64\bin\
 3. Right click "openssl" and run as administrator, a cmd window opens
 4. Run the following command: <code>req -newkey rsa:2048 -nodes -keyout localhost.key -x509 -days 365 -out localhost.crt</code> (you'll be asked to fill in some details, you can do this or leave the fields blank by hitting enter several times)
