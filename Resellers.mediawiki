@@ -50,16 +50,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 </tr>
 
 <tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">Cat</a></td>
-<td>|</td>
-<td><a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
-<td>|</td>
-<td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a></td>
-<td>|</td>
-<td>English, German, Dutch, Spanish</td>
-</tr>
-
-<tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=4535">coinrebels</a></td>
 <td>|</td>
 <td><a href="https://telegram.me/coinrebels">@coinrebels</a> / <a href="https://telegram.me/gunbotcom">@gunbotcom</a></td>
@@ -87,6 +77,16 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot-store.com/">gunbot-store.com</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a></td>
 <td>|</td>
 <td>French, English, Dutch, Russian</td>
+</tr>
+
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
+<td>|</td>
+<td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a></td>
+<td>|</td>
+<td>English, German, Dutch, Spanish</td>
 </tr>
 
 <tr>
