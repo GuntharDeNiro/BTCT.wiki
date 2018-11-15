@@ -79,25 +79,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>French, English, Dutch, Russian</td>
 </tr>
 
-<tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
-<td>|</td>
-<td><a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
-<td>|</td>
-<td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a></td>
-<td>|</td>
-<td>English, German, Dutch, Spanish</td>
-</tr>
 
-<tr>
-<td>N/A</td>
-<td>|</td>
-<td><a href="https://telegram.me/KryptoGB">@KryptoGB</a> / <a href="https://telegram.me/Soyab007">@Soyab007</a> / <a href="https://telegram.me/TruthBlitz">@TruthBlitz</a></td>
-<td>|</td>
-<td><a href="https://discord.gg/ue8eCyD">Gunbot Originals Discord</a> / <a href="https://bitcoingunbot.com/">bitcoingunbot.com</a></td>
-<td>|</td>
-<td>English, Vietnamese</td>
-</tr>
 
 <tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=171">cw</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=1757">x-online</a></td>
@@ -117,6 +99,16 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td><a href="https://www.crypto-tradingbot.com/">crypto-tradingbot.com</a></td>
 <td>|</td>
 <td>English, French, German, Luxembourgish</td>
+</tr>
+
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
+<td>|</td>
+<td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a></td>
+<td>|</td>
+<td>English, German, Dutch, Spanish</td>
 </tr>
 
 <tr>
@@ -147,6 +139,16 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td><a href="https://www.awesome-gunbot.com/">awesome-gunbot.com</a></td>
 <td>|</td>
 <td>English, German, Dutch</td>
+</tr>
+
+<tr>
+<td>N/A</td>
+<td>|</td>
+<td><a href="https://telegram.me/KryptoGB">@KryptoGB</a> / <a href="https://telegram.me/Soyab007">@Soyab007</a> / <a href="https://telegram.me/TruthBlitz">@TruthBlitz</a></td>
+<td>|</td>
+<td><a href="https://discord.gg/ue8eCyD">Gunbot Originals Discord</a> / <a href="https://bitcoingunbot.com/">bitcoingunbot.com</a></td>
+<td>|</td>
+<td>English, Vietnamese</td>
 </tr>
 
 <tr>
