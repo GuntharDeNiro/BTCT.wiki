@@ -10,7 +10,7 @@ Here's a quick overview of the most important changes introduced with Gunbot v11
 
 ### Upgrading
 
-Download the update and unpack it to a new folder, copy the <code>config.js</code> and <code>gunbotgui.db</code> files from your previous v10 installation into the new folder to keep your settings. 
+Download the update and unpack it to a new folder, copy the <code>config.js</code> and <code>gunbotgui.db</code> files from your previous v10 installation into the new folder to keep your settings. In case you used https for the v10 gui, also make sure to copy both the key and certificate files to the new folder.
 
 New strategy parameters for v11 will be automatically added through the gui the first time you update a strategy.
 
