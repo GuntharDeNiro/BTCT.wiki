@@ -5,8 +5,6 @@ Double Up (DU) is a Gunbot feature to automatically average down assets, bringin
 By bringing the average price per unit down, the price to exit the trade profitably gets lower.
 Of course, the obvious risk of averaging down is investing more in units that already dropped in price. Use this feature carefully.
 
-> Use the [DU guestimator sheet](https://docs.google.com/spreadsheets/d/1fTqYl-KkqYo1bCTQm1CoS1PcSoWW-oBFf2iLfXYFKyk) to simulate your DU settings. Feel free to make a copy of the file. Thanks [Trashdog01](https://telegram.me/Trashdog01)!
-
 
 > **Contents:**
 > 1. [How it works](#how-it-works)
@@ -54,7 +52,7 @@ The resulting sell order would have profitably sold all available units at a muc
 Configurable options for averaging down are:
 
 - **Buydown:** A minimum price difference between the last buy and next DU buy. Regardless which DU method is picked, buydown must be reached for a DU buy.
-- **DU method:** **HIGHBB** as shown above, **RSI** where DU buys are only placed within a configurable RSI range, a **numerical** value defining a percentage price drop compared to the last bought price. 
+- **DU method:** HIGHBB as shown above, or RSI where DU buys are only placed within a configurable RSI range. 
 - **Ratio:** Defines how much extra quote units are bought for each DU buy. 
 - **Frequency:** How many DU buy orders are allowed. 
 - **Trailing:** DU buy orders can optionally use trailing. 
@@ -95,15 +93,12 @@ Averaging down means that you buy more units at a lower price, bringing down the
 <tr>
 <td><h5><code>DU_METHOD</code></h5></td>
 <td>HIGHBB</td>
-<td><em><strong>Values: HIGHBB, RSI or numerical (expressing a percentage)</em>. 
+<td><em><strong>Values: HIGHBB or RSI</em>. 
 
 <br>This sets the trigger for placing buy orders with double up. 
-
 When set to <strong>HIGHBB</strong> Gunbot will start averaging down a bag when the actual upper Bollinger Band drops below bought price (not the distance from it as set in <code>HIGH_BB</code>) and the current price is a percentage below last bought price, as set in <code>DU_BUYDOWN</code>.
 
-When set to <strong>RSI</strong>, buy orders will only be placed when the set <code>RSI_BUY_LEVEL</code> is reached and the current price is a percentage below last bought price, as set in <code>DU_BUYDOWN</code>.
-
-When set to a <strong>numerical</strong> value like 2, buy orders will be placed when the price drops by 2% compared to the last bought price. Keep in mind that <code>DU_BUYDOWN</code> must still be reached when using numerical values for <code>DU_METHOD</code>.</td>
+<br>When set to <strong>RSI</strong>, buy orders will only be placed when the set <code>RSI_BUY_LEVEL</code> is reached and the current price is a percentage below last bought price, as set in <code>DU_BUYDOWN</code>.</td>
 </tr>
 <tr>
 <td><h5><code>DOUBLE_UP_CAP</code></h5></td>

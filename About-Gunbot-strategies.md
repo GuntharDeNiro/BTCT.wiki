@@ -53,18 +53,18 @@ See the table below for details about protections/constraints per method.
 
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>Method</th><th>Allows for pyramid buying?</th><th>Protection against buying above EMA?</th><th>Protection against selling below break-even point?</th></tr></thead><tbody>
- <tr><td><code>ADX</code></td><td>no</td><td>no</td><td>optional</td></tr>
+ <tr><td><code>ADX</code></td><td>no</td><td>no</td><td>no</td></tr>
  <tr><td><code>ATRTS</code></td><td>no</td><td>no</td><td>yes</td></tr>
  <tr><td><code>bb</code></td><td>no</td><td>yes</td><td>yes</td></tr>
- <tr><td><code>BBTA</code></td><td>no</td><td>no</td><td>optional</td></tr>
- <tr><td><code>EMASPREAD</code></td><td>no</td><td>no</td><td>optional</td></tr>
+ <tr><td><code>BBTA</code></td><td>no</td><td>no</td><td>no</td></tr>
+ <tr><td><code>EMASPREAD</code></td><td>no</td><td>no</td><td>no</td></tr>
  <tr><td><code>emotionless</code></td><td>no</td><td>yes</td><td>yes</td></tr>
  <tr><td><code>gain</code></td><td>no</td><td>yes</td><td>yes</td></tr>
- <tr><td><code>ichimoku</code></td><td>no</td><td>no</td><td>optional</td></tr>
- <tr><td><code>MACD</code></td><td>yes</td><td>no</td><td>optional</td></tr>
- <tr><td><code>MACDH</code></td><td>yes</td><td>no</td><td>optional</td></tr>
- <tr><td><code>pp</code></td><td>no</td><td>no</td><td>optional</td></tr>
- <tr><td><code>SMACROSS</code></td><td>yes</td><td>no</td><td>optional</td></tr>
+ <tr><td><code>ichimoku</code></td><td>no</td><td>no</td><td>no</td></tr>
+ <tr><td><code>MACD</code></td><td>yes</td><td>no</td><td>no</td></tr>
+ <tr><td><code>MACDH</code></td><td>yes</td><td>no</td><td>no</td></tr>
+ <tr><td><code>pp</code></td><td>no</td><td>no</td><td>no</td></tr>
+ <tr><td><code>SMACROSS</code></td><td>yes</td><td>no</td><td>no</td></tr>
  <tr><td><code>stepgain</code></td><td>no</td><td>yes</td><td>yes</td></tr>
  <tr><td><code>tsa</code></td><td>no</td><td>no</td><td>yes</td></tr>
  <tr><td><code>tssl</code></td><td>no</td><td>yes</td><td>yes</td></tr>

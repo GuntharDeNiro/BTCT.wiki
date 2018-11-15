@@ -1,7 +1,7 @@
 # API key requirements
 
 
-To use Gunbot you need to create an API key at your exchange. Through the API Gunbot can connect to the exchange and trade on your behalf. Gunbot uses the exchange assigned API key as license key to prevent fraud.
+To use Gunbot you need to create an API key at your exchange. Through the API Gunbot can connect to the exchange and trade on your behalf.
 
 
 On most exchanges you can find the option to create API keys on their account or settings page.
@@ -19,10 +19,9 @@ This page shows the minimum required settings per exchange to create a working A
 > 4. [CEX](#cex)
 > 5. [Cryptopia](#cryptopia)
 > 6. [Coinbase Pro](#coinbase-pro)
-> 7. [Huobi](#huobi)
-> 8. [Kraken](#kraken)
-> 9. [Kucoin](#kucoin)
-> 10. [Poloniex](#Poloniex)
+> 7. [Kraken](#kraken)
+> 8. [Kucoin](#kucoin)
+> 9. [Poloniex](#Poloniex)
 
 
 ## Binance
@@ -53,12 +52,6 @@ This page shows the minimum required settings per exchange to create a working A
 ## Coinbase Pro
 
 ![coinbase](https://user-images.githubusercontent.com/2372008/43724347-063e0ed0-999a-11e8-9370-6bbf43fbdce7.png)
-
-
-## Huobi
-
-![huobi](https://user-images.githubusercontent.com/2372008/48340559-2fa48380-e66b-11e8-978a-242b4bdca5ff.PNG)
-**Note that API keys not restricted to one or more IP addresses are automatically removed by Huobi after 90 days. To prevent frequently re-registering your key to use for Gunbot, it is strongly recommended to enable the IP restriction.**
 
 
 

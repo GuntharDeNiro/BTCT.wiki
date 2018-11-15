@@ -1,6 +1,7 @@
 # Backtesting add-on
 
 
+
 > **This is a paid add-on that works for Bitfinex, Binance, Bittrex, CEX, CoinBase Pro, Kraken and Poloniex.**
 >
 >NOTE: This add-on is included with Gunbot Pro Edition or Gunbot Ultimate Edition purchased AFTER release of Gunbot version 10. If you purchased one of these editions and did not receive this add-on please contact your reseller.

@@ -28,9 +28,9 @@ This process will repeat when prices keep dropping, enabling you to keep accumul
 
 With `TM_RT_SELL`, or when using `bb` as selling strategy, it's possible to place an RT_SELL at a higher rate than the previous RT_BUY, enabling you to reach a profitable exit point much faster.
 
-When prices reach an overall profitable price (EXIT POINT), a normal sell order is placed using the sell criteria of your strategy.
+When prices reach an overall profitable price (EXIT POINT), a normal sell order is placed.
 
-In case prices recover to the break even point before an RT_BUY could be made, the initial bag will be bought back to continue normal trading (RT_BUYBACK). Alternatively, you can set a custom level for buying back quote with `RT_BUY_UP_LEVEL`. 
+In case prices recover to the break even point before an RT_BUY could be made, the initial bag will be bought back to continue normal trading (RT_BUYBACK).
 
 **The exact process for reversal trading is dependant on the strategies used for buying or selling. There are slight differences described in detail below.**
 
@@ -51,35 +51,33 @@ The chosen buy strategy affects the way RT_BUY orders are executed, the sell str
 
 Optional steps in the flowcharts are only relevant when `TM_RT_SELL` and/or `RT_TREND_ENABLED` are enabled.
 
-### 1. Simplified flow for RT 
 
-*This flowchart shows the basic steps for reversal trading, not considering additional options like trailing or strategy specific conditions.*
+### 1. RT process for all strategies except `bb` and `stepgain`
 
-![rt-flowchart-basic-v11](https://user-images.githubusercontent.com/2372008/47076714-a5016d80-d1ff-11e8-9c5e-5d12b2a7e3e6.PNG)
-[Bigger image](https://user-images.githubusercontent.com/2372008/47076714-a5016d80-d1ff-11e8-9c5e-5d12b2a7e3e6.PNG)
-
+![reversal-trading-gain](https://user-images.githubusercontent.com/2372008/41205839-fab69cc4-6cfa-11e8-8b92-ac04ca3468ba.png)
+[Bigger image](https://user-images.githubusercontent.com/2372008/41205839-fab69cc4-6cfa-11e8-8b92-ac04ca3468ba.png)
 
 
+### 2. RT process for `bb`
 
-### 2. RT process for all strategies except `bb`
-
-![rt-flowchart-gain-v11](https://user-images.githubusercontent.com/2372008/47029958-02001380-d16d-11e8-8f7d-9f146fbbf24b.PNG)
-[Bigger image](https://user-images.githubusercontent.com/2372008/47029958-02001380-d16d-11e8-8f7d-9f146fbbf24b.PNG)
-
-
-### 3. RT process for `bb`
+![reversal-trading-bb](https://user-images.githubusercontent.com/2372008/41205837-fa68280a-6cfa-11e8-8416-614bef61fc61.png)
+[Bigger image](https://user-images.githubusercontent.com/2372008/41205837-fa68280a-6cfa-11e8-8416-614bef61fc61.png)
 
 *`LOW_BB`/`HIGH_BB` in reversal trading use the same settings as with regular trading on `bb`.*
 
-![rt-flowchart-bb-v11](https://user-images.githubusercontent.com/2372008/47029957-02001380-d16d-11e8-8cd6-f661deadf73d.PNG)
-[Bigger image](https://user-images.githubusercontent.com/2372008/47029957-02001380-d16d-11e8-8cd6-f661deadf73d.PNG)
 
+### 3. RT process for `stepgain` 
+
+![reversal-trading-stepgain](https://user-images.githubusercontent.com/2372008/44715288-b360c200-aab7-11e8-9578-bf4400c9570d.png)
+[Bigger image](https://user-images.githubusercontent.com/2372008/44715288-b360c200-aab7-11e8-9578-bf4400c9570d.png)
 
 
 
 ## Relevant settings
 
 Following settings options are available for reversal trading. 
+
+Reversal trading is available in most Gunbot strategies, on each strategy page you'll find an overview with only the relevant settings for that strategy.
 
 
 
@@ -119,7 +117,7 @@ When prices move upwards instead of downwards it can happen that the bag gets bo
 
 When set to 2 and the last RT_SELL happened at a price of 100, an RT_BUY occurs when price is 98 or lower. Reversal trading will then wait to sell for profit, or for another RT_SELL when prices keep dropping.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td><h5><code>RT_SELL_UP</code></h5></td>
 <td>0.3</td>
 <td><em><strong>Values: numerical - represents a percentage above the last buy price.</strong></em>
@@ -129,16 +127,6 @@ When set to 2 and the last RT_SELL happened at a price of 100, an RT_BUY occurs 
 When you set this to 1 and price increases 1% after an RT_BUY, sell trailing gets activated to place the next RT_SELL as high as possible. The sell range is configurable with <code>TRAIL_ME_RT_SELL_RANGE</code>.
 
 Optionally, you can use <code>RT_TREND_ENABLED</code> to only proceed with RT_SELL_UP when forecast trend indicates a strong uptrend.
-</td>
-</tr>
-<tr>
-<td><h5><code>RT_BUY_UP_LEVEL</code></h5></td>
-<td>0</td>
-<td><em><strong>Values: numerical - represents a percentage above the last sell price.</strong></em>
-
-<br>This sets the price to place an RT_BUY order above the last RT_SELL order, the price must be below the break-even point for this to work. The default value of 0 disables this feature.
-
-When you set this to 3 and price increases 3% after an RT_SELL, an RT_BUY order will be placed there instead of waiting for the price to hit the buyback point. Beware that will have a negative effect on the amount of quote units accumulated during RT, it functions as a kind of stop loss for reversal trading.
 </td>
 </tr>
 <tr class="odd">
@@ -171,7 +159,90 @@ At the end of the RT cycle, the pair <code>enabled</code> setting will be set to
 
 At the end of the RT cycle, the <code>RT_ENABLED</code> setting will be set to false for the pair.</td>
 </tr>
+<tr class="even">
+<td><h5><code>RT_BUYLVL</code></h5></td>
+<td>1</td>
+<td><em><strong>Values: 1 / 2 / 3 – represents steps.</strong></em>
 
+<br>This sets which step should be considered for RT_BUY orders:
+
+1: Buy when price drops below <code>RT_BUYLVL1</code> and the trend reverses or price hits <code>RT_BUYLVL2</code>. 
+2: Buy when price drops below <code>RT_BUYLVL2</code> and the trend reverses or price hits <code>RT_BUYLVL3</code>. 
+3: Buy when price drops below <code>RT_BUYLVL3</code> and the trend reverses.
+</td>
+</tr>
+<tr class="odd">
+<td><h5><code>RT_BUYLVL1</code></h5></td>
+<td>0.6</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Defines the first level below the last bought price to be considered for buying. Only used when <code>RT_BUYLVL</code> is set to 1.
+
+When set to 1, this means that the price needs to be at least 1 percent below the last bought price.
+</td>
+</tr>
+<tr class="even">
+<td><h5><code>RT_BUYLVL2</code></h5></td>
+<td>2</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Defines the second level below the last bought price to be considered for buying. Used when <code>RT_BUYLVL</code> is set to 1 or 2.
+
+When set to 2, this means that the price needs to be at least 2 percent below the last bought price.
+</td>
+</tr>
+<tr class="odd">
+<td><h5><code>RT_BUYLVL3</code></h5></td>
+<td>70</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Defines the third level below the last bought price to be considered for buying. Used when <code>RT_BUYLVL</code> is set to 2 or 3.
+
+When set to 10, this means that the price needs to be at least 10 percent below the last bought price.
+</td>
+</tr>
+<tr class="even">
+<td><h5><code>RT_SELLLVL</code></h5></td>
+<td>1</td>
+<td><em><strong>Values: 1 / 2 / 3 – represents steps.</strong></em>
+
+<br>This sets which step should be considered for RT_SELL orders:
+
+1: Sell when price drops below <code>RT_SELLLVL1</code> and the trend reverses or price hits <code>RT_SELLLVL2</code>. 
+2: Sell when price drops below <code>RT_SELLLVL2</code> and the trend reverses or price hits <code>RT_SELLLVL3</code>. 
+3: Sell when price drops below <code>RT_SELLLVL3</code> and the trend reverses.
+</td>
+</tr>
+<tr class="odd">
+<td><h5><code>RT_SELLLVL1</code></h5></td>
+<td>0.6</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Defines the first level below the last sell price to be considered for selling. Only used when <code>RT_SELLLVL</code> is set to 1.
+
+When set to 1, this means that the price needs to be at least 1 percent below the last sell price.
+</td>
+</tr>
+<tr class="even">
+<td><h5><code>RT_SELLLVL2</code></h5></td>
+<td>2</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Defines the second level below the last sell price to be considered for selling. Used when <code>RT_SELLLVL</code> is set to 1 or 2.
+
+When set to 2, this means that the price needs to be at least 2 percent below the last sell price.
+</td>
+</tr>
+<tr class="odd">
+<td><h5><code>RT_SELLLVL3</code></h5></td>
+<td>70</td>
+<td><em><strong>Values: numerical – represents a percentage.</strong></em>
+
+<br>Defines the third level below the last sell price to be considered for selling. Used when <code>RT_SELLLVL</code> is set to 2 or 3.
+
+When set to 10, this means that the price needs to be at least 10 percent below the last sell price.
+</td>
+</tr>
 <tr class="even">
 
 <td><h5><code>RT_MAXBAG_PROTECTION</code></h5></td>

@@ -3,14 +3,17 @@
 * **How to get Gunbot**
   - [[Purchasing Gunbot|Purchasing Gunbot]]
   - [[Resellers|https://github.com/GuntharDeNiro/BTCT/wiki/Resellers]]
-* **About**  
-  - [[What's new in v11?|New in 11]]
+* **Exchanges**  
   - [[Supported exchanges|Supported exchanges]] ​
 * **Getting started**
   - [[Quickstart|Quickstart]]
-  - [[Installation|Installing-upgrading]]
+  - [[What's new in v10?|New in 10]]
+  - [[Installation |Installing-upgrading]]
+  - [[Troubleshooting|Troubleshooting]]
+* **Configuration**
   - [[Using Gunbot GUI|Using Gunbot GUI]] 
   - [[Gunbot settings|Gunbot settings]] 
+  - [[Advanced usage|Advanced usage]]
 * **Trading strategies**
   - [[About Gunbot strategies|About Gunbot strategies]]
   - [[ADX|ADX]]
@@ -28,20 +31,13 @@
   - [[SMAcross|SMAcross]]
   - [[Trailing stop - stop limit|TSSL]]
   - [[Time series analysis|TSA]]
-* **Other trading features**  
-  - [[Balance settings|balance settings]]  
-  - [[Confirming indicators|confirming indicators]] 
-  - [[Dollar cost avg (DCA)|Double up]]
-  - [[Reversal trading|Reversal trading]]
-  - [[Trailme|Trailme]]  
-  - [[Misc settings|misc settings]]    
 * **Various**  
+  - [[Reversal trading|Reversal trading]]
+  - [[Double Up|Double up]]
   - [[Logs|logs]]
   - [[Handling bags|Handling bags]]
   - [[Acronyms|Acronyms]]   
   - [[Candlestick period|Candlestick period]]
-  - [[Advanced usage|Advanced usage]]
-  - [[Troubleshooting|Troubleshooting]]
   - [[Wiki feedback|https://docs.google.com/forms/d/1QwufBGpCVZ24J6Er9WRxzM-0MQhusY9dLJHaOvbem3c/]]
 * **Add-ons**
   - [[TradingView|TradingView]]
