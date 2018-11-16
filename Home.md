@@ -7,7 +7,7 @@
 > [[What's new in v11?|New in 11]]
 
 
-![charts](https://user-images.githubusercontent.com/2372008/43892916-a3c169b0-9bcd-11e8-878c-8010975df760.png)
+![gunbot-charts](https://user-images.githubusercontent.com/2372008/48616770-ddc66b00-e994-11e8-8ffb-850b176c1c7d.PNG)
 
 
 <table>
