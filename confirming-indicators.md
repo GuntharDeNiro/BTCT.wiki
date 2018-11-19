@@ -150,7 +150,7 @@ When set to 1, the spread must reach at least 1% before <code>EMASPREAD</code> c
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Setting this to true will make sure Gunbot only sells when both strategy selling conditions and <code>MFI_BUY_LEVEL</code>/<code>MFI_SELL_LEVEL</code> are met.</td>
+<br>Setting this to true will make sure Gunbot only trades when both strategy conditions and <code>MFI_BUY_LEVEL</code>/<code>MFI_SELL_LEVEL</code> are met.</td>
 </tr>
 <tr>
 <td><h5><code>MFI_BUY_LEVEL</code></h5></td>
