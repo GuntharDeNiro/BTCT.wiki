@@ -35,6 +35,9 @@ The infographic below describes what triggers trades with this strategy.
 
 ![bollinger-bands](https://user-images.githubusercontent.com/2372008/40925551-4a0d684c-681a-11e8-8ea6-f0e6fba1af56.PNG)
 
+*Note that this description is kept simple intentionally. In reality prices also need to be below <code>BUY_LEVEL</code> before a buy is triggered.*
+
+
 >[BB tuner (thanks @allanster!)](https://gunthy.org/forum/index.php/topic,1788.0.html)
 
 
