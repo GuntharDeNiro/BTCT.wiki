@@ -34,7 +34,7 @@ Before you start setting up your alerts, you need:
 
 ### Tradingview settings
 
-To run Gunbot with the TradingView add-on, the following are the only relevant settings. Normal Gunbot strategy and pair settings are not relevant and not used unless <code>GB_TV</code> is enabled. 
+To run Gunbot with the TradingView add-on, the following are the only relevant settings. Normal Gunbot strategy and pair settings are not relevant and not used unless <code>TV_GB</code> is enabled. 
 
 **Be sure to add one pair for the exchange you want to run TV on (this can be any pair, it will not be used by the add-on)!**
 
