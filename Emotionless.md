@@ -38,7 +38,7 @@ Following settings options are available for `emotionless` and can be set in the
 These settings are global and apply to all pairs running this strategy. When you want a specific parameter to be different for one or more pairs, use an [[override|Gunbot-settings#overrides]] at the pair level.
 
 
-Using the `BUY_METHOD` and `SELL_METHOD` parameters you can combine different methods for buying and selling. This strategy page assumes both `BUY_METHOD` and `SELL_METHOD` are set to `emotionless`. Accepted values are all strategy names as listed [[here|About-Gunbot-strategies]]. As Gunbot Lite only supports trading with Emotionless, this is not relevant for Gunbot Lite users.
+Using the `BUY_METHOD` and `SELL_METHOD` parameters you can combine different methods for buying and selling. This strategy page assumes both `BUY_METHOD` and `SELL_METHOD` are set to `emotionless`. Accepted values are all strategy names as listed [[here|About-Gunbot-strategies]].
 
 
 ### Buy settings
