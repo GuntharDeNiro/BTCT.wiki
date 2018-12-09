@@ -81,15 +81,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>English, Thai, Urdu</td>
 </tr>
 
-<tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=1659">Exquitas</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=21">Swordfish85</a></td>
-<td>|</td>
-<td><a href="https://telegram.me/exquitas">@exquitas</a> / <a href="https://telegram.me/Sword_Fish">@Sword_Fish</a></td>
-<td>|</td>
-<td><a href="https://www.crypto-tradingbot.com/">crypto-tradingbot.com</a></td>
-<td>|</td>
-<td>English, French, German, Luxembourgish</td>
-</tr>
 
 <tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
@@ -146,10 +137,10 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td><a href="https://telegram.me/exquitas">@exquitas</a> / <a href="https://telegram.me/Sword_Fish">@Sword_Fish</a> / <a href="https://telegram.me/ThiagoAnnibal">@ThiagoAnnibal</a> / <a href="https://telegram.me/bestnaf">@bestnaf</a> / <a href="https://telegram.me/manhdn">@manhdn</a> / <a href="https://telegram.me/spiftheninja">@spiftheninja</a> / <a href="https://telegram.me/altGear">@altGear</a> / <a href="https://telegram.me/TeddyScoops">@TeddyScoops</a> / <a href="https://telegram.me/AutoCoinBot">@AutoCoinBot</a> / <a href="https://telegram.me/AndreaPomposelli">@AndreaPomposelli</a> / <a href="https://telegram.me/ColorizeLiveSupport">@ColorizeLiveSupport</a> / <a href="https://telegram.me/Gaato77">@Gaato77</a> / <a href="https://telegram.me/NickAlbernas">@NickAlbernas</a> / <a href="https://telegram.me/Civil_Finance">@Civil_Finance</a></td>
 <td>|</td>
-<td><a href="http://gunbot.info/">gunbot.info</a> / 
+<td><a href="https://www.crypto-tradingbot.com/">crypto-tradingbot.com</a> / <a href="http://gunbot.info/">gunbot.info</a> / 
 <a href="https://bitcoinninjas.org">Bitcoin Ninjas</a> / <a href="http://cwgunbot.shop">CW Gunbot Shop</a> / <a href="https://autocoinbot.com">AutoCoinBot</a> / <a href="http://colorize.club">Colorize Club</a> / <a href="https://gunbotprime.com">Gunbot Prime</a></td>
 <td>|</td>
-<td>English, Russian, Portuguese, Italiano, Spanish</td>
+<td>English, Russian, Portuguese, Italiano, Spanish, French, German, Luxembourgish</td>
 </tr>
 </tbody>
 </table>
