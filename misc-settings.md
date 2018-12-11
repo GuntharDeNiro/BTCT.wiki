@@ -40,6 +40,13 @@ Setting a stop limit at 60 would make sure that all holdings for a coin are sold
 You should only enable this when you want to sell your current holdings immediately.</td>
 </tr>
 <tr>
+<td><h5><code>TRADES_TIMEOUT</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical - represents time in seconds.</strong></em>
+
+<br>Sets a timeout between two trades for a single pair, in this time no trades will be placed. Affects all trade types except stop limit orders.</td>
+</tr>
+<tr>
 <td><h5><code>COUNT_SELL</code></h5></td>
 <td>9999</td>
 <td><em><strong>Values: numerical – represents a number of strategy sell orders.</strong></em>
