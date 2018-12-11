@@ -40,7 +40,10 @@ Indicators in Gunbot are calculated with live data. For example for a 14 period 
 
 <br>Setting this to true will enable [ADX](https://www.investopedia.com/terms/a/adx.asp) as a confirming indicator, only allowing trades when the trend strong enough to meet or exceeds the set <code>ADX_LEVEL</code>. 
 
-ADX measures both up- and downtrends, when DI + is lower than DI - prices are moving up (these values are visible in the logs). When DI - is lower than DI +, prices are moving down. The ADX value indicates the strength of the current up- or downtrend.</td>
+ADX measures both up- and downtrends, when DI+ is lower than DI- prices are moving up (these values are visible in the logs). When DI- is lower than DI+, prices are moving down. The ADX value indicates the strength of the current up- or downtrend.
+
+A buy order is confirmed when ADX is above <code>ADX_LEVEL</code> and DI- is lower than DI+.
+A sell order is confirmed when ADX is above <code>ADX_LEVEL</code> and DI- is higher than DI+.
 </tr>
 <tr>
 <td><h5><code>ADX_LEVEL</code></h5></td>
