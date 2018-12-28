@@ -380,9 +380,9 @@ If you only want to use this indicator for buying or selling, but not both, then
 
 <br>Set this to the [StochRSI](https://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochrsi) level you want to allow sell orders at.
 
-<code>RSI_METHOD</code> = oscillator: when set to 0.8, sell orders will only be placed when StochRSI is 0.8 or higher.
+<code>STOCHRSI_METHOD</code> = oscillator: when set to 0.8, sell orders will only be placed when StochRSI is 0.8 or higher.
 
-<code>RSI_METHOD</code> = cross: when set to 0.8, sell orders will only be placed when StochRSI crosses under 0.8.</td>
+<code>STOCHRSI_METHOD</code> = cross: when set to 0.8, sell orders will only be placed when StochRSI crosses under 0.8.</td>
 </tr>
 <tr>
 <td><h5><code>STOCHRSI_LENGTH</code></h5></td>
