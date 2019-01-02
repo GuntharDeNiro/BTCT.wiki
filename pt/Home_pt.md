@@ -1,6 +1,6 @@
 ## Bem vindo ao Wiki em português do Gunbot!
 
->**Última versão: GUNBOT Stable - v.10**
+>**Última versão: GUNBOT Stable - v.11**
 
 ![Gunbot logo](https://user-images.githubusercontent.com/2372008/43892916-a3c169b0-9bcd-11e8-878c-8010975df760.png)
 
@@ -17,6 +17,6 @@ Gunbot é usado por milhares de usuários e tem uma comunidade incrível ❤️
 
 Nosso objetivo é construir a máquina de dinheiro perfeita.
 
-**ISENÇÃO DE RESPONSABILIDADE**: As informações fornecidas neste wiki não constituem conselhos de investimento, aconselhamento financeiro, conselhos de negociação ou qualquer outro tipo de aconselhamento, e você não deve tratar qualquer conteúdo do wiki como tal. Gunbot não recomenda que qualquer ativo seja comprado, vendido ou mantido por você. Nada neste site deve ser tomado como uma oferta para comprar, vender ou manter uma criptomoeda. Realize sua própria auditoria e consulte sua consultoria financeira antes de tomar qualquer decisão de investimento. O Gunbot não será responsável pelas decisões de investimento que você fizer com base nas informações publicadas neste wiki.
+**AVISO**: As informações fornecidas neste wiki não constituem conselhos de investimento, aconselhamento financeiro, conselhos de negociação ou qualquer outro tipo de aconselhamento, e você não deve tratar qualquer conteúdo do wiki como tal. Gunbot não recomenda que qualquer ativo seja comprado, vendido ou mantido por você. Nada neste site deve ser tomado como uma oferta para comprar, vender ou manter uma criptomoeda. Realize sua própria auditoria e consulte sua consultoria financeira antes de tomar qualquer decisão de investimento. O Gunbot não será responsável pelas decisões de investimento que você fizer com base nas informações publicadas neste wiki.
 
 Origem do projeto: [Bitcoin Talk thread](https://bitcointalk.org/index.php?topic=1715214.0).
