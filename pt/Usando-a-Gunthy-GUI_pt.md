@@ -57,7 +57,7 @@ Em **Settings > Preferences > Bot Settings** você pode modificar o núcleo do b
 ![bot-settings](https://user-images.githubusercontent.com/2372008/43892730-101d116e-9bcd-11e8-94c2-55ba8ec4e045.PNG)
 
 
-[[Documentação detalhada para Configurações do Bot|Configuring-Gunbot#bot-settings]]
+[[Documentação detalhada para Configurações do Bot|Gunbot-settings#bot-settings]]
 
 ## Configurações do notificador do Telegram
 
@@ -65,7 +65,7 @@ Gunbot pode enviar notificações via Telegram para cada trade que ocorrer. Para
 
 ![telegram-settings](https://user-images.githubusercontent.com/2372008/43892785-375dc156-9bcd-11e8-861d-d44883bbbf7e.PNG)
 
-[[Documentação detalhada e instruções para criar um Bot no Telegram|Configuring-Gunbot#telegram-settings-part-of-bot-section]]
+[[Documentação detalhada e instruções para criar um Bot no Telegram|Gunbot-settings#telegram-settings-part-of-bot-section]]
 
 ## Configurações do TradingView add-on
 
@@ -79,7 +79,7 @@ Em **Settings > Preferences > Imap Listener** você pode conectar o seu servidor
 
 Assim que o ouvinte IMAP estiver habilitado, o Gunbot processará apenas os alertas do TradingView que chegarem no meail conectado.
 
-[[Documentação detalhada para o Ouvinte IMAP|Configuring-Gunbot#imap-listener-settings-for-tradingview-plugin]]
+[[Documentação detalhada para o Ouvinte IMAP|Gunbot-settings#imap-listener-settings-for-tradingview-plugin]]
 
 Para configurar como os alertas são processados, vá em **Settings > Preferences > TradingView**.
 
