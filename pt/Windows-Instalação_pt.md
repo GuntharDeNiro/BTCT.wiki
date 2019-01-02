@@ -14,7 +14,7 @@ Gunbot Starter edition: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 >Dependendo das configurações do sistema, talvez seja necessário adicionar uma regra de firewall para permitir o tráfego de entrada e saída na porta TCP 5000.
 
-Nota para usuários do core: no v10, por padrão, a GUI inicia automaticamente, mas o processamento de pares, não. Para habilitar, defina "start":true no config.js.
+Nota para usuários do core: por padrão, a GUI inicia automaticamente, mas o processamento de pares, não. Para habilitar, defina "start":true no config.js.
 
 Tem problemas? Reinicie seu computador e tente as etapas exatas novamente. Vá para [[Solução de problemas|Solução-de-problemas_pt]] se seus problemas persistirem.
 
