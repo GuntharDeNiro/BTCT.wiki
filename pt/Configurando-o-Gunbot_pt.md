@@ -27,11 +27,7 @@ Recomenda-se usar os valores padrão, a menos que você saiba o que está fazend
 | :---: | :---: | --- |
 | `MULTIPLE_BASE` | false | **Valor: true ou false.** Use essa opção para trocar de par com cross-over entre quote e base (por exemplo, BTC-ETH e ETH-ADA). Quando ativado, o Gunbot não venderá todas as unidades de cotação disponíveis durante a venda, em vez disso, ele só venderá os fundos investidos. Também afeta o complemento TradingView. |
 | `debug` | false | **Valor: true ou false.** Usado para mostrar mensagens de depuração no bot, quando definido como true. Só use isso se você realmente precisar depurar alguma coisa.|
-|`BOT_DELAY`| 1 | **Valor: numérico - representa tempo em segundos.** Bot atrasará o processamento de um novo par por um determinado período de segundos.
-
-Útil quando o Gunbot solicita dados mais rapidamente do que a API do Exchange permite. Como o atraso necessário depende da quantidade de pares e da velocidade que seu sistema precisa para alternar os pares, não há valores recomendados.
-
-Esta é a configuração global para o atraso do bot, quando é definido mais alto que o atraso específico da troca na seção de troca, `BOT_DELAY` se aplica.|
+|`BOT_DELAY`| 1 | **Valor: numérico - representa tempo em segundos.** Bot atrasará o processamento de um novo par por um determinado período de segundos. Útil quando o Gunbot solicita dados mais rapidamente do que a API do Exchange permite. Como o atraso necessário depende da quantidade de pares e da velocidade que seu sistema precisa para alternar os pares, não há valores recomendados. Esta é a configuração global para o atraso do bot, quando é definido mais alto que o atraso específico da troca na seção de troca, `BOT_DELAY` se aplica.|
 |`BOT_CCLEAN`|2|**Valor: numérico - representa tempo em horas.** Esse parâmetro força o cache do Gunbot a ser limpo, reiniciando o bot a cada x horas. Essa configuração não é acionada `TRADES_TIMEOUT`. _Apenas configure isso para um valor baixo quando seu bot realmente tiver problemas de não negociar após um longo período de uso._|
 |`CANCEL_ORDERS_ENABLED`|true| **Valor: true ou false.** Quando definido como true, o bot removerá pedidos não cumpridos quando o preço tiver se afastado do preço de compra ou venda para pedidos não cumpridos. _Defina isso como falso se você trocar manualmente em pares que você também roda com o Gunbot_.|
 |`CANCEL_ORDERS_CYCLE_CAP`| 1 | **Valor: numérico - representa um número de ciclos.** Define o número de ciclos a aguardar antes que o bot possa cancelar ordens abertas.|
