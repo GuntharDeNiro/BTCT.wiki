@@ -8,7 +8,13 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <table>
 <thead>
 <tr class="header">
+<th><b> </b></th>
+<th>|</th>
 <th><b>Master Dealers</b></th>
+<th>|</th>
+<th><b> </b></th>
+<th>|</th>
+<th><b> </b></th>
 </tr>
 </thead>
 <thead>
