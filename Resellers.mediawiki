@@ -8,6 +8,11 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <table>
 <thead>
 <tr class="header">
+<th><b>Master Dealers</b></th>
+</tr>
+</thead>
+<thead>
+<tr class="header">
 <th><b>Forum</b></th>
 <th>|</th>
 <th><b>Telegram</b></th>
