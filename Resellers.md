@@ -9,11 +9,11 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <thead>
 <tr class="header">
 <th><b> </b></th>
-<th>|</th>
-<th><b>Master Dealers</b></th>
-<th>|</th>
+<th> </th>
+<th><b>### Master Dealers</b></th>
+<th> </th>
 <th><b> </b></th>
-<th>|</th>
+<th> </th>
 <th><b> </b></th>
 </tr>
 </thead>
@@ -112,7 +112,19 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td>English, German, Dutch</td>
 </tr>
-
+<tr>
+</tr>
+<thead>
+<tr class="header">
+<th><b> </b></th>
+<th> </th>
+<th><b>### Affiliates</b></th>
+<th> </th>
+<th><b> </b></th>
+<th> </th>
+<th><b> </b></th>
+</tr>
+</thead>
 <tr>
 <td>Gunbot Affilliates</td>
 <td>|</td>
