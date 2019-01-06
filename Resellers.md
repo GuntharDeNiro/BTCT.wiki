@@ -8,9 +8,9 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <table>
 <thead>
 <tr class="header">
-<th><b> </b></th>
+<th><b>Master Dealers</b></th>
 <th> </th>
-<th><b>### Master Dealers</b></th>
+<th><b> </b></th>
 <th> </th>
 <th><b> </b></th>
 <th> </th>
@@ -112,17 +112,29 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td>English, German, Dutch</td>
 </tr>
-<tr>
-</tr>
+</table>
+
+<table>
 <thead>
 <tr class="header">
-<th><b> </b></th>
-<th> </th>
-<th><b>### Affiliates</b></th>
+<th><b>Affiliates</b></th>
 <th> </th>
 <th><b> </b></th>
 <th> </th>
 <th><b> </b></th>
+<th> </th>
+<th><b> </b></th>
+</tr>
+</thead>
+<thead>
+<tr class="header">
+<th><b>Forum</b></th>
+<th>|</th>
+<th><b>Telegram</b></th>
+<th>|</th>
+<th><b>Links</b></th>
+<th>|</th>
+<th><b>Languages</b></th>
 </tr>
 </thead>
 <tr>
