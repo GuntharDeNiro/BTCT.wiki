@@ -1,6 +1,6 @@
 == Authorized resellers == 
 
-This is the only complete list of all authorized Gunbot resellers. You can apply to become a reseller by contacting [https://gunthy.org/forum/index.php?action=profile;u=1 Gunthar].
+This is the only complete list of all authorized Gunbot resellers. You can apply to become a reseller by contacting <a href="https://gunthy.org/forum/index.php?action=profile;u=1">Gunthar</a>.
 
 
 This list is regularly updated. Do not trust any reseller who is not on this list!
