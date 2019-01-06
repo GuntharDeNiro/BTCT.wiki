@@ -20,16 +20,6 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <tbody>
 
 <tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=2459">3KyNoX</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=16">criptonauta</a></td>
-<td>|</td>
-<td><a href="https://telegram.me/eKyNoX">@eKyNoX</a> / <a href="https://telegram.me/Criptonauta">@Criptonauta</a></td>
-<td>|</td>
-<td><a href="http://noxen.net/">noxen.net</a> / <a href="https://gunbot.com.br/">gunbot.com.br</a></td>
-<td>|</td>
-<td>French, English, Portuguese, Spanish</td>
-</tr>
-
-<tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=1494">Aitor</a></td>
 <td>|</td>
 <td><a href="https://telegram.me/AitorRuiz">@AitorRuiz</a></td>
