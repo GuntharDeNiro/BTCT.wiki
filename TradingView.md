@@ -180,7 +180,9 @@ You need the IMAP settings to configure Gunbot to listen to TradingView signals,
 <tr class="even">
 <td><h5><code>authorized_froms</code></h5></td>
 <td>[&quot;<a href="mailto:noreply@tradingview.com">noreply@tradingview.com</a>&quot;]</td>
-<td>Sets the email addresses that should be processed for incoming alerts. Multiple address are possible if you enter them like this: "email-1@mail.com","email-2@mail.com"</td>
+<td>Sets the email addresses that should be processed for incoming alerts. 
+
+<br>Multiple address are possible if you enter them like this: "email-1@mail.com","email-2@mail.com"</td>
 </tr>
 <tr class="odd">
 <td><h5><code>user</code></h5></td>
