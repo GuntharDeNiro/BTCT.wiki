@@ -126,7 +126,7 @@ When set to 1, a maximum number of 1 double up orders will be placed to average 
 <tr>
 <td><h5><code>DU_BUYDOWN</code></h5></td>
 <td>2</td>
-<td><em><strong>Values: numerical, ranging between 1 and 99 - represents a percentage.</strong></em>
+<td><em><strong>Values: numerical - represents a percentage.</strong></em>
 
 <br>The minimum price drop compared to the last bought price that needs to occur for double up buys to be placed.</td>
 </tr>
