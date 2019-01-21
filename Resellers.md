@@ -104,7 +104,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 </tr>
 
 <tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=259">pim</a></td>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=259">boekenbox</a></td>
 <td>|</td>
 <td><a href="https://telegram.me/boekenbox">@boekenbox</a> / <a href="https://telegram.me/medeeiros">@medeeiros</a></td>
 <td>|</td>
