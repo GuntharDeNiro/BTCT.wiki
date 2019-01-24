@@ -1,4 +1,4 @@
-== Authorized resellers == 
+# Authorized resellers
 
 This is the only complete list of all authorized Gunbot resellers. You can apply to become a reseller by contacting <a href="https://gunthy.org/forum/index.php?action=profile;u=1">Gunthar</a>.
 
@@ -8,13 +8,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <table>
 <thead>
 <tr class="header">
-<th><b>Master Dealers</b></th>
-<th> </th>
-<th><b> </b></th>
-<th> </th>
-<th><b> </b></th>
-<th> </th>
-<th><b> </b></th>
+<th><h3>Master Dealers</h3></th>
 </tr>
 </thead>
 <thead>
@@ -65,7 +59,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <td>|</td>
 <td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a> / <a href="https://telegram.me/Nova_tec">@Nova_tec</a></td>
 <td>|</td>
-<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot-store.com/">gunbot-store.com</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a></td>
+<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot-store.com/">gunbot-store.com</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a> / <a href="https://t.me/gunbot_ru (https://t.me/gunbot_ru)">Russian Telegram group</a></td>
 <td>|</td>
 <td>French, English, Dutch, Russian</td>
 </tr>
@@ -117,13 +111,7 @@ This list is regularly updated. Do not trust any reseller who is not on this lis
 <table>
 <thead>
 <tr class="header">
-<th><b>Affiliates</b></th>
-<th> </th>
-<th><b> </b></th>
-<th> </th>
-<th><b> </b></th>
-<th> </th>
-<th><b> </b></th>
+<th><h3>Affiliates</h3></th>
 </tr>
 </thead>
 <thead>
