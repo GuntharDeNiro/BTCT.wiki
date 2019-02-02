@@ -15,14 +15,15 @@ This page shows the minimum required settings per exchange to create a working A
 > **Contents:**
 > 1. [Binance](#binance)
 > 2. [Bitfinex](#bitfinex)
-> 3. [Bittrex](#bittrex)
-> 4. [CEX](#cex)
-> 5. [Cryptopia](#cryptopia)
-> 6. [Coinbase Pro](#coinbase-pro)
-> 7. [Huobi](#huobi)
-> 8. [Kraken](#kraken)
-> 9. [Kucoin](#kucoin)
-> 10. [Poloniex](#Poloniex)
+> 3. [Bitmex](#bitmex)
+> 4. [Bittrex](#bittrex)
+> 5. [CEX](#cex)
+> 6. [Cryptopia](#cryptopia)
+> 7. [Coinbase Pro](#coinbase-pro)
+> 8. [Huobi](#huobi)
+> 9. [Kraken](#kraken)
+> 10. [Kucoin](#kucoin)
+> 11. [Poloniex](#Poloniex)
 
 
 ## Binance
@@ -33,6 +34,11 @@ This page shows the minimum required settings per exchange to create a working A
 ## Bitfinex
 
 ![bitfinex](https://user-images.githubusercontent.com/2372008/41608792-a2b74dac-73e9-11e8-9388-40e856dd1bc9.png)
+
+
+## Bitmex
+
+![bitmex](https://user-images.githubusercontent.com/2372008/51178181-1a91de00-18c2-11e9-8f83-9f8254887f0f.png)
 
 
 ## Bittrex
@@ -58,8 +64,6 @@ This page shows the minimum required settings per exchange to create a working A
 ## Huobi
 
 ![huobi](https://user-images.githubusercontent.com/2372008/48340559-2fa48380-e66b-11e8-978a-242b4bdca5ff.PNG)
-**Note that API keys not restricted to one or more IP addresses are automatically removed by Huobi after 90 days. To prevent frequently re-registering your key to use for Gunbot, it is strongly recommended to enable the IP restriction.**
-
 
 
 ## Kraken

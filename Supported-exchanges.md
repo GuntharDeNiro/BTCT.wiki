@@ -5,6 +5,7 @@ Gunbot currently supports trading at the following exchanges:
 - Binance
 - Bittrex
 - Bitfinex
+- Bitmex (+Testnet)
 - CEX
 - Coinbase Pro (GDAX)
 - Cryptopia

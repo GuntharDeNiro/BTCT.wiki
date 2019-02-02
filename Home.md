@@ -1,13 +1,13 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Latest stable version: Gunbot v11**
+> **Gunbot v12 will be released on 03/02/2019**
 >
 > This wiki is written for the latest stable release. 
 >
-> [[What's new in v11?|New in 11]]
+> [[What's new in v12?|New in 12]]
 
 
-![gunbot-charts](https://user-images.githubusercontent.com/2372008/48616770-ddc66b00-e994-11e8-8ffb-850b176c1c7d.PNG)
+![dashboard](https://user-images.githubusercontent.com/2372008/52167539-aefe9c00-271c-11e9-9f1e-5be6b1d224e4.png)
 
 
 <table>
@@ -37,7 +37,11 @@ Gunbot is used by thousands of users and has an awesome community :heart:
 
 
 
-**DISCLAIMER:** The information provided on this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of advice, and you should not treat any of the wiki's content as such. Gunbot does not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisory before making any investment decision. Gunbot will not be held responsible for the investment decisions you make based on the information published on this wiki. 
+
+<hr>
+
+
+> **DISCLAIMER:** The information provided on this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of advice, and you should not treat any of the wiki's content as such. Gunbot does not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisory before making any investment decision. Gunbot will not be held responsible for the investment decisions you make based on the information published on this wiki. 
 
 
 Project origin: [BitcoinTalk thread](https://bitcointalk.org/index.php?topic=1715214.0).

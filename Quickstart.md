@@ -53,7 +53,8 @@ After installing, you can login to the GUI by opening `localhost:5000` in a brow
 
 To be able to trade, you need to enter the exchange [[API key|api]] and secret. To enter these in the Gunbot GUI, go to **Settings > Trading > Exchanges**.
 
-![exchanges](https://user-images.githubusercontent.com/2372008/43892707-fac5ac72-9bcc-11e8-8ee7-b563336e6d00.PNG)
+![image](https://user-images.githubusercontent.com/2372008/51753012-154e4380-20b9-11e9-936f-79c1566fddd1.png)
+
 
 Select your exchange and fill in all the fields for this exchange.
 
@@ -62,6 +63,7 @@ Select your exchange and fill in all the fields for this exchange.
 - **Key:** The API key used for trading, can be the same as Master Key. This key must exist in the same exchange account as the Master Key.
 - **Secret:** The API secret for the Key.
 - **Delay:** The delay factor (in seconds) for processing pairs on this exchange. Setting this to 10 should work in almost all cases, you can lower it later to speed up pair processing after you've verified that everything works.
+- **GUNTHY wallet:** Your wallet address for GUNTHY tokens. Read more about [[managing API keys|API key management]].
 
 
 
@@ -69,7 +71,8 @@ Select your exchange and fill in all the fields for this exchange.
 
 Before you start trading with Gunbot you'll need to configure a trading strategy to later assign to a trading pair. Do this, go to **Settings > Strategies > Strategy Configurator**.
 
-![modify-strategy](https://user-images.githubusercontent.com/2372008/43892831-6046b10e-9bcd-11e8-9f8f-aa48c0d123e4.PNG)
+![image](https://user-images.githubusercontent.com/2372008/51757361-724ef700-20c3-11e9-8690-3b957b96a75b.png)
+
 
 The easiest option to begin with, and learn how Gunbot works, is with the [Emotionless:](Emotionless) strategy. Make sure that the [balance settings](Emotionless#balance-settings) reflect the amount of base currency Gunbot is allowed to use for each buy order and that the correct trading fees are set.
 
@@ -82,7 +85,7 @@ The easiest option to begin with, and learn how Gunbot works, is with the [Emoti
 
 Add one or more trading pairs and assign them the strategy you configured in the previous step. To do so, go to **Settings > Trading > Trading Pairs**.
 
-![add-pair](https://user-images.githubusercontent.com/2372008/43892851-6f5be43e-9bcd-11e8-911d-eb02e2aff0ed.PNG)
+![image](https://user-images.githubusercontent.com/2372008/51761865-792f3700-20ce-11e9-8a4e-ba331b806136.png)
 
 [[Read about how trading pairs work in Gunbot|Gunbot-settings#pairs]]
 
@@ -92,7 +95,7 @@ Add one or more trading pairs and assign them the strategy you configured in the
 
 To start trading the configured pairs, click on the **START BOT CORE** button on the **Settings** page. 
 
-![start-core](https://user-images.githubusercontent.com/2372008/43893102-2390f444-9bce-11e8-9b76-4d451458022b.PNG)
+![image](https://user-images.githubusercontent.com/2372008/51761890-8ea46100-20ce-11e9-90ea-4eb69773d510.png)
 
 To monitor your Gunbot, go to the **Dashboard**. It can take a small moment for data to appear on the dashboard after starting the bot core. Refresh the dashboard after a few seconds if it's empty at first.
 
@@ -102,9 +105,8 @@ Make sure to keep the computer Gunbot runs on powered on. It will not be able to
 
 ## 7. Making changes
 
-When you want to make any changes such as adding a new trading pair, be aware that the settings take effect immediately. 
+When you want to make any changes such as adding a new trading pair, all changes are queued and will take effect once you hit the **SAVE CHANGES** button.
 
-If you intend to make numerous changes and don’t wish these to take effect straight away, make sure to stop the bot core first on the **Settings** page. 
 
 [[Read more about working with the Gunbot GUI|Using-Gunbot-GUI]]
 
