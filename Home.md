@@ -7,9 +7,6 @@
 > [[What's new in v12?|New in 12]]
 
 
-![dashboard](https://user-images.githubusercontent.com/2372008/52167539-aefe9c00-271c-11e9-9f1e-5be6b1d224e4.png)
-
-
 <table>
 <thead>
 <tr class="header">
@@ -34,6 +31,9 @@ No need for a subscription, a one time fee gets you lifetime support and softwar
 Gunbot is used by thousands of users and has an awesome community :heart:
 
 *We aim to build the perfect money machine.*
+
+
+![dashboard](https://user-images.githubusercontent.com/2372008/52167539-aefe9c00-271c-11e9-9f1e-5be6b1d224e4.png)
 
 
 
