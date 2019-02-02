@@ -267,5 +267,5 @@ The alerts messages have to be in the following format in order for Gunbot to ac
 - CLOSELONG_BITFINEX_USD-BTC
 - CLOSESHORT_BITFINEX_USD-BTC
 
-Trading limits can only be specifically defined in buy/long alerts, for other alerts or buy/long alerts without specified amounts, the limits as set in your TradingView settings apply.
+Trading limits can only be specifically defined in buy/long/short alerts, for other alerts or buy/long/short alerts without specified amounts, the limits as set in your TradingView settings apply.
 
