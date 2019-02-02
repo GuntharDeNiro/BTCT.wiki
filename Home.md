@@ -7,6 +7,11 @@
 > [[What's new in v12?|New in 12]]
 
 
+
+
+
+**Gunbot is an easy to use, advanced crypto trading bot. You define your trading strategy and watch Gunbot do the trading for you. Enabling you to get up to hundreds of profitable trades per day, 24/7.**
+
 <table>
 <thead>
 <tr class="header">
@@ -17,9 +22,6 @@
 </tr>
 </thead>
 </table>
-
-
-**Gunbot is an easy to use, advanced crypto trading bot. You define your trading strategy and watch Gunbot do the trading for you. Enabling you to get up to hundreds of profitable trades per day, 24/7.**
 
 
 For security reasons, Gunbot runs on your local computer or your server only. This way your trading API secret stays private, and nobody can influence your trading.
