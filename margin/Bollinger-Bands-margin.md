@@ -21,7 +21,7 @@ This page describes how margin trading on Bitmex works with the [[Bollinger Band
 
 ## How to work with this strategy
 
-> Using tssl (margin) is only meaningful with <code>MEAN_REVERSION</code> enabled. The info below assumes you have set this.
+> Using <code>bb</code> (margin) is only meaningful with <code>MEAN_REVERSION</code> enabled. The info below assumes you have set this.
 
 The expected behavior for margin trading with Gunbot is that it will open one position, either long or short, and close this position when the target is reached. When the stop is hit before profitably closing a trade, Gunbot will place a stop order at loss. After closing a position, Gunbot will again look to open a new long or short position. Gunbot will not add to existing open positions.
 
