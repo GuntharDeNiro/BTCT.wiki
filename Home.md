@@ -1,6 +1,6 @@
 ## Welcome to the Gunbot wiki! 
 
-> **Gunbot v12 will be released on 03/02/2019**
+> **Latest stable release: Gunbot v12**
 >
 > This wiki is written for the latest stable release. 
 >
