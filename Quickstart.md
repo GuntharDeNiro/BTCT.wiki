@@ -53,7 +53,7 @@ After installing, you can login to the GUI by opening `localhost:5000` in a brow
 
 To be able to trade, you need to enter the exchange [[API key|api]] and secret. To enter these in the Gunbot GUI, go to **Settings > Trading > Exchanges**.
 
-![image](https://user-images.githubusercontent.com/2372008/51753012-154e4380-20b9-11e9-936f-79c1566fddd1.png)
+![exchange-keys](https://user-images.githubusercontent.com/2372008/52206416-707ef380-287a-11e9-8f93-881abdbe9e5b.png)
 
 
 Select your exchange and fill in all the fields for this exchange.
@@ -63,7 +63,14 @@ Select your exchange and fill in all the fields for this exchange.
 - **Key:** The API key used for trading, can be the same as Master Key. This key must exist in the same exchange account as the Master Key.
 - **Secret:** The API secret for the Key.
 - **Delay:** The delay factor (in seconds) for processing pairs on this exchange. Setting this to 10 should work in almost all cases, you can lower it later to speed up pair processing after you've verified that everything works.
-- **GUNTHY wallet:** Your wallet address for GUNTHY tokens. Read more about [[managing API keys|API key management]].
+
+
+#### Register API keys to GUNTHY wallet (optional)
+
+Manage your own API keys by registering a GUNTHY wallet address. After the initial key registration you will be able to update the API keys used for Gunbot any time you like, at no cost.
+
+
+Read more about [[managing API keys|API key management]].
 
 
 

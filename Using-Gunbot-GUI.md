@@ -25,7 +25,7 @@ The GUI can be accessed from the local system Gunbot runs on, or from machines o
 
 On **Settings > Trading > Exchanges** you can manage your exchange connections. 
 
-![image](https://user-images.githubusercontent.com/2372008/51822566-0c3dbc00-22dd-11e9-9726-995813c81dce.png)
+![exchange-keys](https://user-images.githubusercontent.com/2372008/52206416-707ef380-287a-11e9-8f93-881abdbe9e5b.png)
 
 You can use Gunbot to trade on multiple exchange simultaneously. Trading pairs for the connected exchange are processed in parallel.
 
@@ -36,7 +36,17 @@ To connect to a new exchange, select your exchange and fill in all the fields fo
 - **Key:** The API key used for trading, can be the same as Master Key. This key must exist in the same exchange account as the Master Key.
 - **Secret:** The API secret for the Key.
 - **Delay:** The delay factor (in seconds) for processing pairs on this exchange. Setting this to 10 should work in almost all cases, you can lower it later to speed up pair processing after you've verified that everything works.
-- **GUNTHY wallet (optional):** Your wallet address for GUNTHY tokens. Read more about [[managing API keys|API key management]].
+
+
+#### Register API keys to GUNTHY wallet (optional)
+
+Manage your own API keys by registering a GUNTHY wallet address. After the initial key registration you will be able to update the API keys used for Gunbot any time you like, at no cost.
+
+
+Read more about [[managing API keys|API key management]].
+
+
+
 
 
 ## Starting and stopping the bot core
