@@ -52,7 +52,9 @@ In Gunbot, use your registered API key as master key. Optionally you can use a s
 
 Enter your GUNTHY wallet address on **Settings > Prefences > Gunthy Wallet**.
 
-Enter **your** GUNTHY wallet address. All of your API keys are then registered to this wallet address. If you add registered keys to Gunbot after already having set your wallet address, the new keys are automatically registered to this wallet.
+Enter **your** GUNTHY wallet address. All of your API keys are then registered to this wallet address. 
+
+When you add registered keys to Gunbot after already having set your wallet address, the new keys are automatically registered to this wallet.
 
 ![image](https://user-images.githubusercontent.com/2372008/52208512-32390280-2881-11e9-96fb-29367a31d618.png)
 
