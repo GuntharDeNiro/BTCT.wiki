@@ -3,7 +3,7 @@
 >[Info on Ichimoku cloud](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ichimoku_cloud)
 
 
-TBD
+Using the Ichimoku indicator, you can setup Gunbot to trade when a complete candle crosses Kumo, Tenkan-Sen or Kijun-Sen. You can configure which line should be used for buy and/or sell orders.
 
 
 > **Warning:**
@@ -11,23 +11,17 @@ TBD
 
 
 > **Contents:**
-> 1. [Trading example](#trading-example)
-> 2. [How to work with this strategy](#how-to-work-with-this-strategy)
-> 3. [Strategy parameters](#strategy-parameters)
-> 4. [Buy settings](#buy-settings)
-> 5. [Sell settings](#sell-settings)
-> 6. [Balance settings](#balance-settings)
-> 7. [Indicator settings](#indicator-settings)
-> 8. [Dollar cost avg settings](#dollar-cost-avg-settings)
-> 9. [Reversal trading settings](#reversal-trading-settings)
-> 10. [TrailMe settings](#trailme-settings)
-> 11. [Misc settings](#misc-settings)
-> 12. [Placeholders](#placeholders)
-
-
-## Trading example
-
-TBD
+> 1. [How to work with this strategy](#how-to-work-with-this-strategy)
+> 2. [Strategy parameters](#strategy-parameters)
+> 3. [Buy settings](#buy-settings)
+> 4. [Sell settings](#sell-settings)
+> 5. [Balance settings](#balance-settings)
+> 6. [Indicator settings](#indicator-settings)
+> 7. [Dollar cost avg settings](#dollar-cost-avg-settings)
+> 8. [Reversal trading settings](#reversal-trading-settings)
+> 9. [TrailMe settings](#trailme-settings)
+> 10. [Misc settings](#misc-settings)
+> 11. [Placeholders](#placeholders)
 
 
 
