@@ -46,6 +46,8 @@ For example: when set to 10, trading BTC-ALT and you have 1 BTC available at the
 <td><em><strong>Values: true or false.</strong></em>
 
 <br>Alternative method for setting the investment per buy order to use all available base currency at the time the trade takes place.
+
+<blockquote>This parameter is irrelevant for trading at Bitmex.</blockquote>
 </td>
 </tr>
 <tr>
