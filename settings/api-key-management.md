@@ -3,10 +3,6 @@
 After the initial license registration, you can manage your own API keys and change them anytime. With GUNTHY token, license ownership is validated on the blockchain.
 
 
-<hr>
-<strong>GUNTHY token will first use a testnet called Robsten to do live tests of airdrops</strong>. When setting up your wallet, choose the Robsten network instead of the mainnet and use the Robsten smart contract address as listed in the guide below. When all works well, we'll switch to mainnet and make an announcement.
-<hr>
-
 
 > #### Warning:
 >
@@ -37,22 +33,29 @@ GUNTHY is an ERC-20 token, this means that most Ethereum wallets are compatible.
 
 Use this smart contract to add the GUNTHY token to your wallet: https://etherscan.io/address/0x3684b581db1f94b721ee0022624329feb16ab653
 
-><strong>Use this address until we switch to mainnet</strong>:  https://ropsten.etherscan.io/address/0x3725fb13126a90e4e259f3de9b702bf241c452a8
-
 Contract address: <code>0x3684b581db1f94b721ee0022624329feb16ab653</code>
 
-> Contract address on Robsten (testnet): <code>0x3725fb13126a90e4e259f3de9b702bf241c452a8</code>
+If your wallet software asks about the number of decimals to use for GUNTHY, enter 18.
 
 Read more about the [steps to create a GUNTHY wallet](#steps-to-create-a-gunthy-wallet).
 
-#### Step 3. Add your exchange(s) and GUNTHY wallet address in Gunbot
+#### Step 3a. Enter your exchange API key(s) 
 
-In Gunbot, add your registered API key as master key. Optionally you can use a secondary API key for trading, this key needs to exist in the same exchange account as the registered API. 
+Enter your exchange key(s) on **Settings > Trading > Exchanges**.
 
-Enter **your** GUNTHY wallet address. You can use the same wallet for multiple exchanges.
+In Gunbot, use your registered API key as master key. Optionally you can use a secondary API key for trading, this key needs to exist in the same exchange account as the registered API. 
+
+![exchange-keys](https://user-images.githubusercontent.com/2372008/52206416-707ef380-287a-11e9-8f93-881abdbe9e5b.png)
 
 
-![image](https://user-images.githubusercontent.com/2372008/51822566-0c3dbc00-22dd-11e9-9726-995813c81dce.png)
+#### Step 3b. Register your GUNTHY wallet address
+
+Enter your GUNTHY wallet address on **Settings > Prefences > Gunthy Wallet**.
+
+Enter **your** GUNTHY wallet address. All of your API keys are then registered to this wallet address. If you add registered keys to Gunbot after already having set your wallet address, the new keys are automatically registered to this wallet.
+
+![image](https://user-images.githubusercontent.com/2372008/52208512-32390280-2881-11e9-96fb-29367a31d618.png)
+
 
 
 #### Step 4. Receive GUNTHY airdrop
@@ -60,6 +63,8 @@ Enter **your** GUNTHY wallet address. You can use the same wallet for multiple e
 After you've connected an exchange, you'll receive an airdrop of 1000 GUNTHY per registered API key.
 
 To use Gunbot, your wallet must hold 1000 GUNTHY for each exchange in use.
+
+> During the initial rollout of the new license system, airdrops are not yet automatic. Gunbot will work without a token balance until this process is fully tried and tested.
 
 
 <hr>
@@ -79,6 +84,19 @@ The key is then automatically licensed to be used in combination with your GUNTH
 <hr>
 
 
+## Updating GUNTHY wallet 
+
+If you need to switch to another GUNTHY wallet, you can update it on **Settings > Prefences > Gunthy Wallet**.
+
+All of your registered API keys connected to the old wallet address will be registered to the new wallet address after updating it.
+
+
+![image](https://user-images.githubusercontent.com/2372008/52209089-15053380-2883-11e9-9e71-1476b536210b.png)
+
+
+<hr>
+
+
 ## FAQ
 
 
@@ -90,13 +108,9 @@ No, when you manage your own API keys there are no costs for changing them.
 
 You can update your API keys as often as you want.
 
-#### Can I use the same GUNTHY wallet for multiple exchange API keys.
-
-Yes.
-
 #### I have more than one registered API key for the same exchange, what to do?
 
-If you have multiple registered API keys for the same exchange, each key needs to be registered to a different GUNTHY wallet. 
+If you have multiple registered API keys for the same exchange, each key needs to be registered to a different GUNTHY wallet. You must run multiple Gunbot instances to do so.
 
 #### Can I change my API key to another exchange?
 
@@ -114,7 +128,7 @@ No. Airdrops are on a per key basis. Every time you use a new registered key in 
 
 #### Can't I just use any wallet address?
 
-Abuse will not be tolerated. Only use your own GUNTHY wallet address in Gunbot. Using your own wallet address is the only way to receive the required amount of tokens.
+Abuse will not be tolerated. Only use your own GUNTHY wallet address in Gunbot. Using your own wallet address is the only way to receive and control the required amount of tokens.
 
 
 <hr>
