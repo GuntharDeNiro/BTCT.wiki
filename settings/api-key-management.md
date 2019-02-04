@@ -110,6 +110,10 @@ No, when you manage your own API keys there are no costs for changing them.
 
 You can update your API keys as often as you want.
 
+#### Can I run multiple Gunbot instances using the same GUNTHY wallet?
+
+Yes.
+
 #### I have more than one registered API key for the same exchange, what to do?
 
 If you have multiple registered API keys for the same exchange, each key needs to be registered to a different GUNTHY wallet. You must run multiple Gunbot instances to do so.
