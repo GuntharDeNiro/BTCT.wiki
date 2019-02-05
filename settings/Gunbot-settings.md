@@ -85,15 +85,6 @@ The following options exist for configuring exchange keys. Only fill in those th
 <br>In case you use a different trading key than your master key, make sure that both keys use the same passphrase.</td>
 </tr>
 <tr>
-<td><h5><code>gunthy_wallet</code></h5></td>
-<td>Your GUNTHY wallet address</td>
-<td>Enter your GUNTHY wallet address.
-
-<br>Set the GUNTHY wallet address that you want to use. If the wallet is used for the first time, you'll get a token airdrop on this address. This parameter is optional, if you don't want to use a GUNTHY wallet you can remove this parameter from the config.
-
-Read more about how this is used on [[Managing API keys|API key management]].</td>
-</tr>
-<tr>
 <td><h5><code>delay</code></h5></td>
 <td>1</td>
 <td><strong><em>Values: numerical – represents time in seconds.</strong></em> 
