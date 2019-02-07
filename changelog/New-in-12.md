@@ -19,7 +19,7 @@ New strategy parameters for v12 will be automatically added through the gui the 
 *Due to new libraries used, you cannot simply overwrite the executable for this release.*
 
 
-**Download your copy of Gunbot: **
+**Download your copy of Gunbot:**
 
 Gunbot Standard edition and higher: https://github.com/GuntharDeNiro/BTCT/releases
 
