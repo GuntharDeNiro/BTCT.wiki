@@ -46,13 +46,11 @@ A short position is then opened when both of the following confirmations happens
 2. The "future Kumo" is bearish/red (Kumo value of x periods in the future, defined by <code>DISPLACEMENT</code>).
 
 ### Close 
-A long position is closed when the last/current candle crosses under Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be below the selected item. 
+A long position is closed when the last/current candle crosses under Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be below the selected item. Alternatively, you can set a ROE target for closing a position.
 
-A short position is closed when the last/current candle crosses over Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be above the selected item.
+A short position is closed when the last/current candle crosses over Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be above the selected item. Alternatively, you can set a ROE target for closing a position.
 
-<code>ROE</code> must be reached to close a position.
-
-You can configure which of the three items is used for closing a position, with <code>TENKAN_CLOSE</code>, <code>KIJUN_CLOSE</code> or <code>KUMO_CLOSE</code>. If multiple of these parameters are set to true, the first of which occurs will close the position.
+You can configure which of the three items is used for closing a position, with <code>TENKAN_CLOSE</code>, <code>KIJUN_CLOSE</code>, <code>KUMO_CLOSE</code> or <code>ROE_CLOSE</code>. If multiple of these parameters are set to true, the first of which occurs will close the position.
 
 
 ### Stop
