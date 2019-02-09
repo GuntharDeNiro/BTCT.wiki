@@ -29,7 +29,7 @@ For this strategy it is recommended to use an additional momentum indicator to c
 
 ### Long / Buy
 Before a long position is opened, one of the following conditions must occur to put Gunbot on "long alert":
-1. The last/current candle crosses over Kumo. This means that all of open, close, high and low must be above Kumo (assuming <code>KUMO_SENTIMENTS</code> is enabled).
+1. The last/current candle crosses over Kumo. This means that all of open, close, high and low must be above Kumo.
 2. Tenkan-sen crosses over Kijun-sen, above Kumo.
 
 A long position is then opened when both of the following confirmations happens in a later cycle, they do not have to happen in the same cycle:
@@ -38,7 +38,7 @@ A long position is then opened when both of the following confirmations happens 
 
 ### Short / Sell
 Before a short position is opened, one of the following conditions must occur to put Gunbot on "short alert":
-1. The last/current candle crosses below Kumo. This means that all of open, close, high and low must be below Kumo (assuming <code>KUMO_SENTIMENTS</code> is enabled).
+1. The last/current candle crosses below Kumo. This means that all of open, close, high and low must be below Kumo.
 2. Tenkan-sen crosses under Kijun-sen, below Kumo.
 
 A short position is then opened when both of the following confirmations happens in a later cycle, they do not have to happen in the same cycle:
@@ -357,16 +357,6 @@ Do not enable multiple stop methods.
 Do not enable multiple stop methods.
 </td>
 </tr>
-<tr>
-<td><h5><code>KUMO_SENTIMENTS</code></h5></td>
-<td>true</td>
-<td><em><strong>Values: true or false.</strong></em>
-
-<br>Enable this to only allow trades when they are confirmed by a strong trend. Set this to false to ignore Kumu trends. 
-
-<br>When disabled, Kumo is not considered for trading with <code>ichimoku</code>. Trades will then happen on Tenkan-sen/Kijun-Sen crossings, without Kumo confirmation.
-</td>
-</tr>
 </tbody>
 </table>
 
@@ -422,6 +412,7 @@ The following parameters in <code>config.js</code> have no function for this str
 | `KIJUN_SELL` | Placeholder. |
 | `KUMO_BUY` | Placeholder. |
 | `KUMO_SELL` | Placeholder. |
+| `KUMO_SENTIMENTS` | Placeholder. |
 | `LONG_LEVEL` | Placeholder. |
 | `LOW_BB` | Placeholder. |
 | `MACD_LONG` | Placeholder. |
