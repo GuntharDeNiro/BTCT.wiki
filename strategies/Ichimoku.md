@@ -319,6 +319,16 @@ Do not enable multiple sell methods.
 </td>
 </tr>
 <tr>
+<td><h5><code>KUMO_SENTIMENTS</code></h5></td>
+<td>true</td>
+<td><em><strong>Values: true or false.</strong></em>
+
+<br>Enable this to only allow trades when they are confirmed by the cloud. Set this to false to ignore Kumu trends. 
+
+<br>When enabled, buy orders can only happen above Kumo, sell orders can only happen below Kumo.
+</td>
+</tr>
+<tr>
 <td><h5><code>ICHIMOKU_PROTECTION</code></h5></td>
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
@@ -382,7 +392,6 @@ The following parameters in <code>config.js</code> have no function for this str
 | `KIJUN_CLOSE` | Placeholder. |
 | `KIJUN_STOP` | Placeholder. |
 | `KUMO_CLOSE` | Placeholder. |
-| `KUMO_SENTIMENTS` | Placeholder. |
 | `KUMO_STOP` | Placeholder. |
 | `LEVERAGE` | Placeholder. |
 | `LONG_LEVEL` | Placeholder. |
