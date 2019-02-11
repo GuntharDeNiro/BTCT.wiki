@@ -28,10 +28,10 @@ Using the Ichimoku indicator, you can setup Gunbot to trade when a complete cand
 ## How to work with this strategy
 
 ### Buying
-A buy order is placed when the last candle goes completely below Kumo, Tenkan-Sen or Kijun-Sen. You can configure which line should be used for buy orders.
+A buy order is placed when the current candle goes completely below Kumo, Tenkan-Sen or Kijun-Sen. You can configure which line should be used for buy orders.
 
 ### Selling 
-A sell order is placed when the last candle goes completely above Kumo, Tenkan-Sen or Kijun-Sen. You can configure which line should be used for sell orders.
+A sell order is placed when the current candle goes completely above Kumo, Tenkan-Sen or Kijun-Sen. You can configure which line should be used for sell orders.
 
 Using an additional momentum indicator is recommended.
 
@@ -293,7 +293,7 @@ Do not enable multiple buy methods.
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to buy when the last candle moves completely above Kumo.
+<br>Enable this to sell when the last candle moves completely above Kumo.
 
 Do not enable multiple sell methods.
 </td>
@@ -303,7 +303,7 @@ Do not enable multiple sell methods.
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to buy when the last candle moves completely above Kijun-sen.
+<br>Enable this to sell when the last candle moves completely above Kijun-sen.
 
 Do not enable multiple sell methods.
 </td>
@@ -313,7 +313,7 @@ Do not enable multiple sell methods.
 <td>true</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to buy when the last candle moves completely above Tenkan-sen.
+<br>Enable this to sell when the current candle moves completely above Tenkan-sen.
 
 Do not enable multiple sell methods.
 </td>

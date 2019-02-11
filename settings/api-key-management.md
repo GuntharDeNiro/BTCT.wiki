@@ -21,7 +21,7 @@ After the initial license registration, you can manage your own API keys and cha
 
 ## Registering API keys to a GUNTHY wallet address
 
-After your reseller registered an API key to be used for Gunbot, you can take control and update it yourself. This is how it works:
+After your reseller registered an [[API key|api]] to be used for Gunbot, you can take control and update it yourself. This is how it works:
 
 #### Step 1: Reseller registers your API key to be used with Gunbot.
 

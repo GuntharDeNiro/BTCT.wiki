@@ -29,7 +29,7 @@ For this strategy it is recommended to use an additional momentum indicator to c
 
 ### Long / Buy
 Before a long position is opened, one of the following conditions must occur to put Gunbot on "long alert":
-1. The last/current candle crosses over Kumo. This means that all of open, close, high and low must be above Kumo.
+1. The current candle crosses over Kumo. This means that all of open, close, high and low must be above Kumo.
 2. Tenkan-sen crosses over Kijun-sen, above Kumo.
 
 A long position is then opened when both of the following confirmations happens in a later cycle, they do not have to happen in the same cycle:
@@ -38,7 +38,7 @@ A long position is then opened when both of the following confirmations happens 
 
 ### Short / Sell
 Before a short position is opened, one of the following conditions must occur to put Gunbot on "short alert":
-1. The last/current candle crosses below Kumo. This means that all of open, close, high and low must be below Kumo.
+1. The current candle crosses below Kumo. This means that all of open, close, high and low must be below Kumo.
 2. Tenkan-sen crosses under Kijun-sen, below Kumo.
 
 A short position is then opened when both of the following confirmations happens in a later cycle, they do not have to happen in the same cycle:
@@ -46,17 +46,17 @@ A short position is then opened when both of the following confirmations happens
 2. The "future Kumo" is bearish/red (Kumo value of x periods in the future, defined by <code>DISPLACEMENT</code>).
 
 ### Close 
-A long position is closed when the last/current candle crosses under Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be below the selected item. Alternatively, you can set a ROE target for closing a position.
+A long position is closed when the current candle crosses under Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be below the selected item. Alternatively, you can set a ROE target for closing a position.
 
-A short position is closed when the last/current candle crosses over Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be above the selected item. Alternatively, you can set a ROE target for closing a position.
+A short position is closed when the current candle crosses over Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be above the selected item. Alternatively, you can set a ROE target for closing a position.
 
 You can configure which of the three items is used for closing a position, with <code>TENKAN_CLOSE</code>, <code>KIJUN_CLOSE</code>, <code>KUMO_CLOSE</code> or <code>ROE_CLOSE</code>. If multiple of these parameters are set to true, the first of which occurs will close the position.
 
 
 ### Stop
-A long position is stopped when the last/current candle crosses under Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be above the selected item. 
+A long position is stopped when the current candle crosses under Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be above the selected item. 
 
-A short position is stopped when the last/current candle crosses over Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be under the selected item.
+A short position is stopped when the current candle crosses over Tenkan-sen, Kijun-sen or Kumo. This means that all of open, close, high and low must be under the selected item.
 
 You can configure which of the three items is used for stopping a position, with <code>TENKAN_STOP</code>, <code>KIJUN_STOP</code> or <code>KUMO_STOP</code>. If multiple of these parameters are set to true, the first of which occurs will close the position. Make sure to use different lines for closing and stopping a position.
 
@@ -292,7 +292,7 @@ Setting a short period allows you to trade on shorter trends, but be aware that 
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to close a position when the last candle moves completely below (long) or above (short) Kumo.
+<br>Enable this to close a position when the current candle moves completely below (long) or above (short) Kumo.
 
 Do not enable multiple close methods.
 </td>
@@ -302,7 +302,7 @@ Do not enable multiple close methods.
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to close a position when the last candle moves completely below (long) or above (short) Kijun-sen.
+<br>Enable this to close a position when the current candle moves completely below (long) or above (short) Kijun-sen.
 
 Do not enable multiple close methods.
 </td>
@@ -312,7 +312,7 @@ Do not enable multiple close methods.
 <td>true</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to close a position when the last candle moves completely below (long) or above (short) Tenkan-sen.
+<br>Enable this to close a position when the current candle moves completely below (long) or above (short) Tenkan-sen.
 
 Do not enable multiple close methods.
 </td>
@@ -332,7 +332,7 @@ Do not enable multiple close methods.
 <td>true</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to stop a position when the last candle moves completely below (long) or above (short) Kumo.
+<br>Enable this to stop a position when the current candle moves completely below (long) or above (short) Kumo.
 
 Do not enable multiple stop methods.
 </td>
@@ -342,7 +342,7 @@ Do not enable multiple stop methods.
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to stop a position when the last candle moves completely below (long) or above (short) Kijun-sen.
+<br>Enable this to stop a position when the current candle moves completely below (long) or above (short) Kijun-sen.
 
 Do not enable multiple stop methods.
 </td>
@@ -352,7 +352,7 @@ Do not enable multiple stop methods.
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
-<br>Enable this to close a position when the last candle moves completely below (long) or above (short) Tenkan-sen.
+<br>Enable this to close a position when the current candle moves completely below (long) or above (short) Tenkan-sen.
 
 Do not enable multiple stop methods.
 </td>
