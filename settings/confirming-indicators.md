@@ -83,7 +83,7 @@ When set to 25, trades will only be placed when ADX is between 25 and 100.</td>
 <tbody>
 <tr>
 <td><h5><code>BTC_PND_PROTECTION</code></h5></td>
-<td>true</td>
+<td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
 
 Setting this to true disables buy orders when there is too much price and volume pressure on BTC. This setting is dependent on <code>BTC_MONEY_FLOW</code>. Only use this if BTC pumps have a significant effect on your trading pair.</td>
