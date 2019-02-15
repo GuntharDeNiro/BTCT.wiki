@@ -3,20 +3,20 @@
 Gunbot currently supports trading at the following exchanges:
 
 
-| Exchange | Name in Gunbot config |
-| --------- | ------------ |
-| Binance | `binance` |
-| Bittrex | `bittrex` |
-| Bitfinex | `bitfinex` |
-| Bitmex | `bitmex` |
-| Bitmex Testnet | `bitmex_testnet` |
-| CEX | `cex` |
-| Coinbase Pro | `gdax` |
-| Cryptopia | `cryptopia` |
-| Huobi | `huobi` |
-| Kraken | `kraken` |
-| Kucoin | `kucoin` |
-| Poloniex | `poloniex` |
+| Exchange | Name in Gunbot config | Supported strategies | | TradingView options |
+| --------- | ------------ | ------------ | ------------ |
+| Binance | `binance` | Regular | Regular |
+| Bittrex | `bittrex` | Regular | Regular |
+| Bitfinex | `bitfinex` | Regular | Regular & Margin |
+| Bitmex | `bitmex` | Margin | Margin |
+| Bitmex Testnet | `bitmex_testnet` | Margin | Margin |
+| CEX | `cex` | Regular | Regular |
+| Coinbase Pro | `gdax` | Regular | Regular |
+| Cryptopia | `cryptopia` | Regular | Regular |
+| Huobi | `huobi` | Regular | Regular & Margin |
+| Kraken | `kraken` | Regular | Regular |
+| Kucoin | `kucoin` | Regular | Regular |
+| Poloniex | `poloniex` | Regular | Regular & Margin |
 
 
 Support for new exchanges is regularly added.
