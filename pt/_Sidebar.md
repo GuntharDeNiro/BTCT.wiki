@@ -7,7 +7,7 @@
    - [[Exchanges que o Gunbot suporta|Exchanges-Suportadas_pt]]
 * **Começando**
    - [[Início Rápido|Início-Rápido_pt]]
-   - [[O que há de novo no v.10|Novidades-v.10]]
+   - [[O que há de novo no v.12|Novidades-v.12]]
    - [[Windows - instalação|Windows-Instalação_pt]]
    - [[Macos - instalação|MacOS-Instalação_pt]]
    - [[Linux - instalação|Instalação-Linux_pt]]
