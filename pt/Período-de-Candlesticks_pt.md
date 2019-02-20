@@ -25,6 +25,5 @@ Na imagem abaixo, você pode ver o efeito no EMA (as linhas verde e vermelha) ao
 Gunbot suporta diferentes valores diferentes de `PERIOD` para cada exchange.
 
 Atualmente, os seguintes períodos são suportados:
-![](https://user-images.githubusercontent.com/2372008/44311695-4d57a900-a3ec-11e8-81b0-7f979c91940e.PNG)
-
-[Imagem maior](https://user-images.githubusercontent.com/2372008/44311695-4d57a900-a3ec-11e8-81b0-7f979c91940e.PNG)
+![image](https://user-images.githubusercontent.com/2372008/51429589-530e2080-1c10-11e9-8210-b6babe4014b2.png)
+[Imagem ampliada](https://user-images.githubusercontent.com/2372008/51429589-530e2080-1c10-11e9-8210-b6babe4014b2.png)
