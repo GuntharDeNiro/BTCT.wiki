@@ -69,7 +69,7 @@
 
 * **Add-ons**
    - [[TradingView|TradingView_pt]]
-   - [[Becktesting|Backtesting_pt]]
+   - [[Backtesting|Backtesting_pt]]
    - [[CryptoSight|Cryptosight_pt]]
 
 ## Community Resources
