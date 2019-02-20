@@ -42,7 +42,7 @@ Tenha em mente que nem todas as combinações de métodos de compra/venda são u
 
 Por exemplo, usando `MACD`, que dispara apenas em ciclos onde a linha MACD cruza a linha de sinal, junto com o estocástico (no modo cruzado, que também dispara apenas em ciclos com um indicador cruzado), pois o indicador de confirmação é uma combinação ruim porque tanto MACD quanto estocástico deve atravessar no mesmo ciclo - reduzindo muito as suas oportunidades de trade.
 
-##Proteções
+## Proteções
 
 Os métodos de venda baseados em indicadores geralmente não têm proteção contra a venda abaixo do ponto de equilíbrio. Alguns métodos de compra permitem a compra de pirâmide.
 
