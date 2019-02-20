@@ -1,23 +1,25 @@
 **[[Home|Home_pt]]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[English version|Home]]
 
-* **Como obter o Gunbot**
-   - [[Comprando o Gunbot|Comprando-o-Gunbot_pt]]
-   - [[Revendedores Oficiais|https://github.com/GuntharDeNiro/BTCT/wiki/Resellers]]
-* **Exchanges suportadas**
-   - [[Exchanges que o Gunbot suporta|Exchanges-Suportadas_pt]]
-* **Começando**
-   - [[Início Rápido|Início-Rápido_pt]]
-   - [[O que há de novo no v.12|Novidades-v.12]]
-   - [[Windows - instalação|Windows-Instalação_pt]]
-   - [[Macos - instalação|MacOS-Instalação_pt]]
-   - [[Linux - instalação|Instalação-Linux_pt]]
-   - [[ARM - instalação|ARM-Instalação_pt]]
-* **Configuração**
-   - [[Usando a Gunthy GUI|Usando-a-Gunthy-GUI_pt]]
-   - [[Configurando o Gunbot|Configurando-o-Gunbot_pt]]
-   - [[Gerenciamento de APIs|api-key-management]]
-   - [[API|api_pt]]
-* **Estratégias de negociação**
+## Como obter o Gunbot
+* [[Comprando o Gunbot|Comprando-o-Gunbot_pt]]
+* [[Revendedores Oficiais|https://github.com/GuntharDeNiro/BTCT/wiki/Resellers]]
+
+## Sobre
+
+* [[Exchanges que o Gunbot suporta|Exchanges-Suportadas_pt]]
+* [[O que há de novo no v.12|Novidades-v.12]]
+
+## Começando
+* [[Início Rápido|Início-Rápido_pt]]
+* [[Windows - instalação|Windows-Instalação_pt]]
+* [[Macos - instalação|MacOS-Instalação_pt]]
+* [[Linux - instalação|Instalação-Linux_pt]]
+* [[ARM - instalação|ARM-Instalação_pt]]
+* [[Configurando o Gunbot|Configurando-o-Gunbot_pt]]
+* [[Usando a Gunthy GUI|Usando-a-Gunthy-GUI_pt]]
+* [[Gerenciamento de APIs|api-key-management]]
+
+## Estratégias de negociação
    - [[Sobre as estratégias do Gunbot|Sobre-as-estratégias-do-Gunbot_pt]]
 * **ADX**
   - [[Regular|ADX_pt]] | [[Margin|ADX margin_pt]]  
@@ -62,6 +64,7 @@
 *  [[Logs|Logs_pt]]
 *  [[Lidando com bags|6.d-Lidando-com-Bags_pt]]
 *  [[Acrônimos|Acrônimos_pt]]
+*  [[API|api_pt]]
 *  [[Período de Candlesticks|Período-de-Candlesticks_pt]]
 *  [[Uso Avançado|Uso-Avançado_pt]]
 *  [[Solução de problemas|Solução-de-problemas_pt]]
