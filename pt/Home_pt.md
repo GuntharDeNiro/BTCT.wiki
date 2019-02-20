@@ -1,8 +1,12 @@
 ## Bem vindo ao Wiki em português do Gunbot!
 
->**Última versão: GUNBOT Stable - v.11**
+>**Última versão: GUNBOT Stable - v.12**
 
-![Gunbot logo](https://user-images.githubusercontent.com/2372008/43892916-a3c169b0-9bcd-11e8-878c-8010975df760.png)
+> Esse wiki (em atualização) é escrito para a última versão estável. 
+>
+> [[O que há de novo no v12?|Novidades-v.12]]
+
+![dashboard](https://user-images.githubusercontent.com/2372008/52167539-aefe9c00-271c-11e9-9f1e-5be6b1d224e4.png)
 
 | [Exchanges suportadas](Exchanges-Suportadas_pt) | [Estratégias de negociação disponíveis](Sobre-as-estratégias-do-Gunbot_pt) | [Comprar Gunbot](https://gunbot.com.br) |
 | --- | --- | ---|

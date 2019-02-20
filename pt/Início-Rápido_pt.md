@@ -38,11 +38,13 @@ Instruções por sistema operacional:
 
 Após a instalação, você pode acessar a GUI abrindo `localhost:5000` em um navegador no mesmo sistema (navegadores modernos recomendados, preferencialmente Chrome ou Firefox).
 
+
+
 ## 3. Conectar uma exchange
 
 Para poder negociar, você precisa inserir a exchange [[API key | api]] e secret. Para inseri-las na GUI do Gunbot, vá para **Settings > Trading > Exchanges**.
 
-![exchanges](https://user-images.githubusercontent.com/2372008/43892707-fac5ac72-9bcc-11e8-8ee7-b563336e6d00.PNG)
+![exchange-keys](https://user-images.githubusercontent.com/2372008/52206416-707ef380-287a-11e9-8f93-881abdbe9e5b.png)
 
 Selecione sua exchange e preencha todos os campos.
 
@@ -53,12 +55,19 @@ Selecione sua exchange e preencha todos os campos.
 - **Delay:** O fator de atraso (em segundos) para o processamento de pares nesta troca. Configurar isso para 10 deve funcionar em quase todos os casos, você pode abaixá-lo mais tarde para acelerar o processamento de pares depois de verificar se tudo está funcionando.
 
 
+#### Registre as chaves da API na carteira GUNTHY (opcional)
+
+Gerencie suas próprias chaves de API registrando um endereço de carteira GUNTHY. Após o registro da chave inicial, você poderá atualizar as chaves da API usadas para o Gunbot a qualquer momento, sem nenhum custo.
+
+
+Leia mais sobre o [[gerenciamento de chaves de API | gerenciamento de chaves de API]].
+
 
 ## 4. Configurar uma estratégia de negociação
 
 Antes de começar a negociar com o Gunbot, você precisará configurar uma estratégia de negociação para designar posteriormente a um par de negociação. Faça isso, vá para **Settings > Strategies > Strategy Configurator**.
 
-![modificar-estratégia](https://user-images.githubusercontent.com/2372008/43892831-6046b10e-9bcd-11e8-9f8f-aa48c0d123e4.PNG)
+![modificar-estratégia](https://user-images.githubusercontent.com/2372008/51757361-724ef700-20c3-11e9-8690-3b957b96a75b.png)
 
 A opção mais fácil, para começar, e aprender como funciona o Gunbot, é com a estratégia [Emotionless](https://github.com/GuntharDeNiro/Gunthy/wiki/Emotionless_pt). Certifique-se de que as [configurações de saldo](https://github.com/GuntharDeNiro/Gunthy/wiki/Emotionless_pt#configurações-de-saldo) refletem a quantidade de moeda base que o Gunbot pode usar para cada pedido de compra e que as taxas de negociação corretas estão definidas.
 
@@ -71,7 +80,7 @@ A opção mais fácil, para começar, e aprender como funciona o Gunbot, é com 
 
 Adicione um ou mais pares de negociação e atribua a eles a estratégia que você configurou na etapa anterior. Para fazer isso, vá para **Settings > Trading > Trading Pairs**.
 
-![add-pair](https://user-images.githubusercontent.com/2372008/43892851-6f5be43e-9bcd-11e8-911d-eb02e2aff0ed.PNG)
+![adicionar paras](https://user-images.githubusercontent.com/2372008/51761865-792f3700-20ce-11e9-8a4e-ba331b806136.png)
 
 [[Leia sobre como os pares de negociação funcionam em Gunbot|Configurando-o-Gunbot_pt#pares]]
 
@@ -81,7 +90,7 @@ Adicione um ou mais pares de negociação e atribua a eles a estratégia que voc
 
 Para começar a negociar os pares configurados, clique no botão **START BOT CORE** na página **Configurações**.
 
-![start-core](https://user-images.githubusercontent.com/2372008/43893102-2390f444-9bce-11e8-9b76-4d451458022b.PNG)
+![start-core](https://user-images.githubusercontent.com/2372008/51761890-8ea46100-20ce-11e9-90ea-4eb69773d510.png)
 
 Para monitorar seu Gunbot, vá para o **Dashboard**. Pode levar um pequeno momento para os dados aparecerem no painel depois de iniciar o núcleo do bot. Atualize o painel depois de alguns segundos, se estiver vazio no início.
 
