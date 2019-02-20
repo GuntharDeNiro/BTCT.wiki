@@ -33,19 +33,19 @@ Edição Gunbot Starter: https://github.com/GuntharDeNiro/Gunthy/releases/
 
 
 ## Novas funções
-- ** Suporte Bitmex: ** Gunbot agora suporta negociação alavancada na Bitmex e Bitmex testnet. A nova função <code>PRE_ORDER</code> permite que você fique à frente do livro de ordens para aumentar a chance de ordens limite. Com o <code>MAKER_FEES</code> todos os trades podem ser colocados como ordens post only, fazendo do Gunbot um market maker!
-- ** Estratégias de negociação de margem: ** Estratégias para Bitmex oferecem gatilhos para ir longo, curto, parar e fechar no ROE desejado - ou rastrear ROE!
-- ** Verificação de licença na Blockchain **: usando o token GUNTHY, agora é possível autogerenciar suas chaves de API gratuitamente. Leia mais sobre [[Gerenciando chaves de API | gerenciamento de chaves de API]].
-- ** ichimoku melhorado: ** Tanto a versão [regular] | Ichimoku] como a versão margem da estratégia ichimoku ficaram muito mais poderosas, agora você pode escolher abrir e fechar trades usando Tenkan- Sen, Kumo ou Kijun-Sen.
-- ** Ordens do mercado: ** Opção para usar ordens de mercado em vez de ordens limitadas, personalizável para todos os tipos de pedidos. Trabalha em exchanges que suportam ordens de mercado: Binance, Bitfinex, Bitmex, Coinbase Pro, Kraken e Poloniex.
-- ** Exibição de lista no painel da GUI **: Nova exibição de lista para pares no dashboard: todas as informações relevantes em uma rápida visão geral, melhora o tempo de carregamento, especialmente para configurações com muitos pares de negociação.
-- ** Melhorias no gráfico **: A GUI agora pode mostrar todos os indicadores suportados pelo Gunbot. Alvos de negociação agora são mostrados em gráficos.
-- ** Velas Renko: ** Agora você pode usar velas Renko em vez de velas normais (atualmente só funciona para negociação de margem com ichimoku).
-- ** Deprecando <code>CANCEL_ORDERS_CYCLE_CAP</code>, exceto quando estiver usando <code>MAKER_FEES</code> **: os pedidos só serão cancelados automaticamente se o lance/pedido estiver acima/abaixo da taxa do pedido.
-- ** Retém o acesso à GUI nos erros de inicialização **: interrompe automaticamente o núcleo do Gunbot quando executado sem pares. Se ocorrerem erros de inicialização, uma notificação de Telegram será enviada e o core será interrompido.
-- ** Tema escuro para a página de configurações **: a página de configurações na GUI agora está escura.
-- ** Executáveis ​​renomeados **: os principais arquivos executáveis ​​foram renomeados para serem mais coerentes entre os sistemas operacionais.
-- ** Várias pequenas alterações **
+- **Suporte Bitmex:** Gunbot agora suporta negociação alavancada na Bitmex e Bitmex testnet. A nova função <code>PRE_ORDER</code> permite que você fique à frente do livro de ordens para aumentar a chance de ordens limite. Com o <code>MAKER_FEES</code> todos os trades podem ser colocados como ordens post only, fazendo do Gunbot um market maker!
+- **Estratégias de negociação de margem:** Estratégias para Bitmex oferecem gatilhos para ir longo, curto, parar e fechar no ROE desejado - ou rastrear ROE!
+- **Verificação de licença na Blockchain**: usando o token GUNTHY, agora é possível autogerenciar suas chaves de API gratuitamente. Leia mais sobre [[Gerenciando chaves de API | gerenciamento de chaves de API]].
+- **ichimoku melhorado:** Tanto a versão [regular] | Ichimoku] como a versão margem da estratégia ichimoku ficaram muito mais poderosas, agora você pode escolher abrir e fechar trades usando Tenkan- Sen, Kumo ou Kijun-Sen.
+- **Ordens do mercado:** Opção para usar ordens de mercado em vez de ordens limitadas, personalizável para todos os tipos de pedidos. Trabalha em exchanges que suportam ordens de mercado: Binance, Bitfinex, Bitmex, Coinbase Pro, Kraken e Poloniex.
+- **Exibição de lista no painel da GUI**: Nova exibição de lista para pares no dashboard: todas as informações relevantes em uma rápida visão geral, melhora o tempo de carregamento, especialmente para configurações com muitos pares de negociação.
+- **Melhorias no gráfico**: A GUI agora pode mostrar todos os indicadores suportados pelo Gunbot. Alvos de negociação agora são mostrados em gráficos.
+- **Velas Renko:** Agora você pode usar velas Renko em vez de velas normais (atualmente só funciona para negociação de margem com ichimoku).
+- **Deprecando <code>CANCEL_ORDERS_CYCLE_CAP</code>, exceto quando estiver usando <code>MAKER_FEES</code>**: os pedidos só serão cancelados automaticamente se o lance/pedido estiver acima/abaixo da taxa do pedido.
+- **Retém o acesso à GUI nos erros de inicialização**: interrompe automaticamente o núcleo do Gunbot quando executado sem pares. Se ocorrerem erros de inicialização, uma notificação de Telegram será enviada e o core será interrompido.
+- **Tema escuro para a página de configurações**: a página de configurações na GUI agora está escura.
+- **Executáveis ​​renomeados**: os principais arquivos executáveis ​​foram renomeados para serem mais coerentes entre os sistemas operacionais.
+- **Várias pequenas alterações**
 
 
 
