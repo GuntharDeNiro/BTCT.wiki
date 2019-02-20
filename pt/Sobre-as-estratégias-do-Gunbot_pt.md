@@ -72,7 +72,7 @@ Veja a tabela abaixo para detalhes sobre proteções/restrições por método.
 ### Margin trading
 
 <table class="tableizer-table">
-<thead><tr class="tableizer-firstrow"><th>Method</th><th>Requer confirmação <code>LONG_LEVEL</code>/<code>SHORT_LEVEL</code>?</th></tr></thead><tbody>
+<thead><tr class="tableizer-firstrow"><th>Método</th><th>Requer confirmação <code>LONG_LEVEL</code>/<code>SHORT_LEVEL</code>?</th></tr></thead><tbody>
  <tr><td>ADX</td><td>no</td></tr>
  <tr><td>ATRTS</td><td>no</td></tr>
  <tr><td>bb</td><td>yes</td></tr>
