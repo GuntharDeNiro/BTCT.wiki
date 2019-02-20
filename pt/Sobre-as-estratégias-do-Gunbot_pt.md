@@ -48,6 +48,7 @@ Os métodos de venda baseados em indicadores geralmente não têm proteção con
 
 Veja a tabela abaixo para detalhes sobre proteções/restrições por método.
 
+### Trading Regular
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>Método</th><th>Permite compra piramidal?</th><th>Proteção contra compra acima da EMA?</th><th>Proteção contra venda abaixo do ponto de break-even?</th></tr></thead><tbody>
  <tr><td><code>ADX</code></td><td>no</td><td>no</td><td>no</td></tr>
@@ -66,6 +67,30 @@ Veja a tabela abaixo para detalhes sobre proteções/restrições por método.
  <tr><td><code>tsa</code></td><td>no</td><td>no</td><td>yes</td></tr>
  <tr><td><code>tssl</code></td><td>no</td><td>yes</td><td>yes</td></tr>
 </tbody></table>
+
+
+### Margin trading
+
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>Method</th><th>Requires <code>LONG_LEVEL</code> / <code>SHORT_LEVEL</code> confirmation?</th></tr></thead><tbody>
+ <tr><td>ADX</td><td>no</td></tr>
+ <tr><td>ATRTS</td><td>no</td></tr>
+ <tr><td>bb</td><td>yes</td></tr>
+ <tr><td>BBTA</td><td>no</td></tr>
+ <tr><td>EMASPREAD</td><td>no</td></tr>
+ <tr><td>emotionless</td><td>yes</td></tr>
+ <tr><td>gain</td><td>yes</td></tr>
+ <tr><td>ichimoku</td><td>no</td></tr>
+ <tr><td>MACD</td><td>no</td></tr>
+ <tr><td>MACDH</td><td>no</td></tr>
+ <tr><td>pp</td><td>no</td></tr>
+ <tr><td>SMACROSS</td><td>no</td></tr>
+ <tr><td>stepgain</td><td>yes</td></tr>
+ <tr><td>tsa</td><td>no</td></tr>
+ <tr><td>tssl</td><td>yes</td></tr>
+</tbody></table>
+
+
 
 
 ## Usando substituições (overrides)
