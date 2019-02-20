@@ -15,7 +15,7 @@
 * **Configuração**
    - [[Usando a Gunthy GUI|Usando-a-Gunthy-GUI_pt]]
    - [[Configurando o Gunbot|Configurando-o-Gunbot_pt]]
-   - [[Exemplo de setups|Exemplo-de-uso-de-configurações_pt]]
+   - [[Gerenciamento de APIs|api-key-management]]
    - [[Uso Avançado|Uso-Avançado_pt]]
 * **Estratégias de negociação**
    - [[Sobre as estratégias do Gunbot|Sobre-as-estratégias-do-Gunbot_pt]]
