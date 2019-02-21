@@ -4,17 +4,17 @@ Esta página descreve como a negociação de margem na Bitmex funciona com a est
 
 
 > **Conteúdo:**
-> 1. [Como trabalhar com essa estratégia](#como-trabalhar-com-essa-estrategia)
-> 2. [Parâmetros de estratégia](#strategy-parameters)
-> 3. [Configurações de Margem](#margin-settings)
-> 4. [Configurações de Compra](#buy-settings)
-> 5. [Configurações de Venda](#sell-settings)
-> 6. [Configurações de Saldo](#balance-settings)
-> 7. [Configurações de Indicadores](#indicator-settings)
-> 8. [Configurações de DCA](#dollar-cost-avg-settings)
-> 9. [Configurações de Reversal TRading](#reversal-trading-settings)
-> 10. [Configurações de TrailMe](#trailme-settings)
-> 11. [Configurações Miscelânea](#misc-settings)
+> 1. [Como trabalhar com essa estratégia](#como-trabalhar-com-essa-estratégia)
+> 2. [Parâmetros de estratégia](#parâmetros-de-estratégia)
+> 3. [Configurações de Margem](#configurações-de-margem)
+> 4. [Configurações de Compra](#configurações-de-compra)
+> 5. [Configurações de Venda](#configurações-de-venda)
+> 6. [Configurações de Saldo](#configurações-de-saldo)
+> 7. [Configurações de Indicadores](#configurações-de-indicadores)
+> 8. [Configurações de DCA](#configurações-de-dca)
+> 9. [Configurações de Reversal TRading](#configurações-de-reversal-trading)
+> 10. [Configurações de TrailMe](#configurações-de-trailme)
+> 11. [Configurações Miscelânea](#configurações-de-miscelânea)
 > 12. [Placeholders](#placeholders)
 
 
