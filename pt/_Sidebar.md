@@ -17,7 +17,7 @@
 * [[ARM - instalação|ARM-Instalação_pt]]
 * [[Configurando o Gunbot|Configurando-o-Gunbot_pt]]
 * [[Usando a Gunthy GUI|Usando-a-Gunthy-GUI_pt]]
-* [[Gerenciamento de APIs|api-key-management]]
+* [[Gerenciamento de APIs|gerenciamento-de-api]]
 
 ## Estratégias de negociação
    - [[Sobre as estratégias do Gunbot|Sobre-as-estratégias-do-Gunbot_pt]]
@@ -54,7 +54,7 @@
 
 ## Outras funções de trading
 *  [[Configurações de Saldo|balance settings_pt]]  
-*  [[Indicadores de confircação|confirming indicators_pt]] 
+*  [[Indicadores de confirmação|confirming indicators_pt]] 
 *  [[Dollar cost avg (DCA)|Double up]]
 *  [[Reversal Trading|Reversal-Trading_pt]]
 *  [[Trailme|Trailme]]  
