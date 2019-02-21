@@ -44,10 +44,10 @@ Uma posição é fechada com perda quando <code>STOP_LIMIT</code> é atingido.
 As opções de configurações a seguir estão disponíveis para `ADX` e podem ser definidas no configurador de estratégias da GUI ou na seção de estratégias do arquivo config.js.
 
 
-Essas configurações são globais e se aplicam a todos os pares que executam essa estratégia. Quando você quiser que um parâmetro específico seja diferente para um ou mais pares, use [[override|Gunbot-settings#overrides]] no nível do par.
+Essas configurações são globais e se aplicam a todos os pares que executam essa estratégia. Quando você quiser que um parâmetro específico seja diferente para um ou mais pares, use [[override|Sobre-as-estratégias-do-Gunbot_pt#usando-substituições-overrides]] no nível do par.
 
 
-Usando os parâmetros `BUY_METHOD` e `SELL_METHOD` você pode combinar diferentes métodos de compra e venda. Esta página de estratégia assume que `BUY_METHOD` e`SELL_METHOD` estão definidos como `ADX`. Os valores aceitos são todos os nomes de estratégia listados [[aqui|Sobre-estrategias-do-Gunbot]].
+Usando os parâmetros `BUY_METHOD` e `SELL_METHOD` você pode combinar diferentes métodos de compra e venda. Esta página de estratégia assume que `BUY_METHOD` e`SELL_METHOD` estão definidos como `ADX`. Os valores aceitos são todos os nomes de estratégia listados [[aqui|Sobre-as-estratégias-do-Gunbot_pt]].
 
 
 ### Configurações de margem
@@ -191,7 +191,7 @@ Esses parâmetros controlam a execução de ordens de venda ao usar `ADX` como m
 
 ### Configurações de saldo
 
-[[Ir para configurações de saldo|configurações de saldo]]
+[[Ir para configurações de saldo|balance-settings_pt]]
 
 ### Configurações do indicador
 
@@ -213,9 +213,10 @@ Essas configurações têm um efeito direto na negociação com o `ADX`.
 <td>15</td>
 <td><em><strong>Values: numerical– represents candlestick size in minutes.</strong></em> 
 
-<br>This sets the candlestick period used for trading, this affects all indicators within the strategy. Only use [[supported values|Candlestick-period#supported-period-values]].
+<br>Isso define o período de velas usado para negociação, isso afeta todos os indicadores dentro da estratégia. Use apenas [[valores suportados|Período-de-Candlesticks_pt#valores-de-período-suportados]].
 
-Setting a short period allows you to trade on shorter trends, but be aware that these will be noisier than longer periods. 
+Definir um período curto permite negociar em tendências mais curtas, mas esteja ciente de que elas serão mais ruidosas do que períodos mais longos.
+
 </td>
 </tr>
 <tr>
