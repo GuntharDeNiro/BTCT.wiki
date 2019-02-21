@@ -17,7 +17,7 @@
 * [[ARM - instalação|ARM-Instalação_pt]]
 * [[Configurando o Gunbot|Configurando-o-Gunbot_pt]]
 * [[Usando a Gunthy GUI|Usando-a-Gunthy-GUI_pt]]
-* [[Gerenciamento de APIs|gerenciamento-de-api]]
+* [[Gerenciamento de APIs|gerenciamento_de_api]]
 
 ## Estratégias de negociação
    - [[Sobre as estratégias do Gunbot|Sobre-as-estratégias-do-Gunbot_pt]]
