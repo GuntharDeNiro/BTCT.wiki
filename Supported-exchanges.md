@@ -3,7 +3,7 @@
 Gunbot currently supports trading at the following exchanges:
 
 
-| Exchange | Name in Gunbot config | Supported strategies | TradingView options |
+| Exchange | Name in Gunbot config | Native strategies | TradingView add-on |
 | --------- | ------------ | ------------ | ------------ |
 | Binance | `binance` | Regular | Regular |
 | Bittrex | `bittrex` | Regular | Regular |
