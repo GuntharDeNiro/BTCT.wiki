@@ -40,7 +40,7 @@
 <tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=4535">coinrebels</a></td>
 <td>|</td>
-<td><a href="https://telegram.me/gunbotcom">@gunbotcom</a></td>
+<td><a href="https://telegram.me/coinrebels">@coinrebels</a></td>
 <td>|</td>
 <td><a href="http://www.gunbot.com/">gunbot.com</a></td>
 <td>|</td>
