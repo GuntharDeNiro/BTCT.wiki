@@ -25,17 +25,45 @@ The expected behavior for margin trading with Gunbot is that it will open one po
 
 Please don't manually add to or reduce positions opened by Gunbot, unless you stop running Gunbot on this trading pair until you've closed this position.
 
-### Long / Buy
-A long position is opened when the ask price is equal to or above <code>LONG_LEVEL</code>.
+The examples below show how the basic triggers for <code>gain</code> work. Additionally, you can use confirming indicators and settings like ROE trailing.
 
-### Short / Sell
-A short position is opened when the bid price is equal to or below <code>SHORT_LEVEL</code>.
+### Long (regular: trend following)
 
-### Close 
-A position is closed when the desired <code>ROE</code> is reached.
+![image](https://user-images.githubusercontent.com/2372008/53241674-b6252400-36a2-11e9-83d0-7ecb863865c8.png)
 
-### Stop
-A position is closed at loss when <code>STOP_LIMIT</code> is reached. 
+- A long position is opened when the ask price is equal to or above <code>LONG_LEVEL</code>.
+- Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
+- A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
+
+### Short (regular: trend following)
+
+![image](https://user-images.githubusercontent.com/2372008/53241917-76127100-36a3-11e9-963e-6b95218e49b1.png)
+
+- A short position is opened when the bid price is equal to or below <code>SHORT_LEVEL</code>.
+- Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
+- A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
+
+### Long (mean reversion mode)
+
+In <code>MEAN_REVERSION</code> mode the behavior for <code>LONG_LEVEL</code> and <code>SHORT_LEVEL</code> is reversed in this strategy.
+
+![image](https://user-images.githubusercontent.com/2372008/53238728-5aef3380-369a-11e9-9baa-392087bb0c01.png)
+
+- A long position is opened when the ask price is equal to or below <code>LONG_LEVEL</code>.
+- Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
+- A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
+
+
+
+### Short (mean reversion mode)
+
+In <code>MEAN_REVERSION</code> mode the behavior for <code>LONG_LEVEL</code> and <code>SHORT_LEVEL</code> is reversed in this strategy.
+
+![image](https://user-images.githubusercontent.com/2372008/53239781-3183d700-369d-11e9-85d4-2e5b35afd86b.png)
+
+- A short position is opened when the bid price is equal to or above <code>SHORT_LEVEL</code>.
+- Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
+- A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
 
 
 ## Strategy parameters
