@@ -25,18 +25,25 @@ The expected behavior for margin trading with Gunbot is that it will open one po
 
 Please don't manually add to or reduce positions opened by Gunbot, unless you stop running Gunbot on this trading pair until you've closed this position.
 
-### Long / Buy
-A long position is opened when the ask price crosses over <code>LOW_BB</code>.
+The examples below show how the basic triggers for <code>BBTA</code> work. Additionally, you can use confirming indicators and settings like ROE trailing.
 
-### Short / Sell
-A short position is opened when the bid price crosses under <code>HIGH_BB</code>.
 
-### Close 
-A position is closed when the desired <code>ROE</code> is reached.
+### Long
 
-### Stop
-A position is closed at loss when <code>STOP_LIMIT</code> is reached. 
+![image](https://user-images.githubusercontent.com/2372008/53252180-9dc30280-36be-11e9-8eb2-a5dcca61f1ad.png)
 
+- A long position is opened when the ask price crosses over <code>LOW_BB</code>. In the example above <code>LOW_BB</code> would be set to 0, which represents the actual lower Bollinger Band. With different values you could set a target above (positive value) or below (negative value) the lower band.
+- Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
+- A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
+
+
+### Short 
+
+![image](https://user-images.githubusercontent.com/2372008/53249924-93523a00-36b9-11e9-82dd-c052533d27f9.png)
+
+- A short position is opened when the bid price crosses below <code>HIGH_BB</code>. In the example above <code>HIGH_BB</code> would be set to 0, which represents the actual upper Bollinger Band. With different values you could set a target below (positive value) or above (negative value) the upper band.
+- Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
+- A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
 
 
 
