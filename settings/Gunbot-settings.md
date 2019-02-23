@@ -85,15 +85,22 @@ The following options exist for configuring exchange keys. Only fill in those th
 <br>In case you use a different trading key than your master key, make sure that both keys use the same passphrase.</td>
 </tr>
 <tr>
+<td><h5><code>password</code></h5></td>
+<td>YOUR TRADING PASSWORD</td>
+<td>Enter your KuCoin trading password. This setting is only relevant for KuCoin.
+
+<br>In case you use a different trading key than your master key, make sure that both keys use the same passphrase.</td>
+</tr>
+<tr>
 <td><h5><code>delay</code></h5></td>
-<td>1</td>
+<td>10</td>
 <td><strong><em>Values: numerical – represents time in seconds.</strong></em> 
 
 <br>Bot will delay processing a new pair for a set amount of seconds.
 
 Useful for when Gunbot requests data faster than the exchange API is allowing you to do. As the needed delay depends on the amount of pairs and the speed your system needs to cycle pairs, there are no recommended values. 
 
-This is exchange specific setting for delaying pair processing, it applies when it is set higher than the global <code>BOT_DELAY</code> parameter.</td>
+This is the exchange specific setting for delaying pair processing.</td>
 </tr>
 </tbody>
 </table>
