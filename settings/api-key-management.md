@@ -29,7 +29,7 @@ For each exchange you use Gunbot on, your reseller initially registers the API k
 
 #### Step 2. Create a GUNTHY wallet.
 
-GUNTHY is an ERC-20 token, this means that most Ethereum wallets are compatible. 
+GUNTHY is an ERC-20 token, this means that most Ethereum wallets are compatible. You need to use a wallet you own, a wallet address at an exchange will not work.
 
 Use this smart contract to add the GUNTHY token to your wallet: https://etherscan.io/address/0x3684b581db1f94b721ee0022624329feb16ab653
 
