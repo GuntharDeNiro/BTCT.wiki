@@ -34,7 +34,7 @@ The examples below show how the basic triggers for <code>tssl</code> work. Addit
 
 ![image](https://user-images.githubusercontent.com/2372008/53428867-d713af00-39eb-11e9-87b6-f853f39d3641.png)
 
-- A long position is opened when the buy trailing finishes below <code>LONG_LEVEL</code>. 
+- A long position is opened when buy trailing finishes below <code>LONG_LEVEL</code>. 
 - Position is closed when the desired <code>ROE</code> (return on equity) is reached. This is a percentage from the entry point, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>ROE</code>: 1. 
 - A position is closed at loss when <code>STOP_LIMIT</code> is reached. This is a percentage from the entry point in the opposite direction of your profit target, not taking leverage into consideration. Regardless what leverage is used, 1% price difference from your entry equals <code>STOP_LIMIT</code>: 1. 
 
