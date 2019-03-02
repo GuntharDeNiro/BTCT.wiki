@@ -255,7 +255,7 @@ The alerts messages have to be in the following format in order for Gunbot to ac
 
 
 
-### Alerts for margin trading, supported on Bitmex, Poloniex, Huobi and Bitfinex
+### Alerts for margin trading, supported on Bitmex, Kraken, Poloniex, Huobi and Bitfinex
 
 - SHORT_EXCHANGE_BTC-ETH would send a short order for BTC-ETH
 - LONG_EXCHANGE_BTC-ETH would send a long order for BTC-ETH
