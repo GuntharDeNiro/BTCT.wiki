@@ -81,6 +81,26 @@ These parameters are relevant when using `MACDH` as buy and/or sell method.
 </td>
 </tr>
 <tr>
+<td><h5><code>STOP_BUY</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical</strong></em>
+
+<br>For margin trading only. Places a market stop order for a long position, at the same time as the position is opened.
+
+When set to 1 and a long order is opened at a price of 100, a stop market order will be placed at 99.
+</td>
+</tr>
+<tr>
+<td><h5><code>STOP_SELL</code></h5></td>
+<td>0</td>
+<td><em><strong>Values: numerical</strong></em>
+
+<br>For margin trading only. Places a market stop order for a short position, at the same time as the position is opened.
+
+When set to 1 and a short order is opened at a price of 100, a stop market order will be placed at 101.
+</td>
+</tr>
+<tr>
 <td><h5><code>ROE_TRAILING</code></h5></td>
 <td>false</td>
 <td><em><strong>Values: true or false.</strong></em>
