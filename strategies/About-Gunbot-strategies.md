@@ -119,7 +119,7 @@ On the pair level you can define exceptions for parts of a strategy. You could f
 
 You can create multiple variants of the same strategy, and give them an own name. 
 
-For example, you could save a second stepgain strategy under a different name - just make sure the `BUY_METHOD` and `SELL_METHOD` parameters matches one of the availabe strategies listed on top of this page.
+For example, you could save a second stepgain strategy under a different name - just make sure the `BUY_METHOD` and `SELL_METHOD` parameters matches one of the available strategies listed on top of this page.
 
 
 ```json
