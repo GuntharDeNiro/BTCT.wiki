@@ -62,9 +62,13 @@ When you add registered keys to Gunbot after already having set your wallet addr
 
 #### Step 4. Receive GUNTHY airdrop
 
-After you've connected an exchange, you'll receive an airdrop of 1000 GUNTHY per registered API key.
+After you've added your wallet address, you'll receive an airdrop with the required amount of tokens for your license type.
 
-To use Gunbot, your wallet must hold 1000 GUNTHY for each exchange in use.
+These are the required amounts per license:
+- Starter: 400 GUNTHY
+- Standard: 1000 GUNTHY
+- Pro: 1500 GUNTHY
+- Ultimate: 2500 GUNTHY
 
 > During the initial rollout of the new license system, airdrops are not yet automatic. Gunbot will work without a token balance until this process is fully tried and tested.
 
@@ -126,15 +130,9 @@ No. You can only change your API key to a new key from the same exchange.
 
 This is a new system, it is currently voluntary to register a GUNTHY wallet and self manage your keys. Please be aware that this might change in the future as GUNTHY usage grows.
 
-
-#### My license allows for more API keys than I already registered, will I miss out on the airdrop?
-
-No. Airdrops are on a per key basis. Every time you use a new registered key in Gunbot and connect it to your GUNTHY wallet, you'll get tokens airdropped for this new key.
-
-
 #### Can't I just use any wallet address?
 
-Abuse will not be tolerated. Only use your own GUNTHY wallet address in Gunbot. Using your own wallet address is the only way to receive and control the required amount of tokens.
+Abuse will not be tolerated. Only use your own GUNTHY wallet address in Gunbot, not a wallet provided by an exchange. Using your own wallet address is the only way to receive and control the required amount of tokens.
 
 
 <hr>
