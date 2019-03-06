@@ -52,7 +52,7 @@
 <td>|</td>
 <td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a></td>
 <td>|</td>
-<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a> / <a href="https://t.me/gunbot_ru">Russian Telegram group</a></td>
+<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot.vip/">gunbot.vip</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a> / <a href="https://t.me/gunbot_ru">Russian Telegram group</a></td>
 <td>|</td>
 <td>French, English, Dutch, Russian</td>
 </tr>
