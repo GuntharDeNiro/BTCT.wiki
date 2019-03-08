@@ -1,5 +1,7 @@
 ﻿# Pingpong
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy can be used for pairs that move up and down between a predictable price range for longer periods. You set fixed prices at which Gunbot should buy and sell, Gunbot will buy or sell as soon as the exact target is hit or exceeded.
 
 

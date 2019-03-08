@@ -1,5 +1,7 @@
 # TradingView add-on
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 TradingView is the most active social network for traders and investors. TradingView allows users to create and share technical analysis and advanced trading strategies on their interactive charts. 
 
 With the Gunbot TradingView add-on you can trade on alerts sent from custom strategies at Tradingview, completely managing your strategy at Tradingview. Gunbot receives trade signals by e-mail and trades accordingly.

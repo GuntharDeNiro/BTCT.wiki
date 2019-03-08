@@ -1,5 +1,7 @@
 ﻿# Emotionless
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 
 
 The Emotionless strategy is fully tuned and ready to use, even for novice traders! It's meant to be a relatively safe strategy, with modest but steady gains.

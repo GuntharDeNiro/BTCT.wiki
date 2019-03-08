@@ -1,5 +1,7 @@
 # Advanced Gunbot usage
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 > **Contents:**
 > 1. [Run the GUI on https with a self-signed certificate](#run-the-gui-on-https-with-a-self-signed-certificate)
 > 2. [Run multiple Gunbot instances (including GUI)](#run-multiple-gunbot-instances-including-gui)

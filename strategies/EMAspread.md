@@ -1,5 +1,7 @@
 ﻿# EMA spread
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy is based on [EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average), enabling Gunbot to buy when prices start moving up - indicated by the spread between fast and slow EMA decreasing. Selling takes places when prices start moving down again, indicated by the spread decreasing again.
 
 

@@ -1,5 +1,7 @@
 ﻿# SMA cross
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy is based on [SMA](https://www.investopedia.com/terms/s/sma.asp), enabling Gunbot to buy when prices start moving up - indicated by fast SMA crossing over slow SMA. Selling takes place as soon as fast SMA crosses down slow SMA.
 
 

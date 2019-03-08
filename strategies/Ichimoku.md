@@ -1,5 +1,7 @@
 ﻿# Ichimoku
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 >[Info on Ichimoku cloud](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ichimoku_cloud)
 
 

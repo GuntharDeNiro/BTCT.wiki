@@ -1,5 +1,7 @@
 # Handling bags
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Every trader will have to deal with the situation that sometimes after a buy order has been successfully placed, the price drops and you're stuck with assets that lost value and cannot be sold for profit soon. Such assets block further trade activity for that pair, and are commonly called bags.
 
 There are several things you can do to prevent this from happening, or to deal with bags.

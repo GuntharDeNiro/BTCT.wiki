@@ -1,5 +1,7 @@
 # Gunbot Quickstart Guide
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This guide describes the essential steps to get up and running with Gunbot, using the built-in GUI.
 
 

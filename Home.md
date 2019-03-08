@@ -1,5 +1,7 @@
 ## Welcome to the Gunbot wiki! 
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 > **Latest stable release: Gunbot v12**
 >
 > This wiki is written for the latest stable release. 

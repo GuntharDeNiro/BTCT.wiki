@@ -1,5 +1,7 @@
 # Autoconfig (beta)
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 With Autoconfig Gunbot can automatically scan all markets on connected exchanges, filter interesting trading pairs and add them to your setup. You can choose which one of your strategies should be used for adding pairs to your running setup.
 
 Filters work as AND criteria. Only pairs that match all criteria are automatically added.

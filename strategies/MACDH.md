@@ -1,5 +1,7 @@
 ﻿# MACDH
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy is based on the [MACD histogram](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:macd-histogram), taking advantage of signals that indicate a MACD signal line crossover is likely.
 
 A buy order is placed when the MACD histogram crosses up the zero line. A sell order will be placed when the MACD histogram drops below 0.

@@ -1,5 +1,7 @@
 ﻿# Gain
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy is based on [EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average), enabling Gunbot to buy when the price reaches a point below the lowest EMA and sell as soon as a set percentage of gain is reached.
 
 

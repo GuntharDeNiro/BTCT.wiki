@@ -1,5 +1,7 @@
 # Install Gunbot on Windows
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Download your copy of Gunbot: 
 
 Gunbot Standard edition and higher: https://github.com/GuntharDeNiro/BTCT/releases

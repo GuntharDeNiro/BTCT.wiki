@@ -1,5 +1,7 @@
 # Confirming indicators + advanced indicator settings
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 To further restrict trading criteria for your strategy, you can use a number of confirming indicators for regular buy and sell orders. This page describes all settings options available for confirming indicators.
 
 Orders are placed when both the main strategy settings and confirming indicators meet the market situation. When TrailMe is used too, it must finish trailing while other conditions meet. All these conditions must occur in the same cycle.

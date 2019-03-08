@@ -1,5 +1,7 @@
 # Managing API keys
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 After the initial license registration, you can manage your own API keys and change them anytime. With GUNTHY token, license ownership is validated on the blockchain.
 
 

@@ -1,5 +1,7 @@
 ﻿# Trailing stop / stop limit
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 
 Set a range to trail for better entry or exit points, by following prices while they are moving down- or upwards. This way Gunbot won't trade while prices are still moving in the same direction.
 

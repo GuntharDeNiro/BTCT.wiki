@@ -1,5 +1,7 @@
 # Reading Gunbot logs
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Gunbot logs contain most of the information it works with. This article provides an overview of the different sections in these logs, and explains how to read them.
 
 This article applies to all strategies except Emotionless, which has intentionally limited log output.

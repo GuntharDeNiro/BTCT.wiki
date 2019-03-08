@@ -1,5 +1,7 @@
 # Double Up
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Double Up (DU) is a Gunbot feature to automatically average down assets, bringing down the average cost per unit when prices drop after a regular buy order.
 
 By bringing the average price per unit down, the price to exit the trade profitably gets lower.

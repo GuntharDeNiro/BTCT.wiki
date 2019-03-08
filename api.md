@@ -1,5 +1,6 @@
 # API key requirements
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline.**
 
 To use Gunbot you need to create an API key at your exchange. Through the API Gunbot can connect to the exchange and trade on your behalf. Gunbot uses the exchange assigned API key as license key to prevent fraud.
 

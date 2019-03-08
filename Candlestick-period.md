@@ -1,5 +1,7 @@
 # Candlestick period
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 >[Info on candlestick patterns](https://en.wikipedia.org/wiki/Candlestick_pattern)
 
 > **Contents:**

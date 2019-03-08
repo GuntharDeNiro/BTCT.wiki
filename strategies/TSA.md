@@ -1,5 +1,7 @@
 ﻿# Time series analysis
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 
 Using a time series analysis, this strategy attempts to forecast the close price of the next period. This information is combined with xtrend and smacross to indicate the strength of an expected price move.
 

@@ -1,5 +1,7 @@
 # Reversal trading
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Reversal trading (RT) is a Gunbot technique to keep on trading profitably when prices move downwards after an asset has been purchased.
 
 

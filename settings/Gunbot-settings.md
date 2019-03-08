@@ -1,5 +1,7 @@
 # Gunbot settings 
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 > **Important**: you don't need to edit config.js manually when you are using the Gunbot GUI. All settings described on this page can be changed from the GUI.
 
 

@@ -1,5 +1,7 @@
 ﻿# Stepgain
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 > [Info on EMA](https://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average)
 
 Stepgain follows the markets prices and trend, and buys or sells as soon as the trend reverses. Assuming a trend reversal (from downtrend to uptrend) usually takes place close to the bottom of a price movement, this allows you to buy shortly after a price bottomed. Similarly, selling takes place when an uptrend turns into a downtrend. 

@@ -1,5 +1,7 @@
 # Using Gunbot GUI
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Gunbot GUI is a browser based interface for Gunbot. You can completely manage Gunbot settings through the GUI, as well as monitor your trades and trading performance. 
 
 The GUI can be accessed from the local system Gunbot runs on, or from machines outside your local network when your firewall allows for external traffic.

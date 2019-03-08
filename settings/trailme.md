@@ -1,5 +1,7 @@
 # TrailMe
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 TrailMe is a group of features that allows you to trail different types of trades to reach better entry or exit points. This page describes all available configuration options.
 
 Trailing works just like it does for the [[TSSL strategy|TSSL]], the difference being the starting point of trailing. 

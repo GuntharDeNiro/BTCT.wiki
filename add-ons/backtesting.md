@@ -1,5 +1,7 @@
 # Backtesting add-on
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 
 > **This is a paid add-on that works for Bitfinex, Binance, Bittrex, CEX, CoinBase Pro, Kraken and Poloniex.**
 >

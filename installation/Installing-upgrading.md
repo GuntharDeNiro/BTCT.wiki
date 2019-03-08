@@ -1,5 +1,7 @@
 # Installation and upgrade instructions.
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Installation guides per platform can be found here:
 
   - [[Windows installation|Windows installation]]

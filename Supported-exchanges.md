@@ -1,5 +1,7 @@
 # Supported exchanges for Gunbot
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 Gunbot currently supports trading at the following exchanges:
 
 

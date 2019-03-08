@@ -1,5 +1,7 @@
 ﻿# MACD
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy is based on [MACD](https://www.investopedia.com/terms/m/macd.asp), taking advantage of signals that indicate momentum is likely changing.
 
 A buy order is placed when the MACD line crosses up the signal line, a sell order is placed when the MACD line crosses down the signal line.

@@ -1,5 +1,7 @@
 ﻿# Bollinger Bands
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 >[Info on Bollinger Bands](https://en.wikipedia.org/wiki/Bollinger_Bands)
 
 Bollinger Bands indicate relative high and low prices, using this information you can buy relatively low and sell relatively high. 

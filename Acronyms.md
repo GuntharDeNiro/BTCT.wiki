@@ -1,5 +1,7 @@
 When people talk about Gunbot, they use a lot of Acronyms and other strange terms.
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 These are some of the common ones.
 
 * MVTS  - Refers to the variable [[MIN_VOLUME_TO_SELL|Bollinger-Bands#min_volume_to_sell]]

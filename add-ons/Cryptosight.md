@@ -1,5 +1,7 @@
 # Getting started with CryptoSight
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 CryptoSight is a trade and profitability tracker built for Gunbot. It works to show your profits, track and alert you to trades as they are made, as well as provide a platform for creating trades. This guide will walk you through the steps required to get you going.
 
 ## Step 1.

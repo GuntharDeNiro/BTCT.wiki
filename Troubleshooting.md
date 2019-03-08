@@ -1,5 +1,7 @@
 # Troubleshooting
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 When there is a problem that might need attention, Gunbot usually shows an error notification in the GUI. Some errors are only visible in the console window running Gunbot.
 
 For troubleshooting purposes, recent [[logs|logs]] are stored in the /logs folder. After Gunbot is closed, logfiles can be read with a text editor like Notepad++.

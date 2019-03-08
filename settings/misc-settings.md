@@ -1,5 +1,7 @@
 # Misc settings
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 These strategy settings allow you to control your stop limit and other uncategorized features.
 
 

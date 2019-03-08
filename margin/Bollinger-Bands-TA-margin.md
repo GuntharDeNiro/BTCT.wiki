@@ -1,5 +1,7 @@
 ﻿# Bollinger Bands (TA) (margin)
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This page describes how margin trading on Bitmex works with the [[Bollinger Bands TA|Bollinger Bands TA]] strategy. The triggers for trades are slightly different than in the same strategy for regular trading. 
 
 

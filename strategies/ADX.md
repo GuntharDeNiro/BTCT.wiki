@@ -1,5 +1,7 @@
 ﻿# ADX
 
+> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+
 This strategy is based on [ADX](https://www.investopedia.com/articles/trading/07/adx-trend-indicator.asp), enabling Gunbot to buy when prices are moving up and ADX indicates a strong uptrend. Sell orders are placed when prices move down and a strong downtrend is measured.
 
 
