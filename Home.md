@@ -1,25 +1,19 @@
+## Gunbot wiki has moved to: https://wiki.gunthy.org 
+### This page is no longer maintained. See you at the new wiki!
+
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
+
+
 ## Welcome to the Gunbot wiki! 
-
-> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
-
-> **Latest stable release: Gunbot v12**
->
-> This wiki is written for the latest stable release. 
->
-> [[What's new in v12?|New in 12]]
-
-
-
-
 
 **Gunbot is an easy to use, advanced crypto trading bot. You define your trading strategy and watch Gunbot do the trading for you. Enabling you to get up to hundreds of profitable trades per day, 24/7.**
 
 <table>
 <thead>
 <tr class="header">
-<th>[[Supported exchanges|Supported exchanges]] </th>
-<th>[[Quickstart|quickstart]] </th>
-<th>[[Trading strategies|About Gunbot strategies]]</th>
+<th>[[Supported exchanges|https://wiki.gunthy.org/about/supported-exchanges]] </th>
+<th>[[Quickstart|https://wiki.gunthy.org/setup-and-general-settings/installation]] </th>
+<th>[[Trading strategies|https://wiki.gunthy.org/trading-strategy-options/about-gunbot-strategies]]</th>
 <th>[[Purchase Gunbot|Purchasing Gunbot]]</th>
 </tr>
 </thead>
