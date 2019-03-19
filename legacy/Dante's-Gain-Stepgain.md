@@ -1,4 +1,7 @@
-**This page is community content**
+## Gunbot wiki has moved to: https://wiki.gunthy.org 
+### This page is no longer maintained. See you at the new wiki!
+
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)**This page is community content**
 
 A configuration which tries to buy "safely", using a lot of values to avoid getting into pumps at the top. Modify LASTPOINTS and AVGPOINTS accordingly to your aggression.
 

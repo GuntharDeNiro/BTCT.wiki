@@ -1,4 +1,7 @@
-# What's new in Gunbot v11
+## Gunbot wiki has moved to: https://wiki.gunthy.org 
+### This page is no longer maintained. See you at the new wiki!
+
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)# What's new in Gunbot v11
 
 Here's a quick overview of the most important changes introduced with Gunbot v11.
 

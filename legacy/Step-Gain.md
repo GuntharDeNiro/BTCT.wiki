@@ -1,4 +1,7 @@
-Step-Gain
+## Gunbot wiki has moved to: https://wiki.gunthy.org 
+### This page is no longer maintained. See you at the new wiki!
+
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)Step-Gain
 ---------------------------------------
 Introducing you STEP-GAIN strategy at its first commit: this is a modification of supergun algorythm as discussed in the Telegram group. You now have 3 levels of buy % to set and 3 levels of sell %. Any of these levels is reached (in the dump or in the pump), the bot performs the max possible % of profit.
 
