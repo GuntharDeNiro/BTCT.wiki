@@ -1,7 +1,9 @@
-## Gunbot wiki has moved to: https://wiki.gunthy.org 
+﻿## Gunbot wiki has moved to: https://wiki.gunthy.org 
 ### This page is no longer maintained. See you at the new wiki!
 
-![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)Proof of Profits
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
+
+Proof of Profits
 ---------------------------------------
 
 This week has not been a good week for altcoins, uh, but I will try. I will also post on this topic what the 2 vouched licenses got as a profit and any user's proof willingly to post their proof of profit. During this bad week look how polo board is red:_

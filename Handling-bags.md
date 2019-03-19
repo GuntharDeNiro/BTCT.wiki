@@ -1,9 +1,11 @@
-## Gunbot wiki has moved to: https://wiki.gunthy.org 
+﻿## Gunbot wiki has moved to: https://wiki.gunthy.org 
 ### This page is no longer maintained. See you at the new wiki!
 
-![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)# Handling bags
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
 
-> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+# Handling bags
+
+
 
 Every trader will have to deal with the situation that sometimes after a buy order has been successfully placed, the price drops and you're stuck with assets that lost value and cannot be sold for profit soon. Such assets block further trade activity for that pair, and are commonly called bags.
 

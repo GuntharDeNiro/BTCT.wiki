@@ -1,9 +1,11 @@
-## Gunbot wiki has moved to: https://wiki.gunthy.org 
+﻿## Gunbot wiki has moved to: https://wiki.gunthy.org 
 ### This page is no longer maintained. See you at the new wiki!
 
-![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)# Autoconfig (beta)
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
 
-> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+# Autoconfig (beta)
+
+
 
 With Autoconfig Gunbot can automatically scan all markets on connected exchanges, filter interesting trading pairs and add them to your setup. You can choose which one of your strategies should be used for adding pairs to your running setup.
 

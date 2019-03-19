@@ -1,9 +1,11 @@
-## Gunbot wiki has moved to: https://wiki.gunthy.org 
+﻿## Gunbot wiki has moved to: https://wiki.gunthy.org 
 ### This page is no longer maintained. See you at the new wiki!
 
-![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)# About Gunbot strategies
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
 
-> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+# About Gunbot strategies
+
+
 
 A strategy in Gunbot is a collection of settings that can be assigned to one or more trading pairs. These pairs will then trade according to the assigned settings. The most important factors of a strategy are the buy and sell methods, these define the logic for buy and sell orders. 
 

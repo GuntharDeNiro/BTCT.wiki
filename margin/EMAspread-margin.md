@@ -1,9 +1,11 @@
 ﻿## Gunbot wiki has moved to: https://wiki.gunthy.org 
 ### This page is no longer maintained. See you at the new wiki!
 
-![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)# EMAspread (margin)
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
 
-> **Our wiki moved to a new address: https://wiki.gunthy.org - this version will soon be offline**
+# EMAspread (margin)
+
+
 
 This page describes how margin trading on Bitmex works with the [[EMAspread|EMAspread]] strategy. The triggers for trades are slightly different than in the same strategy for regular trading. 
 

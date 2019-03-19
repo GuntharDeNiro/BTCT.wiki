@@ -1,7 +1,9 @@
-## Gunbot wiki has moved to: https://wiki.gunthy.org 
+﻿## Gunbot wiki has moved to: https://wiki.gunthy.org 
 ### This page is no longer maintained. See you at the new wiki!
 
-![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)How Not To Panic During A Dump
+![image](https://user-images.githubusercontent.com/2372008/54634366-5b54d180-4a82-11e9-918f-dc4ef9e47809.png)
+
+How Not To Panic During A Dump
 ---------------------------------------
  ***Ok, this is probably the most waited topic of this thread so I'm going to be straight: when a dump starts there is nothing you can do. It will continue until the last penny has been sold. I will give you 2 weapons to fight the dumpers: a psychological one and a technical one.***
  
