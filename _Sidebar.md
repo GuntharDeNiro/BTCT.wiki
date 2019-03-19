@@ -2,66 +2,69 @@
 ## How to get Gunbot
 *  [[Purchasing Gunbot|Purchasing Gunbot]]
 *  [[Resellers|https://github.com/GuntharDeNiro/BTCT/wiki/Resellers]]
+
+#### Articles below are available on our [[new wiki|https://wiki.gunthy.org/]] 
+
 ## About
-*  [[What's new in v12?|New in 12]]
-*  [[Supported exchanges|Supported exchanges]] ​
+*  [[What's new in v12?|https://wiki.gunthy.org/about/whats-new]]
+*  [[Supported exchanges|https://wiki.gunthy.org/about/supported-exchanges]] ​
 ## Getting started
-*  [[Quickstart|Quickstart]]
-*  [[Installation|Installing-upgrading]]
-*  [[Using Gunbot GUI|Using Gunbot GUI]] 
-*  [[Gunbot settings|Gunbot settings]]
-*  [[Managing API keys|API key management]] 
+*  [[Quickstart|https://wiki.gunthy.org/]]
+*  [[Installation|https://wiki.gunthy.org/setup-and-general-settings/installation]]
+*  [[Using Gunbot GUI|https://wiki.gunthy.org/]] 
+*  [[Gunbot settings|https://wiki.gunthy.org/setup-and-general-settings/preferences]]
+*  [[Managing API keys|https://wiki.gunthy.org/setup-and-general-settings/exchange-and-license-settings]] 
 ## Trading strategies
-[[About Gunbot strategies|About Gunbot strategies]]
+[[About Gunbot strategies|https://wiki.gunthy.org/trading-strategy-options/about-gunbot-strategies]]
 * **ADX**
-  - [[Regular|ADX]] | [[Margin|ADX margin]]  
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/adx]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/adx]]  
 * **ATRTS**
-  - [[Regular|ATRTS]] | [[Margin|ATRTS margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/atrts]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/atrts]]
 * **Bollinger Bands**
-  - [[Regular|Bollinger Bands]] | [[Margin|Bollinger Bands margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/bollinger-bands]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/bollinger-bands]]
 * **Bollinger Bands (TA)**
-  - [[Regular|Bollinger Bands TA]] | [[Margin|Bollinger Bands TA margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/bollinger-bands-ta]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/bollinger-bands-ta]]
 * **EMAspread**
-  - [[Regular|EMAspread]] | [[Margin|EMAspread margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/ema-spread]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/ema-spread]]
 * **Emotionless** 
-  - [[Regular|Emotionless]] | [[Margin|Emotionless margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/emotionless]] 
 * **Gain**
-  - [[Regular|Gain]] | [[Margin|Gain margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/gain]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/gain]]
 * **Ichimoku**
-  - [[Regular|Ichimoku]] | [[Margin|Ichimoku margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/ichimoku]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/ichimoku]]
 * **MACD**
-  - [[Regular|MACD]] | [[Margin|MACD margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/macd]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/macd]]
 * **MACDH**
-  - [[Regular|MACDH]] | [[Margin|MACDH margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/macdh]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/macdh]]
 * **PingPong**
-  - [[Regular|PingPong]] | [[Margin|PingPong margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/pingpong]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/pingpong]]
 * **StepGain**
-  - [[Regular|StepGain]] | [[Margin|StepGain margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/stepgain]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/stepgain]]
 * **SMAcross**
-  - [[Regular|SMAcross]] | [[Margin|SMAcross margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/sma-cross]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/sma-cross]]
 * **Trailing stop - stop limit**
-  - [[Regular|TSSL]] | [[Margin|TSSL margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/tssl-trailing-stop-stop-limit]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/tssl-trailing-stop-stop-limit]]
 * **Time series analysis**
-  - [[Regular|TSA]] | [[Margin|TSA margin]]
+  - [[Regular|https://wiki.gunthy.org/trading-strategy-options/regular-strategies-spot-trading/time-series-analysis]] | [[Margin|https://wiki.gunthy.org/trading-strategy-options/margin-trading-strategies/time-series-analysis]]
 ## Other trading features
-*  [[Balance settings|balance settings]]  
-*  [[Confirming indicators|confirming indicators]] 
-*  [[Dollar cost avg (DCA)|Double up]]
-*  [[Reversal trading|Reversal trading]]
-*  [[Trailme|Trailme]]  
-*  [[Misc settings|misc settings]]    
+*  [[Balance settings|https://wiki.gunthy.org/trading-strategy-options/balance-settings]]  
+*  [[Confirming indicators|https://wiki.gunthy.org/trading-strategy-options/confirming-indicators]] 
+*  [[Dollar cost avg (DCA)|https://wiki.gunthy.org/trading-strategy-options/dollar-cost-avg-dca]]
+*  [[Reversal trading|https://wiki.gunthy.org/trading-strategy-options/reversal-trading-rt]]
+*  [[Trailme|https://wiki.gunthy.org/trading-strategy-options/trailme]]  
+*  [[Misc settings|https://wiki.gunthy.org/trading-strategy-options/misc-settings]]    
 ## Various  
-*  [[Logs|logs]]
-*  [[Handling bags|Handling bags]]
-*  [[Acronyms|Acronyms]]   
-*  [[Candlestick period|Candlestick period]]
-*  [[Advanced usage|Advanced usage]]
-*  [[Troubleshooting|Troubleshooting]]
+*  [[Logs|https://wiki.gunthy.org/various/logs]]
+*  [[Handling bags|https://wiki.gunthy.org/various/handling-bags]]
+*  [[Acronyms|https://wiki.gunthy.org/various/acronyms]]   
+*  [[Candlestick period|https://wiki.gunthy.org/how-to-work-with-gunbot/basic-workings/period]]
+*  [[Advanced usage|https://wiki.gunthy.org/]]
+*  [[Troubleshooting|https://wiki.gunthy.org/troubleshooting/critical-errors]]
 *  [[Wiki feedback|https://docs.google.com/forms/d/1QwufBGpCVZ24J6Er9WRxzM-0MQhusY9dLJHaOvbem3c/]]
 ## Add-ons
-*  [[TradingView|TradingView]]
-*  [[Backtesting|Backtesting]]
-*  [[Cryptosight|Cryptosight]]
+*  [[TradingView|https://wiki.gunthy.org/setup-and-general-settings/preferences/tradingview-add-on]]
+*  [[Backtesting|https://wiki.gunthy.org/extras/backtesting-add-on]]
+*  [[Cryptosight|https://wiki.gunthy.org/extras/cryptosight-add-on]]
 ## Community Resources
 *  [[Community Recommended Resources|Resources]]
 
