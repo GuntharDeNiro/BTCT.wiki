@@ -3,7 +3,7 @@
 *  [[Purchasing Gunbot|Purchasing Gunbot]]
 *  [[Resellers|https://github.com/GuntharDeNiro/BTCT/wiki/Resellers]]
 
-## Articles below are available on our new wiki 
+#### Articles below are available on our new wiki 
 
 ## About
 *  [[What's new in v12?|https://wiki.gunthy.org/about/whats-new]]
