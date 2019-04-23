@@ -99,15 +99,6 @@
 <td>English, German, Dutch</td>
 </tr>
 
-<tr>
-<td><a href="https://telegram.me/MohammadElgizawy">Mohammad<br>Elgizawy </a></td>
-<td>|</td>
-<td><a href="https://telegram.me/MohammadElgizawy">@Mohammad<br>Elgizawy </a></td>
-<td>|</td>
-<td><a href="http://gunbotacademy.com">Gunbot Academy</a></td>
-<td>|</td>
-<td>English, Arab</td>
-</tr>
 </table>
 
 <table>
