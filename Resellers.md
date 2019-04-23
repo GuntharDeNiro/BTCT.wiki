@@ -28,16 +28,6 @@
 </tr>
 
 <tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5263">Bitcoin<br>DatabaseNL</a></td>
-<td>|</td>
-<td><a href="https://telegram.me/GunbotNL_support">@GunbotNL<br>_support</a></td>
-<td>|</td>
-<td><a href="https://gunbot.app/">gunbot.app (EN)</a> / <a href="https://gunbot.nl">gunbot.nl (NL)</a> / <a href="https://t.me/GunbotNL_support">Telegram group (NL)</a> / <a href="https://t.me/gunbotappsupport">Telegram group (EN)</a></td>
-<td>|</td>
-<td>Dutch (Nederlands), English, German</td>
-</tr>
-
-<tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=4535">coinrebels</a></td>
 <td>|</td>
 <td><a href="https://telegram.me/coinrebels">@coinrebels</a></td>
@@ -156,6 +146,15 @@
 <td><a href="https://gunbot.app/">gunbot.app (EN)</a> / <a href="https://gunbot.nl">gunbot.nl (NL)</a> / <a href="https://t.me/GunbotNL_support">Telegram group (NL)</a> / <a href="https://t.me/gunbotappsupport">Telegram group (EN)</a></td>
 <td>|</td>
 <td>Dutch (Nederlands), English, German</td>
+</tr>
+<tr>
+<td><a href="https://telegram.me/MohammadElgizawy">Mohammad<br>Elgizawy </a></td>
+<td>|</td>
+<td><a href="https://telegram.me/MohammadElgizawy">@Mohammad<br>Elgizawy </a></td>
+<td>|</td>
+<td><a href="http://gunbotacademy.com">Gunbot Academy</a></td>
+<td>|</td>
+<td>English, Arab</td>
 </tr>
 </tbody>
 </table>
