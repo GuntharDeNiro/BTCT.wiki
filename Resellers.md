@@ -148,5 +148,14 @@
 <td>|</td>
 <td>English, Russian, Portuguese, Italiano, Spanish, French, German,  Turkish, Dutch, Vietnamese, Filipino, Arab</td>
 </tr>
+<tr>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5263">Bitcoin<br>DatabaseNL</a></td>
+<td>|</td>
+<td><a href="https://telegram.me/GunbotNL_support">@GunbotNL<br>_support</a></td>
+<td>|</td>
+<td><a href="https://gunbot.app/">gunbot.app (EN)</a> / <a href="https://gunbot.nl">gunbot.nl (NL)</a> / <a href="https://t.me/GunbotNL_support">Telegram group (NL)</a> / <a href="https://t.me/gunbotappsupport">Telegram group (EN)</a></td>
+<td>|</td>
+<td>Dutch (Nederlands), English, German</td>
+</tr>
 </tbody>
 </table>
