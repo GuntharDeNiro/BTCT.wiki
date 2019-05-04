@@ -38,13 +38,13 @@
 </tr>
 
 <tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5369">Cryptodaily<br>trading</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=1814">Fresh Money</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=5">dobcrypto</a></td>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5369">Cryptodaily<br>trading</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=5">dobcrypto</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
 <td>|</td>
-<td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a></td>
+<td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a> / <a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
 <td>|</td>
-<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot.vip/">gunbot.vip</a> / <a href="https://t.me/joinchat/FnlTuQ4EbyEo9f2ZFrjK1w">Telegram group</a> / <a href="https://t.me/gunbot_ru">Russian Telegram group</a></td>
+<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot.vip/">gunbot.vip</a> / <a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a></td>
 <td>|</td>
-<td>French, English, Dutch, Russian</td>
+<td>French, English, Dutch, Russian, German, Spanish</td>
 </tr>
 
 
@@ -57,17 +57,6 @@
 <td><a href="https://gunbotuniversity.com/">gunbotuniversity.com</a> / <a href="https://buygunbot.com/">buygunbot.com</a></td>
 <td>|</td>
 <td>English, Thai, Urdu</td>
-</tr>
-
-
-<tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
-<td>|</td>
-<td><a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a></td>
-<td>|</td>
-<td><a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a></td>
-<td>|</td>
-<td>English, German, Dutch, Spanish</td>
 </tr>
 
 <tr>
