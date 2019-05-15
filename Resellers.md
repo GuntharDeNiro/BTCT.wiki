@@ -81,7 +81,7 @@
 <tr>
 <td><a href="https://gunthy.org/forum/index.php?action=profile;u=259">boekenbox</a></td>
 <td>|</td>
-<td><a href="https://telegram.me/boekenbox">@boekenbox</a> / <a href="https://telegram.me/medeeiros">@medeeiros</a></td>
+<td><a href="https://telegram.me/boekenbox">@boekenbox</a> </td>
 <td>|</td>
 <td><a href="https://www.awesome-gunbot.com/">awesome-gunbot.com</a></td>
 <td>|</td>
