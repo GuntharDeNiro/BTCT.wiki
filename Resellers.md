@@ -34,7 +34,7 @@
 <td>|</td>
 <td><a href="http://www.gunbot.com/">gunbot.com</a></td>
 <td>|</td>
-<td>English</td>
+<td>English, German, Dutch</td>
 </tr>
 
 <tr>
