@@ -38,7 +38,7 @@
 </tr>
 
 <tr>
-<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5369">Cryptodaily<br>trading</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=5">dobcrypto</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a> / </td>
+<td><a href="https://gunthy.org/forum/index.php?action=profile;u=5369">Cryptodaily<br>trading</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=5">dobcrypto</a> / <a href="https://gunthy.org/forum/index.php?action=profile;u=60">GrumpyKitty</a></td>
 <td>|</td>
 <td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a> / <a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a> / <a href="https://telegram.me/AlexChu85">@AlexChu85</a></td>
 <td>|</td>
