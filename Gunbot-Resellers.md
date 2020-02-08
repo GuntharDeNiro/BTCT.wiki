@@ -29,7 +29,7 @@
 <tr>
 <td><a href="http://www.cryptodailytrading.com/">@Cryptodaily<br>tradingofficial</a> / <a href="https://telegram.me/dobcrypto">@dobcrypto</a> / <a href="https://telegram.me/GrumpyKitty">@GrumpyKitty</a> / <a href="https://telegram.me/AlexChu85">@AlexChu85</a></td>
 <td>|</td>
-<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot.vip/">gunbot.vip</a> / <a href="http://gunbot.eu/">gunbot.eu</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a> / <a href="https://gunbotstore.com/">gunbotstore.com</a></td>
+<td><a href="http://www.cryptodailytrading.com/">cryptodailytrading.com</a> / <a href="https://gunbot.vip/">gunbot.vip</a> / <a href="http://gunbot.uk/">gunbot.uk</a> / <a href="https://cryptodienst.nl/">cryptodienst.nl</a> / <a href="https://gunbotstore.com/">gunbotstore.com</a></td>
 <td>|</td>
 <td>French, English, Dutch, Russian, German, Spanish</td>
 </tr>
@@ -55,11 +55,26 @@
 <tr>
 <td><a href="https://telegram.me/leeview">@leeview</a></td>
 <td>|</td>
-<td><a href="https://gunthy.org/forum/index.php/topic,656.0.html">Thread</a> / <a href="https://thecryptobot.com/">TheCryptoBot.com</a> / <a href="https://gunbot.cc/">gunbot.cc</a></td>
+<td><a href="https://thecryptobot.com/">thecryptobot.com</a> / <a href="https://gunbot.cc/">gunbot.cc</a></td>
 <td>|</td>
 <td>English</td>
 </tr>
 
+<tr>
+<td><a href="https://telegram.me/Crwth">@Crwth</a></td>
+<td>|</td>
+<td><a href="https://gunbot.ph/">gunbot.ph</a></td>
+<td>|</td>
+<td>English, Filipino</td>
+</tr>
 
+<tr>
+<td><a href="https://telegram.me/bestnaf">@bestnaf</a></td>
+<td>|</td>
+<td><a href="https://gunbot.ru/">gunbot.ru</a> / <a href="https://gunthy.ru/">gunthy.ru</a></td>
+<td>|</td>
+<td>English, Russian</td>
+</tr>
+ 
 
 </table>
