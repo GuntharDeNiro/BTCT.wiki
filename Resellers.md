@@ -81,33 +81,3 @@
 
 
 </table>
-
-<table>
-<thead>
-<tr class="header">
-<th><h3>Affiliates</h3></th>
-</tr>
-</thead>
-<thead>
-<tr class="header">
-<th><b>Forum</b></th>
-<th>|</th>
-<th><b>Telegram</b></th>
-<th>|</th>
-<th><b>Links</b></th>
-<th>|</th>
-<th><b>Languages</b></th>
-</tr>
-</thead>
-
-<tr>
-<td><a href="https://telegram.me/MohammadElgizawy">Mohammad<br>Elgizawy </a></td>
-<td>|</td>
-<td><a href="https://telegram.me/MohammadElgizawy">@Mohammad<br>Elgizawy </a></td>
-<td>|</td>
-<td><a href="http://gunbotacademy.com">Gunbot Academy</a></td>
-<td>|</td>
-<td>English, Arab</td>
-</tr>
-</tbody>
-</table>
